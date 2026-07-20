@@ -2001,6 +2001,7 @@ window.WD_DATA = {
       "id": "throw_fire",
       "name_en": "Throw Fire",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/78/Throw_fire.png/revision/latest",
       "description": "Shoots fire ahead, inflicting fire damage.",
       "version": "1.2.94",
       "source": [
@@ -2020,6 +2021,7 @@ window.WD_DATA = {
       "id": "summon_fire_servant",
       "name_en": "Summon Fire Servant",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b3/Summon_Fire_Servant.png/revision/latest",
       "description": "Summons a fire minion to assist in battle at the selected location.",
       "version": "1.2.94",
       "source": [
@@ -2039,6 +2041,7 @@ window.WD_DATA = {
       "id": "fire_ball",
       "name_en": "Fire Ball",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d6/Fire_Ball.png/revision/latest",
       "description": "Inflicts fire damage to enemies nearby the selected location.",
       "version": "1.2.94",
       "source": [
@@ -2058,6 +2061,7 @@ window.WD_DATA = {
       "id": "frost_blow",
       "name_en": "Frost Blow",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e5/Frost_Blow.png/revision/latest",
       "description": "Hits the target enemy, inflicting frost damage.",
       "version": "1.2.94",
       "source": [
@@ -2077,6 +2081,7 @@ window.WD_DATA = {
       "id": "ice_spear",
       "name_en": "Ice Spear",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e4/Ice_Spear.png/revision/latest",
       "description": "Penetrates the enemy ahead, inflicting frost damage.",
       "version": "1.2.94",
       "source": [
@@ -2096,6 +2101,7 @@ window.WD_DATA = {
       "id": "frost_cyclone",
       "name_en": "Frost Cyclone",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/5c/Frost_Cyclone.png/revision/latest",
       "description": "Inflicts frost damage to nearby enemies and freezes them.",
       "version": "1.2.94",
       "source": [
@@ -2115,6 +2121,7 @@ window.WD_DATA = {
       "id": "electroshock",
       "name_en": "Electroshock",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/82/Electroshock.png/revision/latest",
       "description": "Hits the target enemy, inflicting electric damage.",
       "version": "1.2.94",
       "source": [
@@ -2134,6 +2141,7 @@ window.WD_DATA = {
       "id": "summon_lightning_spear",
       "name_en": "Summon Lightning Spear",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/ac/Summon_Lightning_Spear.png/revision/latest",
       "description": "A lightning spear is summoned, hitting enemies nearby at random for some time.",
       "version": "1.2.94",
       "source": [
@@ -2153,6 +2161,7 @@ window.WD_DATA = {
       "id": "chain_lightning",
       "name_en": "Chain Lightning",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/29/Chain_Lightning.png/revision/latest",
       "description": "Attacks the target enemy and one other nearby with lightning damage.",
       "version": "1.2.94",
       "source": [
@@ -2172,6 +2181,7 @@ window.WD_DATA = {
       "id": "summon_poison_thorn",
       "name_en": "Summon Poison Thorn",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/08/Summon_Poison_Thorn.png/revision/latest",
       "description": "Summons poison thorn, immobilizing and inflicting Poison damage on the target enemy.",
       "version": "1.2.94",
       "source": [
@@ -2191,6 +2201,7 @@ window.WD_DATA = {
       "id": "poisonous_weapon",
       "name_en": "Poisonous Weapon",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/26/Poisonous_weapons.png/revision/latest",
       "description": "Applies poison to all weapons, inflicts Poison damage with every hit, causing a poisoning effect.",
       "version": "1.2.94",
       "source": [
@@ -2210,6 +2221,7 @@ window.WD_DATA = {
       "id": "poison_cloud",
       "name_en": "Poison Cloud",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/81/Poison_Cloud.png/revision/latest",
       "description": "Summons a poison cloud at a selected location, inflicting Poison damage to enemies inside the cloud.",
       "version": "1.2.94",
       "source": [
@@ -2229,6 +2241,7 @@ window.WD_DATA = {
       "id": "dark_missile",
       "name_en": "Dark Missile",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e5/Dark_Missile.png/revision/latest",
       "description": "Hits the target enemy with dark energy, inflicting dark damage.",
       "version": "1.2.94",
       "source": [
@@ -2248,6 +2261,7 @@ window.WD_DATA = {
       "id": "dark_veil",
       "name_en": "Dark Veil",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d6/Dark_Veil.png/revision/latest",
       "description": "Hides inside a Dark Veil for a long time, decreases chance to be detected by enemies, and increases surprise attack damage.",
       "version": "1.2.94",
       "source": [
@@ -2267,6 +2281,7 @@ window.WD_DATA = {
       "id": "summon_shadow_servant",
       "name_en": "Summon Shadow Servant",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/7c/Summon_Shadow_Servant.png/revision/latest",
       "description": "Summons a shadow to assist in battle at the selected location.",
       "version": "1.2.94",
       "source": [
@@ -2286,6 +2301,7 @@ window.WD_DATA = {
       "id": "light_barrier",
       "name_en": "Light Barrier",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c0/Light_Barrier.png/revision/latest",
       "description": "Protects oneself with a barrier for some time.",
       "version": "1.2.94",
       "source": [
@@ -2305,6 +2321,7 @@ window.WD_DATA = {
       "id": "light_purification",
       "name_en": "Light Purification",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/7a/Light_purification.png/revision/latest",
       "description": "Recovers HP, and removes all debuffs. Removes buffs from the enemy and makes them forget.",
       "version": "1.2.94",
       "source": [
@@ -2324,6 +2341,7 @@ window.WD_DATA = {
       "id": "flash_strike",
       "name_en": "Flash Strike",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/df/Flashstrike_spell.png/revision/latest",
       "description": "Inflicts light damage and blinds nearby enemies.",
       "version": "1.2.94",
       "source": [
@@ -2343,6 +2361,7 @@ window.WD_DATA = {
       "id": "space_distortion",
       "name_en": "Space Distortion",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/25/Space_Distortion.png/revision/latest",
       "description": "Inflicts damage to enemies nearby the selected location, with a certain chance to push out or teleport the enemies.",
       "version": "1.2.94",
       "source": [
@@ -2362,6 +2381,7 @@ window.WD_DATA = {
       "id": "teleport",
       "name_en": "Teleport",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e8/Teleport.png/revision/latest",
       "description": "Teleports to the selected location.",
       "version": "1.2.94",
       "source": [
@@ -2381,6 +2401,7 @@ window.WD_DATA = {
       "id": "space_time_explosion",
       "name_en": "Space-Time Explosion",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e0/Space-Time_Explosion.png/revision/latest",
       "description": "Summons a space-time sphere ahead, causing an explosion. Time stops within the area nearby the explosion.",
       "version": "1.2.94",
       "source": [

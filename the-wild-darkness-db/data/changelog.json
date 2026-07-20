@@ -113,5 +113,13 @@
       "Deliberately chose hotlinking over downloading: game art belongs to the developer (PoPeyed Inc.), not covered by the wiki text's CC-BY-SA license, so images/* folders remain empty by design rather than bulk-downloading and redistributing copyrighted assets",
       "Website (website/app.js, website/styles.css) updated to render image_url as a card thumbnail and modal hero image with graceful fallback (onerror removes the broken-image element) for entries without one"
     ]
+  },
+  {
+    "version": "v1.0.2",
+    "date": "2026-07-20",
+    "changes": [
+      "Added image_url to all 21 magic.json entries, hotlinked to each spell's icon on the official wiki's CDN",
+      "These came essentially for free: the Spells wiki page already embeds a thumbnail icon next to every spell (both in its table of contents and next to each spell's own heading), so all 21 URLs were extracted from that single page rather than needing 21 separate page visits"
+    ]
   }
 ]
