@@ -5,16 +5,31 @@ built for reuse across a website, app, Excel, PDF, and wiki.
 
 ## Status
 
-Currently at **v0.9** — `characters.json` (16 classes), `totems.json`
-(61 totems), `magic.json` (21 spells), `recipes.json` (56 recipes),
-`foods.json` (44 items), `weapons.json` (134 weapons), `armor.json`
-(105 items), `accessories.json` (30 items), `materials.json`
-(80 materials), `buildings.json` (191 structures), `monsters.json`
-(91 creatures), `bosses.json` (48 boss entries), `maps.json`
-(51 regions), and `quests.json` (61 missions) are populated from the
-official Fandom wiki, catalog-level for all items with fully verified
-stats for a sample per category. Only `items.json` remains empty ahead
-of v1.0 (see [Data Rules](#data-rules)).
+**v1.0** — every file in the project structure has real, sourced
+content from the official Fandom wiki:
+
+| File | Count | Depth |
+|---|---|---|
+| `characters.json` | 16 classes | Fully verified |
+| `totems.json` | 61 totems | Effect text verified; per-level scaling not published |
+| `magic.json` | 21 spells | Fully verified (mana cost/cooldown not cleanly mappable) |
+| `recipes.json` | 56 recipes | Fully verified |
+| `foods.json` | 44 items | Ingredients verified; nutrition values not published |
+| `weapons.json` | 134 weapons | Catalog for all; full stats verified for 9 samples |
+| `armor.json` | 105 items | Catalog for all; full stats verified for 7 samples |
+| `accessories.json` | 30 items | Catalog for all; full stats verified for 3 samples |
+| `materials.json` | 80 materials | Fully verified |
+| `buildings.json` | 191 structures | Full index; construction details verified for 3 samples |
+| `monsters.json` | 91 creatures | Catalog for all; drops/map verified for 9 samples |
+| `bosses.json` | 48 entries | Full index; behavior/strategy verified for 3 samples |
+| `maps.json` | 51 regions | Full index; full detail verified for 2 samples |
+| `quests.json` | 61 missions | Fully verified (community-sourced pool, not a fixed list) |
+| `items.json` | 33 items | 20 potions fully verified; 13 misc items catalog-level |
+
+"v1.0" here means every file has real, cited content — not that every
+individual item is exhaustively verified. Items flagged catalog-level
+in the table above have per-item notes in their JSON explaining what's
+still unconfirmed (see [Data Rules](#data-rules)).
 
 ## Structure
 

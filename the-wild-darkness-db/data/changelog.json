@@ -91,5 +91,17 @@
       "Quest data is explicitly a community-sourced pool, not a guaranteed fixed list: players get 4 random Starting Missions per run, and Normal Missions unlock progressively (max 5 every 20 days) with fewer rewards on Difficult mode — flagged in each quest's notes",
       "Neither the Map nor Quest schema is defined in the v1.0 spec; both files extend the common schema (Map adds region_type/shorthand/climate/borders/entrances/facilities/creatures; Quest adds quest_type/objective/reward/trigger)"
     ]
+  },
+  {
+    "version": "v1.0",
+    "date": "2026-07-20",
+    "changes": [
+      "Populated data/items.json, completing every file in the v1.0 spec's project structure",
+      "Scoped items.json to what isn't already covered by a dedicated file: the wiki's Category:Items page confirms it has 601 entries, but the overwhelming majority are weapons/armor/accessories/food/materials already captured in their own files",
+      "Included all 20 Potions with fully verified craftability and effect text from the Potions wiki page (14 craftable at the Alchemist's Pot, 6 stat potions found/bought only)",
+      "Included 13 Trade/Travel/Magic item examples (e.g. Elven Coin, Dimensional Tablet, Equipment Blueprint) that the wiki's own Category:Items page names as representative of those roles; these are catalog-level only, not individually page-verified",
+      "This is a v1.0 in the sense of 'every file in the spec now has real, sourced content' — it is not a claim of exhaustive coverage: many individual item pages across weapons/armor/monsters/bosses/buildings remain catalog-level only and are flagged as such in their own notes fields throughout the dataset",
+      "Remaining follow-up work for a stricter v1.0 would be: verifying per-item stats for the ~125 unverified weapons and ~95 unverified armor/accessory items, classifying the ~180 catalog-only buildings and ~80 catalog-only monsters, and expanding items.json further if a fuller inventory list is needed"
+    ]
   }
 ]

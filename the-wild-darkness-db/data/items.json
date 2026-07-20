@@ -1,1 +1,530 @@
-[]
+[
+  {
+    "id": "healing_potion",
+    "name_en": "Healing Potion",
+    "name_th": null,
+    "description": "Upon drinking, fully recovers HP and energy, and removes any debuffs. Resistant to all debuffs for a period of time (Debuff Resistance: 50). Cures just about every disease.",
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Potions"
+    ],
+    "updated_at": "2026-07-20",
+    "item_type": "potion",
+    "craftable": true,
+    "craft_source": "Alchemist's Pot",
+    "effect": "Upon drinking, fully recovers HP and energy, and removes any debuffs. Resistant to all debuffs for a period of time (Debuff Resistance: 50). Cures just about every disease.",
+    "notes": null
+  },
+  {
+    "id": "energy_potion",
+    "name_en": "Energy Potion",
+    "name_th": null,
+    "description": "Drinking increases energy recovery rate and decreases Magic instability for 120AP.",
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Potions"
+    ],
+    "updated_at": "2026-07-20",
+    "item_type": "potion",
+    "craftable": true,
+    "craft_source": "Alchemist's Pot",
+    "effect": "Drinking increases energy recovery rate and decreases Magic instability for 120AP.",
+    "notes": null
+  },
+  {
+    "id": "recovery_potion",
+    "name_en": "Recovery Potion",
+    "name_th": null,
+    "description": "Upon drinking, HP slowly recovers (same rate/amount as the First-aid Bandage); cures bleeding and other diseases.",
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Potions"
+    ],
+    "updated_at": "2026-07-20",
+    "item_type": "potion",
+    "craftable": true,
+    "craft_source": "Alchemist's Pot",
+    "effect": "Upon drinking, HP slowly recovers (same rate/amount as the First-aid Bandage); cures bleeding and other diseases.",
+    "notes": null
+  },
+  {
+    "id": "purification_potion",
+    "name_en": "Purification Potion",
+    "name_th": null,
+    "description": "Drinking removes all debuffs (excluding hunger, etc.) and grants resistance to all debuffs for a period of time. Wiki note: the in-game description is not fully accurate — it purifies some debuffs but cures hardly anything except Cursed and Poisoned status.",
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Potions"
+    ],
+    "updated_at": "2026-07-20",
+    "item_type": "potion",
+    "craftable": true,
+    "craft_source": "Alchemist's Pot",
+    "effect": "Drinking removes all debuffs (excluding hunger, etc.) and grants resistance to all debuffs for a period of time. Wiki note: the in-game description is not fully accurate — it purifies some debuffs but cures hardly anything except Cursed and Poisoned status.",
+    "notes": null
+  },
+  {
+    "id": "fire_potion",
+    "name_en": "Fire Potion",
+    "name_th": null,
+    "description": "Upon drinking, you catch on fire. Can be used on weapons.",
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Potions"
+    ],
+    "updated_at": "2026-07-20",
+    "item_type": "potion",
+    "craftable": true,
+    "craft_source": "Alchemist's Pot",
+    "effect": "Upon drinking, you catch on fire. Can be used on weapons.",
+    "notes": null
+  },
+  {
+    "id": "frost_potion",
+    "name_en": "Frost Potion",
+    "name_th": null,
+    "description": "Upon drinking, you freeze. Can be used on weapons.",
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Potions"
+    ],
+    "updated_at": "2026-07-20",
+    "item_type": "potion",
+    "craftable": true,
+    "craft_source": "Alchemist's Pot",
+    "effect": "Upon drinking, you freeze. Can be used on weapons.",
+    "notes": null
+  },
+  {
+    "id": "warmth_potion",
+    "name_en": "Warmth Potion",
+    "name_th": null,
+    "description": "Upon drinking, body temperature increases for a period of time.",
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Potions"
+    ],
+    "updated_at": "2026-07-20",
+    "item_type": "potion",
+    "craftable": true,
+    "craft_source": "Alchemist's Pot",
+    "effect": "Upon drinking, body temperature increases for a period of time.",
+    "notes": null
+  },
+  {
+    "id": "ice_potion",
+    "name_en": "Ice Potion",
+    "name_th": null,
+    "description": "Upon drinking, body temperature decreases for a period of time.",
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Potions"
+    ],
+    "updated_at": "2026-07-20",
+    "item_type": "potion",
+    "craftable": true,
+    "craft_source": "Alchemist's Pot",
+    "effect": "Upon drinking, body temperature decreases for a period of time.",
+    "notes": null
+  },
+  {
+    "id": "poison_potion",
+    "name_en": "Poison Potion",
+    "name_th": null,
+    "description": "Upon drinking, you become poisoned. Can be used on weapons.",
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Potions"
+    ],
+    "updated_at": "2026-07-20",
+    "item_type": "potion",
+    "craftable": true,
+    "craft_source": "Alchemist's Pot",
+    "effect": "Upon drinking, you become poisoned. Can be used on weapons.",
+    "notes": null
+  },
+  {
+    "id": "invisibility_potion",
+    "name_en": "Invisibility Potion",
+    "name_th": null,
+    "description": "Drink to become invisible; invisibility increases stealth and enemies don't see you unless attacked. Any attack made while invisible is a surprise attack, increasing damage.",
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Potions"
+    ],
+    "updated_at": "2026-07-20",
+    "item_type": "potion",
+    "craftable": true,
+    "craft_source": "Alchemist's Pot",
+    "effect": "Drink to become invisible; invisibility increases stealth and enemies don't see you unless attacked. Any attack made while invisible is a surprise attack, increasing damage.",
+    "notes": null
+  },
+  {
+    "id": "courage_potion",
+    "name_en": "Courage Potion",
+    "name_th": null,
+    "description": "Drinking increases ATK (exact amount not documented on the wiki).",
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Potions"
+    ],
+    "updated_at": "2026-07-20",
+    "item_type": "potion",
+    "craftable": true,
+    "craft_source": "Alchemist's Pot",
+    "effect": "Drinking increases ATK (exact amount not documented on the wiki).",
+    "notes": null
+  },
+  {
+    "id": "swiftness_potion",
+    "name_en": "Swiftness Potion",
+    "name_th": null,
+    "description": "Drinking increases Movement Speed (10) and EVA (30).",
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Potions"
+    ],
+    "updated_at": "2026-07-20",
+    "item_type": "potion",
+    "craftable": true,
+    "craft_source": "Alchemist's Pot",
+    "effect": "Drinking increases Movement Speed (10) and EVA (30).",
+    "notes": null
+  },
+  {
+    "id": "dark_potion",
+    "name_en": "Dark Potion",
+    "name_th": null,
+    "description": "Upon drinking, darkness consumes you: increases Dark attack, grants a chance to apply Cursed status to enemies, reduces Divine resistance, reduces Magic Instability. Soldier's Spirits and Champion's Spirits will attack you from their respective statues while active.",
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Potions"
+    ],
+    "updated_at": "2026-07-20",
+    "item_type": "potion",
+    "craftable": true,
+    "craft_source": "Alchemist's Pot",
+    "effect": "Upon drinking, darkness consumes you: increases Dark attack, grants a chance to apply Cursed status to enemies, reduces Divine resistance, reduces Magic Instability. Soldier's Spirits and Champion's Spirits will attack you from their respective statues while active.",
+    "notes": null
+  },
+  {
+    "id": "holy_water",
+    "name_en": "Holy Water",
+    "name_th": null,
+    "description": "Cures Magic Addiction or Cursed status. Unlike other potions, can be carried in a Cooking Bag like normal water bottles.",
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Potions"
+    ],
+    "updated_at": "2026-07-20",
+    "item_type": "potion",
+    "craftable": true,
+    "craft_source": "Alchemist's Pot",
+    "effect": "Cures Magic Addiction or Cursed status. Unlike other potions, can be carried in a Cooking Bag like normal water bottles.",
+    "notes": null
+  },
+  {
+    "id": "agility_potion",
+    "name_en": "Agility Potion",
+    "name_th": null,
+    "description": "Drinking permanently increases Agility (AGI) by 1.",
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Potions"
+    ],
+    "updated_at": "2026-07-20",
+    "item_type": "potion",
+    "craftable": false,
+    "craft_source": "Found or bought only (also has a rare chance to be produced when crafting any potion at the Alchemist's Pot)",
+    "effect": "Drinking permanently increases Agility (AGI) by 1.",
+    "notes": null
+  },
+  {
+    "id": "intellect_potion",
+    "name_en": "Intellect Potion",
+    "name_th": null,
+    "description": "Drinking permanently increases Intellect (INT) by 1.",
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Potions"
+    ],
+    "updated_at": "2026-07-20",
+    "item_type": "potion",
+    "craftable": false,
+    "craft_source": "Found or bought only (also has a rare chance to be produced when crafting any potion at the Alchemist's Pot)",
+    "effect": "Drinking permanently increases Intellect (INT) by 1.",
+    "notes": null
+  },
+  {
+    "id": "stamina_potion",
+    "name_en": "Stamina Potion",
+    "name_th": null,
+    "description": "Drinking permanently increases Stamina by 1.",
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Potions"
+    ],
+    "updated_at": "2026-07-20",
+    "item_type": "potion",
+    "craftable": false,
+    "craft_source": "Found or bought only (also has a rare chance to be produced when crafting any potion at the Alchemist's Pot)",
+    "effect": "Drinking permanently increases Stamina by 1.",
+    "notes": null
+  },
+  {
+    "id": "strength_potion",
+    "name_en": "Strength Potion",
+    "name_th": null,
+    "description": "Drinking permanently increases Strength by 1.",
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Potions"
+    ],
+    "updated_at": "2026-07-20",
+    "item_type": "potion",
+    "craftable": false,
+    "craft_source": "Found or bought only (also has a rare chance to be produced when crafting any potion at the Alchemist's Pot)",
+    "effect": "Drinking permanently increases Strength by 1.",
+    "notes": null
+  },
+  {
+    "id": "luck_potion",
+    "name_en": "Luck Potion",
+    "name_th": null,
+    "description": "Drinking permanently increases Luck by 1.",
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Potions"
+    ],
+    "updated_at": "2026-07-20",
+    "item_type": "potion",
+    "craftable": false,
+    "craft_source": "Found or bought only (also has a rare chance to be produced when crafting any potion at the Alchemist's Pot)",
+    "effect": "Drinking permanently increases Luck by 1.",
+    "notes": null
+  },
+  {
+    "id": "stat_potion",
+    "name_en": "Stat Potion",
+    "name_th": null,
+    "description": "Drinking permanently increases a random stat (Intellect, Stamina, Strength, or Luck) by 1.",
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Potions"
+    ],
+    "updated_at": "2026-07-20",
+    "item_type": "potion",
+    "craftable": false,
+    "craft_source": "Found or bought only (also has a rare chance to be produced when crafting any potion at the Alchemist's Pot)",
+    "effect": "Drinking permanently increases a random stat (Intellect, Stamina, Strength, or Luck) by 1.",
+    "notes": null
+  },
+  {
+    "id": "elven_coin",
+    "name_en": "Elven Coin",
+    "name_th": null,
+    "description": "Used to trade with Merchants.",
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Items"
+    ],
+    "updated_at": "2026-07-20",
+    "item_type": "trade",
+    "craftable": null,
+    "craft_source": null,
+    "effect": null,
+    "notes": "Only confirmed to exist via the Category:Items page's own description of item roles (Trade/Travel/Magic examples); this item's own wiki page has not been individually verified."
+  },
+  {
+    "id": "sashimi",
+    "name_en": "Sashimi",
+    "name_th": null,
+    "description": "A cuisine item noted by the wiki as particularly useful for trading with Merchants (in addition to being edible).",
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Items"
+    ],
+    "updated_at": "2026-07-20",
+    "item_type": "trade",
+    "craftable": null,
+    "craft_source": null,
+    "effect": null,
+    "notes": "Only confirmed to exist via the Category:Items page's own description of item roles (Trade/Travel/Magic examples); this item's own wiki page has not been individually verified."
+  },
+  {
+    "id": "dungeon_owners_lost_property",
+    "name_en": "Dungeon Owner's Lost Property",
+    "name_th": null,
+    "description": "Traded with Merchants.",
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Items"
+    ],
+    "updated_at": "2026-07-20",
+    "item_type": "trade",
+    "craftable": null,
+    "craft_source": null,
+    "effect": null,
+    "notes": "Only confirmed to exist via the Category:Items page's own description of item roles (Trade/Travel/Magic examples); this item's own wiki page has not been individually verified."
+  },
+  {
+    "id": "rusted_door_key",
+    "name_en": "Rusted Door Key",
+    "name_th": null,
+    "description": "Unlocks certain doors/locations.",
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Items"
+    ],
+    "updated_at": "2026-07-20",
+    "item_type": "travel",
+    "craftable": null,
+    "craft_source": null,
+    "effect": null,
+    "notes": "Only confirmed to exist via the Category:Items page's own description of item roles (Trade/Travel/Magic examples); this item's own wiki page has not been individually verified."
+  },
+  {
+    "id": "dynamite",
+    "name_en": "Dynamite",
+    "name_th": null,
+    "description": "Used to clear obstructions (e.g. blocked passages) to unlock new areas.",
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Items"
+    ],
+    "updated_at": "2026-07-20",
+    "item_type": "travel",
+    "craftable": null,
+    "craft_source": null,
+    "effect": null,
+    "notes": "Only confirmed to exist via the Category:Items page's own description of item roles (Trade/Travel/Magic examples); this item's own wiki page has not been individually verified."
+  },
+  {
+    "id": "dimensional_tablet",
+    "name_en": "Dimensional Tablet",
+    "name_th": null,
+    "description": "Unlocks travel to certain endgame locations (e.g. via the Mysterious Megalith).",
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Items"
+    ],
+    "updated_at": "2026-07-20",
+    "item_type": "travel",
+    "craftable": null,
+    "craft_source": null,
+    "effect": null,
+    "notes": "Only confirmed to exist via the Category:Items page's own description of item roles (Trade/Travel/Magic examples); this item's own wiki page has not been individually verified."
+  },
+  {
+    "id": "dwarf_relic",
+    "name_en": "Dwarf Relic",
+    "name_th": null,
+    "description": "Unlocks progress/areas tied to the Dwarf Ruins storyline.",
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Items"
+    ],
+    "updated_at": "2026-07-20",
+    "item_type": "travel",
+    "craftable": null,
+    "craft_source": null,
+    "effect": null,
+    "notes": "Only confirmed to exist via the Category:Items page's own description of item roles (Trade/Travel/Magic examples); this item's own wiki page has not been individually verified."
+  },
+  {
+    "id": "spirit_machine_fragments",
+    "name_en": "Spirit Machine Fragments",
+    "name_th": null,
+    "description": "Unlocks progress tied to Spirit Land content.",
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Items"
+    ],
+    "updated_at": "2026-07-20",
+    "item_type": "travel",
+    "craftable": null,
+    "craft_source": null,
+    "effect": null,
+    "notes": "Only confirmed to exist via the Category:Items page's own description of item roles (Trade/Travel/Magic examples); this item's own wiki page has not been individually verified."
+  },
+  {
+    "id": "vision_blueprint",
+    "name_en": "Vision Blueprint",
+    "name_th": null,
+    "description": "Enhances the level, grade, or attributes of Equipment.",
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Items"
+    ],
+    "updated_at": "2026-07-20",
+    "item_type": "magic",
+    "craftable": null,
+    "craft_source": null,
+    "effect": null,
+    "notes": "Only confirmed to exist via the Category:Items page's own description of item roles (Trade/Travel/Magic examples); this item's own wiki page has not been individually verified."
+  },
+  {
+    "id": "magic_essence",
+    "name_en": "Magic Essence",
+    "name_th": null,
+    "description": "Used to enhance equipment attributes.",
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Items"
+    ],
+    "updated_at": "2026-07-20",
+    "item_type": "magic",
+    "craftable": null,
+    "craft_source": null,
+    "effect": null,
+    "notes": "Only confirmed to exist via the Category:Items page's own description of item roles (Trade/Travel/Magic examples); this item's own wiki page has not been individually verified."
+  },
+  {
+    "id": "incantations",
+    "name_en": "Incantations",
+    "name_th": null,
+    "description": "Single-use paper-based spells; can affect the player, enemies, equipment, or spawn items/creatures.",
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Items"
+    ],
+    "updated_at": "2026-07-20",
+    "item_type": "magic",
+    "craftable": null,
+    "craft_source": null,
+    "effect": null,
+    "notes": "Only confirmed to exist via the Category:Items page's own description of item roles (Trade/Travel/Magic examples); this item's own wiki page has not been individually verified."
+  },
+  {
+    "id": "equipment_blueprint",
+    "name_en": "Equipment Blueprint",
+    "name_th": null,
+    "description": "Improves the player's chances at crafting better equipment.",
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Items"
+    ],
+    "updated_at": "2026-07-20",
+    "item_type": "magic",
+    "craftable": null,
+    "craft_source": null,
+    "effect": null,
+    "notes": "Only confirmed to exist via the Category:Items page's own description of item roles (Trade/Travel/Magic examples); this item's own wiki page has not been individually verified."
+  },
+  {
+    "id": "artifact_blueprint",
+    "name_en": "Artifact Blueprint",
+    "name_th": null,
+    "description": "Improves the player's chances at crafting Artifact-grade equipment.",
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Items"
+    ],
+    "updated_at": "2026-07-20",
+    "item_type": "magic",
+    "craftable": null,
+    "craft_source": null,
+    "effect": null,
+    "notes": "Only confirmed to exist via the Category:Items page's own description of item roles (Trade/Travel/Magic examples); this item's own wiki page has not been individually verified."
+  }
+]

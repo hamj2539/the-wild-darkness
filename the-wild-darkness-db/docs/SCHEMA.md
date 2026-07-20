@@ -147,9 +147,22 @@ names.
 ```
 
 `armor.json`, `accessories.json`, `materials.json`, `maps.json`,
-`buildings.json`, `quests.json`, and `items.json` do not have a schema
-defined yet in the v1.0 spec — extend the common schema for these until
-a dedicated schema is confirmed.
+`buildings.json`, `maps.json`, `quests.json`, and `items.json` are not
+covered by a schema in the v1.0 spec. Each extends the common schema
+with the fields actually confirmed from the wiki:
+
+- **Building**: `category`, `craft_recipe`, `tools_required`,
+  `required_technology`, `unlocked_technology`
+- **Map**: `region_type`, `shorthand`, `climate`, `borders_standard`,
+  `borders_difficult`, `entrances`, `facilities`, `creatures`
+- **Quest**: `quest_type`, `objective`, `reward`, `trigger`
+- **Item**: `item_type`, `craftable`, `craft_source`, `effect`
+
+`weapons.json`, `armor.json`, `accessories.json`, `monsters.json`, and
+`bosses.json` also carry a few extension fields beyond their documented
+schema (e.g. `hit`/`required_strength` on weapons, `armor_type`/`slot`
+on armor, `also_known_as`/`behavior` on bosses) — these mirror data
+points the wiki actually exposes per item.
 
 ## Data rules
 
