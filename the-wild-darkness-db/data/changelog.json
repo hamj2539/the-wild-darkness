@@ -7,5 +7,15 @@
       "Empty data files created for all entity types",
       "Schema documentation added in docs/SCHEMA.md"
     ]
+  },
+  {
+    "version": "v0.2",
+    "date": "2026-07-20",
+    "changes": [
+      "Populated data/characters.json with all 16 classes (stats, unlock conditions, totem slot order, passive skills) sourced from the official Fandom wiki (Classes, Passive Skills pages)",
+      "Populated data/totems.json with all 61 totems across Battle/Magic/Survival categories and Normal/Rare/Epic/Legendary rarities, sourced from the official Fandom wiki",
+      "Per-level numeric scaling and max_level were not extractable from the wiki (image/table data) and are left as null pending a verifiable source",
+      "Thai display names (name_th) left as null pending verified translation"
+    ]
   }
 ]

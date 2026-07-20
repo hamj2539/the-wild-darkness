@@ -5,8 +5,9 @@ built for reuse across a website, app, Excel, PDF, and wiki.
 
 ## Status
 
-Currently at **v0.1** — project structure only. All `data/*.json` files are
-empty arrays; game data has not been entered yet (see [Data Rules](#data-rules)).
+Currently at **v0.2** — `characters.json` (16 classes) and `totems.json`
+(61 totems) are populated from the official Fandom wiki. All other
+`data/*.json` files are still empty arrays (see [Data Rules](#data-rules)).
 
 ## Structure
 

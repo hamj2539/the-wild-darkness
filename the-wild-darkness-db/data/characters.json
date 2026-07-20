@@ -1,1 +1,818 @@
-[]
+[
+  {
+    "id": "adventurer",
+    "name_en": "Adventurer",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Classes",
+      "https://the-wild-darkness.fandom.com/wiki/Passive_Skills"
+    ],
+    "updated_at": "2026-07-20",
+    "unlock_condition": "None",
+    "unlock_star_gems_cost": null,
+    "role": null,
+    "stats": {
+      "str": 10,
+      "agi": 11,
+      "int": 10,
+      "sta": 10,
+      "luck": 12
+    },
+    "totem_slots": [
+      "survival",
+      "battle",
+      "magic"
+    ],
+    "passive_skills": [
+      {
+        "name_en": "Torch Stand",
+        "name_th": null,
+        "description": "Increases torch time. Increased Torch Duration: 27.5% / 30% / ??",
+        "notes": null
+      },
+      {
+        "name_en": "Fresh Morning",
+        "name_th": null,
+        "description": "Increases HP and fatigue recovery when sleeping. Reduce fatigue while sleeping: 10.5% / 11% / ??. Health recovery when sleeping: 26.25% / 27.5% / ??",
+        "notes": null
+      },
+      {
+        "name_en": "Adventurer's Sensation",
+        "name_th": null,
+        "description": "Grants you a Scan Bonus. Scan: 10.5 / 11 / ??",
+        "notes": null
+      }
+    ],
+    "starting_items": null,
+    "recommended_builds": null,
+    "tips": null,
+    "notes": null
+  },
+  {
+    "id": "warrior",
+    "name_en": "Warrior",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Classes",
+      "https://the-wild-darkness.fandom.com/wiki/Passive_Skills"
+    ],
+    "updated_at": "2026-07-20",
+    "unlock_condition": "Repair Ruins of Light",
+    "unlock_star_gems_cost": 100,
+    "role": null,
+    "stats": {
+      "str": 12,
+      "agi": 11,
+      "int": 9,
+      "sta": 11,
+      "luck": 10
+    },
+    "totem_slots": [
+      "battle",
+      "survival",
+      "magic"
+    ],
+    "passive_skills": [
+      {
+        "name_en": "Combat Barrier",
+        "name_th": null,
+        "description": "Grants you armor's DEF bonus. DEF increased: 16.5% / 18% / ??",
+        "notes": null
+      },
+      {
+        "name_en": "Master of Arms",
+        "name_th": null,
+        "description": "Starts with armor mastery. You can learn 1 more level of shield attack skill. Defense Mastery: 1 / 2 / ??. Shield block chance: 0.06 / 0.06 / ??",
+        "notes": null
+      },
+      {
+        "name_en": "Basic Equipment",
+        "name_th": null,
+        "description": "Starts with adjacent weapon mastery, and increases chain attack chance. You can learn 1 more level of adjacent attack skill. Sword Mastery: 1 / 2 / ??. Blunt Weapon Mastery: 1 / 2 / ??. Increases one-handed weapon chain attack: 2.2% / 2.4% / ??. Increases two-handed weapon chain attack: 2.2% / 2.4% / ??",
+        "notes": null
+      }
+    ],
+    "starting_items": null,
+    "recommended_builds": null,
+    "tips": null,
+    "notes": null
+  },
+  {
+    "id": "barbarian",
+    "name_en": "Barbarian",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Classes",
+      "https://the-wild-darkness.fandom.com/wiki/Passive_Skills"
+    ],
+    "updated_at": "2026-07-20",
+    "unlock_condition": "Days survived: 30",
+    "unlock_star_gems_cost": 300,
+    "role": null,
+    "stats": {
+      "str": 11,
+      "agi": 10,
+      "int": 9,
+      "sta": 12,
+      "luck": 11
+    },
+    "totem_slots": [
+      "survival",
+      "battle",
+      "magic"
+    ],
+    "passive_skills": [
+      {
+        "name_en": "Barbaric Instinct",
+        "name_th": null,
+        "description": "Increases survival instinct activation.",
+        "notes": null
+      },
+      {
+        "name_en": "Barbaric Blood",
+        "name_th": null,
+        "description": "Increases resistance to poison and disease.",
+        "notes": null
+      },
+      {
+        "name_en": "Barbaric Arms",
+        "name_th": null,
+        "description": "Blunt weapon mastery starts from 1. Two-handed weapon's damage increased.",
+        "notes": null
+      }
+    ],
+    "starting_items": null,
+    "recommended_builds": null,
+    "tips": null,
+    "notes": null
+  },
+  {
+    "id": "wizard",
+    "name_en": "Wizard",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Classes",
+      "https://the-wild-darkness.fandom.com/wiki/Passive_Skills"
+    ],
+    "updated_at": "2026-07-20",
+    "unlock_condition": "Alchemist's Pot Constructed",
+    "unlock_star_gems_cost": 600,
+    "role": null,
+    "stats": {
+      "str": 9,
+      "agi": 10,
+      "int": 15,
+      "sta": 9,
+      "luck": 10
+    },
+    "totem_slots": [
+      "magic",
+      "survival",
+      "battle"
+    ],
+    "passive_skills": [
+      {
+        "name_en": "Magic Familiarization",
+        "name_th": null,
+        "description": "Increases magic damage.",
+        "notes": null
+      },
+      {
+        "name_en": "Transfer Energy Recovery",
+        "name_th": null,
+        "description": "Recovers a certain amount of staff recharge upon sleeping.",
+        "notes": null
+      },
+      {
+        "name_en": "Basic Magic",
+        "name_th": null,
+        "description": "Starts with knowledge of fire / ice / electric spell.",
+        "notes": null
+      }
+    ],
+    "starting_items": null,
+    "recommended_builds": null,
+    "tips": null,
+    "notes": null
+  },
+  {
+    "id": "hunter",
+    "name_en": "Hunter",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Classes",
+      "https://the-wild-darkness.fandom.com/wiki/Passive_Skills"
+    ],
+    "updated_at": "2026-07-20",
+    "unlock_condition": "Days survived: 100",
+    "unlock_star_gems_cost": 1000,
+    "role": null,
+    "stats": {
+      "str": 10,
+      "agi": 12,
+      "int": 10,
+      "sta": 10,
+      "luck": 11
+    },
+    "totem_slots": [
+      "battle",
+      "survival",
+      "magic"
+    ],
+    "passive_skills": [
+      {
+        "name_en": "Survival in the Wild",
+        "name_th": null,
+        "description": "Increases vegetable gathering efficiency and meat acquisition.",
+        "notes": null
+      },
+      {
+        "name_en": "Hunter's Instinct",
+        "name_th": null,
+        "description": "Increases field of view when in alert mode.",
+        "notes": null
+      },
+      {
+        "name_en": "Equip Arrow",
+        "name_th": null,
+        "description": "Ranged weapon mastery starts from 1. Increases Ranged Hit.",
+        "notes": null
+      }
+    ],
+    "starting_items": null,
+    "recommended_builds": null,
+    "tips": null,
+    "notes": null
+  },
+  {
+    "id": "assassin",
+    "name_en": "Assassin",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Classes",
+      "https://the-wild-darkness.fandom.com/wiki/Passive_Skills"
+    ],
+    "updated_at": "2026-07-20",
+    "unlock_condition": "Days survived: 300",
+    "unlock_star_gems_cost": 1500,
+    "role": null,
+    "stats": {
+      "str": 10,
+      "agi": 12,
+      "int": 11,
+      "sta": 10,
+      "luck": 10
+    },
+    "totem_slots": [
+      "battle",
+      "magic",
+      "survival"
+    ],
+    "passive_skills": [
+      {
+        "name_en": "Assassination Strike",
+        "name_th": null,
+        "description": "Increases surprise attack damage.",
+        "notes": null
+      },
+      {
+        "name_en": "Vicious Poison",
+        "name_th": null,
+        "description": "Increases poison damage.",
+        "notes": null
+      },
+      {
+        "name_en": "Assassin's Knife",
+        "name_th": null,
+        "description": "Increased attack rate when equipped with daggers.",
+        "notes": null
+      }
+    ],
+    "starting_items": null,
+    "recommended_builds": null,
+    "tips": null,
+    "notes": null
+  },
+  {
+    "id": "blacksmith",
+    "name_en": "Blacksmith",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Classes",
+      "https://the-wild-darkness.fandom.com/wiki/Passive_Skills"
+    ],
+    "updated_at": "2026-07-20",
+    "unlock_condition": "Ancient Mythril Forge Constructed",
+    "unlock_star_gems_cost": 2000,
+    "role": null,
+    "stats": {
+      "str": 11,
+      "agi": 10,
+      "int": 11,
+      "sta": 11,
+      "luck": 10
+    },
+    "totem_slots": [
+      "survival",
+      "magic",
+      "battle"
+    ],
+    "passive_skills": [
+      {
+        "name_en": "Equipment recycling",
+        "name_th": null,
+        "description": "Increases Repair Bonus.",
+        "notes": null
+      },
+      {
+        "name_en": "Artisan's Creativity",
+        "name_th": null,
+        "description": "Increases chance to enhance or acquire rare items upon crafting equipment.",
+        "notes": null
+      },
+      {
+        "name_en": "Artisan's Passion",
+        "name_th": null,
+        "description": "Enhances equipment upgrade ability.",
+        "notes": null
+      }
+    ],
+    "starting_items": null,
+    "recommended_builds": null,
+    "tips": null,
+    "notes": null
+  },
+  {
+    "id": "divine_warrior",
+    "name_en": "Divine Warrior",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Classes",
+      "https://the-wild-darkness.fandom.com/wiki/Passive_Skills"
+    ],
+    "updated_at": "2026-07-20",
+    "unlock_condition": "Dark Lord Killed",
+    "unlock_star_gems_cost": 3000,
+    "role": null,
+    "stats": {
+      "str": 11,
+      "agi": 11,
+      "int": 10,
+      "sta": 11,
+      "luck": 10
+    },
+    "totem_slots": [
+      "battle",
+      "magic",
+      "survival"
+    ],
+    "passive_skills": [
+      {
+        "name_en": "Light Aura",
+        "name_th": null,
+        "description": "Glows itself under normal hunger status. (1 tile nearby)",
+        "notes": null
+      },
+      {
+        "name_en": "Light's Resistance",
+        "name_th": null,
+        "description": "Increases resistance to dark damage.",
+        "notes": null
+      },
+      {
+        "name_en": "Destiny of Light",
+        "name_th": null,
+        "description": "Begins with sword mastery of 1, and increases divine damage.",
+        "notes": null
+      }
+    ],
+    "starting_items": null,
+    "recommended_builds": null,
+    "tips": null,
+    "notes": null
+  },
+  {
+    "id": "monk",
+    "name_en": "Monk",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Classes",
+      "https://the-wild-darkness.fandom.com/wiki/Passive_Skills"
+    ],
+    "updated_at": "2026-07-20",
+    "unlock_condition": "By Adventurer class, Earth Spirit King killed.",
+    "unlock_star_gems_cost": 3000,
+    "role": null,
+    "stats": {
+      "str": 11,
+      "agi": 11,
+      "int": 10,
+      "sta": 11,
+      "luck": 10
+    },
+    "totem_slots": [
+      "survival",
+      "battle",
+      "magic"
+    ],
+    "passive_skills": [
+      {
+        "name_en": "Kikoken",
+        "name_th": null,
+        "description": "Available to use Fist Skill. (Can't use Melee Weapons, but stats will be applied)",
+        "notes": null
+      },
+      {
+        "name_en": "Vegetarian",
+        "name_th": null,
+        "description": "Consumes energy when eating meat food, and recovers energy when eating vegetable food.",
+        "notes": null
+      },
+      {
+        "name_en": "Meditation Breathing",
+        "name_th": null,
+        "description": null,
+        "notes": null
+      }
+    ],
+    "starting_items": null,
+    "recommended_builds": null,
+    "tips": null,
+    "notes": "Class Skills: Fast Hitting, Leap Attack, Blow of Conversion. NOTE: the Classes table lists this class's 3rd passive as 'Meditation Breathing', but the Passive Skills wiki page's Monk section 3rd entry is titled 'Destiny of Light' (likely a wiki naming inconsistency/reused title) with description 'When sleeping, can remove debuffs and recover from disease.' Left unresolved pending wiki clarification."
+  },
+  {
+    "id": "archer",
+    "name_en": "Archer",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Classes",
+      "https://the-wild-darkness.fandom.com/wiki/Passive_Skills"
+    ],
+    "updated_at": "2026-07-20",
+    "unlock_condition": "By Hunter class, Dark Lord of Terror killed",
+    "unlock_star_gems_cost": 3000,
+    "role": null,
+    "stats": {
+      "str": 11,
+      "agi": 12,
+      "int": 10,
+      "sta": 10,
+      "luck": 10
+    },
+    "totem_slots": [
+      "battle",
+      "survival",
+      "magic"
+    ],
+    "passive_skills": [
+      {
+        "name_en": "Battle Archery",
+        "name_th": null,
+        "description": "Increases ranged hit rate at a close range.",
+        "notes": null
+      },
+      {
+        "name_en": "Strong Bowstring",
+        "name_th": null,
+        "description": "Once attacking enemies in more than 1 slot range, has a certain chance to stun them.",
+        "notes": null
+      },
+      {
+        "name_en": "Equip Arrow",
+        "name_th": null,
+        "description": "Ranged weapon mastery starts from 1. Increases Ranged Hit.",
+        "notes": null
+      }
+    ],
+    "starting_items": null,
+    "recommended_builds": null,
+    "tips": null,
+    "notes": null
+  },
+  {
+    "id": "beast_tamer",
+    "name_en": "Beast Tamer",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Classes",
+      "https://the-wild-darkness.fandom.com/wiki/Passive_Skills"
+    ],
+    "updated_at": "2026-07-20",
+    "unlock_condition": "By Hunter class, enhance 10 beast(s)",
+    "unlock_star_gems_cost": 3000,
+    "role": null,
+    "stats": {
+      "str": 10,
+      "agi": 11,
+      "int": 11,
+      "sta": 11,
+      "luck": 10
+    },
+    "totem_slots": [
+      "battle",
+      "survival",
+      "magic"
+    ],
+    "passive_skills": [
+      {
+        "name_en": "Beast's Friend",
+        "name_th": null,
+        "description": "Makes it easier to tame beasts, and decreases the hunger of the beasts.",
+        "notes": null
+      },
+      {
+        "name_en": "Battle Companion",
+        "name_th": null,
+        "description": "Increase Beast's ATK. Also, increase chain attack once summoning beasts.",
+        "notes": null
+      },
+      {
+        "name_en": "Knowledge of the Wild",
+        "name_th": null,
+        "description": "Better EVA against Beast Monsters.",
+        "notes": null
+      }
+    ],
+    "starting_items": null,
+    "recommended_builds": null,
+    "tips": null,
+    "notes": null
+  },
+  {
+    "id": "necromancer",
+    "name_en": "Necromancer",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Classes",
+      "https://the-wild-darkness.fandom.com/wiki/Passive_Skills"
+    ],
+    "updated_at": "2026-07-20",
+    "unlock_condition": "Destroy all Netherworld Executioners as a Reincarnation LV. 3 Wizard",
+    "unlock_star_gems_cost": 3000,
+    "role": null,
+    "stats": {
+      "str": 10,
+      "agi": 11,
+      "int": 11,
+      "sta": 11,
+      "luck": 10
+    },
+    "totem_slots": [
+      "magic",
+      "survival",
+      "battle"
+    ],
+    "passive_skills": [
+      {
+        "name_en": "Necromancy",
+        "name_th": null,
+        "description": "Once the target dies, can bring it back to life as a skeleton, or turn it into a Skeleton item. (If the target is not a humanoid monster, has a 2/3 chance to succeed). Can summon a skeleton by adding in your blood.",
+        "notes": null
+      },
+      {
+        "name_en": "Blood Magic",
+        "name_th": null,
+        "description": "Recovers a bit of Energy once taking Damage.",
+        "notes": null
+      },
+      {
+        "name_en": "Deadly Frost",
+        "name_th": null,
+        "description": "Increases freeze chance of Frost Magic.",
+        "notes": null
+      }
+    ],
+    "starting_items": null,
+    "recommended_builds": null,
+    "tips": null,
+    "notes": null
+  },
+  {
+    "id": "dark_traitor",
+    "name_en": "Dark Traitor",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Classes",
+      "https://the-wild-darkness.fandom.com/wiki/Passive_Skills"
+    ],
+    "updated_at": "2026-07-20",
+    "unlock_condition": "By Divine Warrior class, Earth Spirit King killed",
+    "unlock_star_gems_cost": 3000,
+    "role": null,
+    "stats": {
+      "str": 11,
+      "agi": 10,
+      "int": 11,
+      "sta": 10,
+      "luck": 11
+    },
+    "totem_slots": [
+      "battle",
+      "magic",
+      "survival"
+    ],
+    "passive_skills": [
+      {
+        "name_en": "Contaminated Body",
+        "name_th": null,
+        "description": "Removes negative effects of spoiled food and gives you Dark Potion effects instead.",
+        "notes": null
+      },
+      {
+        "name_en": "Enemy of the Light",
+        "name_th": null,
+        "description": "Decreases energy consumption of Dark Magic. Certain chance to inflict stun on self when recovering or using Divine Magic.",
+        "notes": null
+      },
+      {
+        "name_en": "Shadow Companion",
+        "name_th": null,
+        "description": "Certain chance for shadows you kill to respawn as allies.",
+        "notes": null
+      }
+    ],
+    "starting_items": null,
+    "recommended_builds": null,
+    "tips": null,
+    "notes": null
+  },
+  {
+    "id": "berserker",
+    "name_en": "Berserker",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Classes",
+      "https://the-wild-darkness.fandom.com/wiki/Passive_Skills"
+    ],
+    "updated_at": "2026-07-20",
+    "unlock_condition": "Warrior: Ending 2, Barbarian: Ending 4",
+    "unlock_star_gems_cost": 3000,
+    "role": null,
+    "stats": {
+      "str": 12,
+      "agi": 10,
+      "int": 8,
+      "sta": 12,
+      "luck": 11
+    },
+    "totem_slots": [
+      "battle",
+      "survival",
+      "magic"
+    ],
+    "passive_skills": [
+      {
+        "name_en": "Vengeful Rage",
+        "name_th": null,
+        "description": "Each time you take damage, your Rage builds up. Hit decreases and ATK SPD increases.",
+        "notes": null
+      },
+      {
+        "name_en": "Rage Explosion",
+        "name_th": null,
+        "description": "When Rage builds up, there is a certain probability that it will explode, recover your body and make you stronger.",
+        "notes": null
+      },
+      {
+        "name_en": "Memories of Strong Revenge",
+        "name_th": null,
+        "description": "When HP is lower than 50%, Rage builds up faster and lasts longer.",
+        "notes": null
+      }
+    ],
+    "starting_items": null,
+    "recommended_builds": null,
+    "tips": null,
+    "notes": null
+  },
+  {
+    "id": "bard",
+    "name_en": "Bard",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Classes",
+      "https://the-wild-darkness.fandom.com/wiki/Passive_Skills"
+    ],
+    "updated_at": "2026-07-20",
+    "unlock_condition": "Adventurer: Endings 1, 2, 3 and 4",
+    "unlock_star_gems_cost": 3000,
+    "role": null,
+    "stats": {
+      "str": 9,
+      "agi": 12,
+      "int": 12,
+      "sta": 9,
+      "luck": 11
+    },
+    "totem_slots": [
+      "survival",
+      "battle",
+      "magic"
+    ],
+    "passive_skills": [
+      {
+        "name_en": "Magic Song",
+        "name_th": null,
+        "description": "Sing a magic song to cause random magic effects (stronger effects when drunk).",
+        "notes": null
+      },
+      {
+        "name_en": "Miscellaneous Knowledge",
+        "name_th": null,
+        "description": "Check an unidentified item to obtain it.",
+        "notes": null
+      },
+      {
+        "name_en": "Wanderer's Steps",
+        "name_th": null,
+        "description": "When attacked, EVA or movement speed sometimes increases. (EVA when hit: 5% chance. Increase movement speed when hit: 10% chance.)",
+        "notes": null
+      }
+    ],
+    "starting_items": null,
+    "recommended_builds": null,
+    "tips": null,
+    "notes": null
+  },
+  {
+    "id": "guardian",
+    "name_en": "Guardian",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Classes",
+      "https://the-wild-darkness.fandom.com/wiki/Passive_Skills"
+    ],
+    "updated_at": "2026-07-20",
+    "unlock_condition": "Blacksmith: Enhance and Equip Heavy Armor and Shield",
+    "unlock_star_gems_cost": 3000,
+    "role": null,
+    "stats": {
+      "str": 11,
+      "agi": 9,
+      "int": 10,
+      "sta": 12,
+      "luck": 11
+    },
+    "totem_slots": [
+      "battle",
+      "magic",
+      "survival"
+    ],
+    "passive_skills": [
+      {
+        "name_en": "Shield Expert",
+        "name_th": null,
+        "description": "Starts with Shield Mastery 1, and acquires Shield Blueprint once installing/upgrading Shield craft bench.",
+        "notes": null
+      },
+      {
+        "name_en": "Return as much as taken",
+        "name_th": null,
+        "description": "Adds DMG to Skill attacks for 5 turns once Shield Block is successful. Once skill is used, the buff will be gone.",
+        "notes": null
+      },
+      {
+        "name_en": "Shield Recovery",
+        "name_th": null,
+        "description": "Recovers HP at a certain chance once Shield Block is successful.",
+        "notes": null
+      }
+    ],
+    "starting_items": null,
+    "recommended_builds": null,
+    "tips": null,
+    "notes": "Class Skill: Shield Force Field."
+  }
+]

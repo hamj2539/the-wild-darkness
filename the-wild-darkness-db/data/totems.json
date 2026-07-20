@@ -1,1 +1,1161 @@
-[]
+[
+  {
+    "id": "jagged_blade_totem_battle",
+    "name_en": "Jagged Blade Totem",
+    "name_th": null,
+    "description": "Increases bleeding chance when attacking normally.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Battle_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "battle",
+    "rarity": "normal",
+    "max_level": null,
+    "effect": "Increases bleeding chance when attacking normally.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "courageous_totem_battle",
+    "name_en": "Courageous Totem",
+    "name_th": null,
+    "description": "Two-handed weapons' damage increased.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Battle_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "battle",
+    "rarity": "normal",
+    "max_level": null,
+    "effect": "Two-handed weapons' damage increased.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "iron_defense_totem_battle",
+    "name_en": "Iron Defense Totem",
+    "name_th": null,
+    "description": "Shield Block chance and Shield damage reduction increased.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Battle_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "battle",
+    "rarity": "normal",
+    "max_level": null,
+    "effect": "Shield Block chance and Shield damage reduction increased.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "martial_arts_totem_battle",
+    "name_en": "Martial Arts Totem",
+    "name_th": null,
+    "description": "Chance of physical damage critical damage is increased.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Battle_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "battle",
+    "rarity": "rare",
+    "max_level": null,
+    "effect": "Chance of physical damage critical damage is increased.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "surprise_attack_totem_battle",
+    "name_en": "Surprise Attack Totem",
+    "name_th": null,
+    "description": "Surprise attack's damage increased.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Battle_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "battle",
+    "rarity": "rare",
+    "max_level": null,
+    "effect": "Surprise attack's damage increased.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "berserk_totem_battle",
+    "name_en": "Berserk Totem",
+    "name_th": null,
+    "description": "Skill energy reduction and ATK damage is increased.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Battle_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "battle",
+    "rarity": "rare",
+    "max_level": null,
+    "effect": "Skill energy reduction and ATK damage is increased.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "passionate_totem_battle",
+    "name_en": "Passionate Totem",
+    "name_th": null,
+    "description": "Upon a CRIT, chance of Chain Attack is increased.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Battle_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "battle",
+    "rarity": "rare",
+    "max_level": null,
+    "effect": "Upon a CRIT, chance of Chain Attack is increased.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "parry_totem_battle",
+    "name_en": "Parry Totem",
+    "name_th": null,
+    "description": "Parry chance is increased and successful parry will reduce enemy's damage for a short period.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Battle_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "battle",
+    "rarity": "rare",
+    "max_level": null,
+    "effect": "Parry chance is increased and successful parry will reduce enemy's damage for a short period.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "counterattack_totem_battle",
+    "name_en": "Counterattack Totem",
+    "name_th": null,
+    "description": "Successful Shield Block, Parry, or Evasion will increase Counter chance and damage.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Battle_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "battle",
+    "rarity": "rare",
+    "max_level": null,
+    "effect": "Successful Shield Block, Parry, or Evasion will increase Counter chance and damage.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "fatal_blow_totem_battle",
+    "name_en": "Fatal Blow Totem",
+    "name_th": null,
+    "description": "When an enemy has low health, damage increased.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Battle_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "battle",
+    "rarity": "epic",
+    "max_level": null,
+    "effect": "When an enemy has low health, damage increased.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "cheap_shot_totem_battle",
+    "name_en": "Cheap Shot Totem",
+    "name_th": null,
+    "description": "Higher chance to CRIT on enemies Bleeding or Stunned.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Battle_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "battle",
+    "rarity": "epic",
+    "max_level": null,
+    "effect": "Higher chance to CRIT on enemies Bleeding or Stunned.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "guardian_totem_battle",
+    "name_en": "Guardian Totem",
+    "name_th": null,
+    "description": "Armor's Health bonus is increased.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Battle_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "battle",
+    "rarity": "epic",
+    "max_level": null,
+    "effect": "Armor's Health bonus is increased.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "spirit_protection_totem_battle",
+    "name_en": "Spirit Protection Totem",
+    "name_th": null,
+    "description": "Successful Shield Block, Parry, or Evasion will recover Energy.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Battle_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "battle",
+    "rarity": "epic",
+    "max_level": null,
+    "effect": "Successful Shield Block, Parry, or Evasion will recover Energy.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "battle_beast_totem_battle",
+    "name_en": "Battle Beast Totem",
+    "name_th": null,
+    "description": "Increase Beast's hunger recovery, and increase its ATK and health.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Battle_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "battle",
+    "rarity": "epic",
+    "max_level": null,
+    "effect": "Increase Beast's hunger recovery, and increase its ATK and health.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "thunderclap_totem_battle",
+    "name_en": "Thunderclap Totem",
+    "name_th": null,
+    "description": "Chance to stun when attacking.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Battle_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "battle",
+    "rarity": "legendary",
+    "max_level": null,
+    "effect": "Chance to stun when attacking.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "vampire_totem_battle",
+    "name_en": "Vampire Totem",
+    "name_th": null,
+    "description": "Recover Energy from damaging enemies. (Multiple hits will be summed up.)",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Battle_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "battle",
+    "rarity": "legendary",
+    "max_level": null,
+    "effect": "Recover Energy from damaging enemies. (Multiple hits will be summed up.)",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "forestall_totem_battle",
+    "name_en": "Forestall Totem",
+    "name_th": null,
+    "description": "When an enemy has full health, damage increased.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Battle_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "battle",
+    "rarity": "legendary",
+    "max_level": null,
+    "effect": "When an enemy has full health, damage increased.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "tactical_totem_battle",
+    "name_en": "Tactical Totem",
+    "name_th": null,
+    "description": "Successful Shield Block, Parry, or Dodge reduces the next skill's Energy Usage, and the skill cooldown disappears.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Battle_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "battle",
+    "rarity": "legendary",
+    "max_level": null,
+    "effect": "Successful Shield Block, Parry, or Dodge reduces the next skill's Energy Usage, and the skill cooldown disappears.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "spell_knowledge_totem_magic",
+    "name_en": "Spell Knowledge Totem",
+    "name_th": null,
+    "description": "Start the game with some knowledge about Incantations, and obtain additional Incantations when copying them.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Magic_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "magic",
+    "rarity": "normal",
+    "max_level": null,
+    "effect": "Start the game with some knowledge about Incantations, and obtain additional Incantations when copying them.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "magic_enhancement_totem_magic",
+    "name_en": "Magic Enhancement Totem",
+    "name_th": null,
+    "description": "Increases chance to enchant better attributes.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Magic_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "magic",
+    "rarity": "normal",
+    "max_level": null,
+    "effect": "Increases chance to enchant better attributes.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "magic_amplification_totem_magic",
+    "name_en": "Magic Amplification Totem",
+    "name_th": null,
+    "description": "When instability is increased, Magic CRIT chance and Magic CRIT DMG is increased.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Magic_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "magic",
+    "rarity": "normal",
+    "max_level": null,
+    "effect": "When instability is increased, Magic CRIT chance and Magic CRIT DMG is increased.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "frost_totem_magic",
+    "name_en": "Frost Totem",
+    "name_th": null,
+    "description": "Frost Magic DMG is increased. Strong resistance against hot and cold.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Magic_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "magic",
+    "rarity": "normal",
+    "max_level": null,
+    "effect": "Frost Magic DMG is increased. Strong resistance against hot and cold.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "alchemy_totem_magic",
+    "name_en": "Alchemy Totem",
+    "name_th": null,
+    "description": "Obtain additional Potions upon crafting and start the game with some potions identified.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Magic_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "magic",
+    "rarity": "rare",
+    "max_level": null,
+    "effect": "Obtain additional Potions upon crafting and start the game with some potions identified.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "lore_keeper_totem_magic",
+    "name_en": "Lore Keeper Totem",
+    "name_th": null,
+    "description": "Able to identify equipment upon obtaining them, and enhancement is boosted.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Magic_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "magic",
+    "rarity": "rare",
+    "max_level": null,
+    "effect": "Able to identify equipment upon obtaining them, and enhancement is boosted.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "mana_storm_totem_magic",
+    "name_en": "Mana Storm Totem",
+    "name_th": null,
+    "description": "Offensive magic Energy consumption and damage is increased.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Magic_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "magic",
+    "rarity": "rare",
+    "max_level": null,
+    "effect": "Offensive magic Energy consumption and damage is increased.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "fire_totem_magic",
+    "name_en": "Fire Totem",
+    "name_th": null,
+    "description": "Fire Magic DMG is increased. Bonfire, etc. duration is increased.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Magic_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "magic",
+    "rarity": "rare",
+    "max_level": null,
+    "effect": "Fire Magic DMG is increased. Bonfire, etc. duration is increased.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "poison_totem_magic",
+    "name_en": "Poison Totem",
+    "name_th": null,
+    "description": "Poison damage is increased. Ignore any negative potion effects, and resistance to poison and illness is increased.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Magic_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "magic",
+    "rarity": "rare",
+    "max_level": null,
+    "effect": "Poison damage is increased. Ignore any negative potion effects, and resistance to poison and illness is increased.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "battle_mage_totem_magic",
+    "name_en": "Battle Mage Totem",
+    "name_th": null,
+    "description": "Equipping armor will reduce Magic instability.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Magic_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "magic",
+    "rarity": "rare",
+    "max_level": null,
+    "effect": "Equipping armor will reduce Magic instability.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "magicians_totem_magic",
+    "name_en": "Magician's Totem",
+    "name_th": null,
+    "description": "Reduce Magic instability and Energy used when using the same magic consecutively.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Magic_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "magic",
+    "rarity": "rare",
+    "max_level": null,
+    "effect": "Reduce Magic instability and Energy used when using the same magic consecutively.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "destruction_magic_totem_magic",
+    "name_en": "Destruction Magic Totem",
+    "name_th": null,
+    "description": "Magic DMG is increased.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Magic_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "magic",
+    "rarity": "epic",
+    "max_level": null,
+    "effect": "Magic DMG is increased.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "electric_totem_magic",
+    "name_en": "Electric Totem",
+    "name_th": null,
+    "description": "Electric Magic DMG is increased. Your reflexes become heightened.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Magic_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "magic",
+    "rarity": "epic",
+    "max_level": null,
+    "effect": "Electric Magic DMG is increased. Your reflexes become heightened.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "light_totem_magic",
+    "name_en": "Light Totem",
+    "name_th": null,
+    "description": "Divine magic DMG is increased. Your Health and Energy rate recovery rate is increased by a light source.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Magic_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "magic",
+    "rarity": "epic",
+    "max_level": null,
+    "effect": "Divine magic DMG is increased. Your Health and Energy rate recovery rate is increased by a light source.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "energy_drain_totem_magic",
+    "name_en": "Energy Drain Totem",
+    "name_th": null,
+    "description": "Energy used for magic is decreased.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Magic_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "magic",
+    "rarity": "epic",
+    "max_level": null,
+    "effect": "Energy used for magic is decreased.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "incantation_totem_magic",
+    "name_en": "Incantation Totem",
+    "name_th": null,
+    "description": "Have a chance of retaining the Incantation recovering Energy.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Magic_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "magic",
+    "rarity": "legendary",
+    "max_level": null,
+    "effect": "Have a chance of retaining the Incantation recovering Energy.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "dark_totem_magic",
+    "name_en": "Dark Totem",
+    "name_th": null,
+    "description": "Dark Magic DMG is increased. Your Energy recovery rate is increased in the dark.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Magic_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "magic",
+    "rarity": "legendary",
+    "max_level": null,
+    "effect": "Dark Magic DMG is increased. Your Energy recovery rate is increased in the dark.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "concentration_totem_magic",
+    "name_en": "Concentration Totem",
+    "name_th": null,
+    "description": "Decrease Mana penalty and the chance of strange effect when instability is high.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Magic_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "magic",
+    "rarity": "legendary",
+    "max_level": null,
+    "effect": "Decrease Mana penalty and the chance of strange effect when instability is high.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "magic_barrier_totem_magic",
+    "name_en": "Magic Barrier Totem",
+    "name_th": null,
+    "description": "Absorb partial incoming damage using Energy.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Magic_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "magic",
+    "rarity": "legendary",
+    "max_level": null,
+    "effect": "Absorb partial incoming damage using Energy.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "strong_digestion_totem_survival",
+    "name_en": "Strong Digestion Totem",
+    "name_th": null,
+    "description": "Hunger recovery is increased, and Energy is recovered scaled to Hunger.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Survival_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "survival",
+    "rarity": "normal",
+    "max_level": null,
+    "effect": "Hunger recovery is increased, and Energy is recovered scaled to Hunger.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "lumberjack_totem_survival",
+    "name_en": "Lumberjack Totem",
+    "name_th": null,
+    "description": "Logging efficiency increased.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Survival_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "survival",
+    "rarity": "normal",
+    "max_level": null,
+    "effect": "Logging efficiency increased.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "farmer_totem_survival",
+    "name_en": "Farmer Totem",
+    "name_th": null,
+    "description": "Increased drop rate of strange seeds, and cultivate larger yields.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Survival_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "survival",
+    "rarity": "normal",
+    "max_level": null,
+    "effect": "Increased drop rate of strange seeds, and cultivate larger yields.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "life_totem_survival",
+    "name_en": "Life Totem",
+    "name_th": null,
+    "description": "Max health increased.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Survival_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "survival",
+    "rarity": "normal",
+    "max_level": null,
+    "effect": "Max health increased.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "retaliation_totem_survival",
+    "name_en": "Retaliation Totem",
+    "name_th": null,
+    "description": "Increased ATK upon successful shield block, parry, or evasion for a short period.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Survival_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "survival",
+    "rarity": "normal",
+    "max_level": null,
+    "effect": "Increased ATK upon successful shield block, parry, or evasion for a short period.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "artisans_knowledge_totem_survival",
+    "name_en": "Artisan's Knowledge Totem",
+    "name_th": null,
+    "description": "Recipes received upon constructing crafting buildings increased.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Survival_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "survival",
+    "rarity": "normal",
+    "max_level": null,
+    "effect": "Recipes received upon constructing crafting buildings increased.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "repair_master_totem_survival",
+    "name_en": "Repair Master Totem",
+    "name_th": null,
+    "description": "Item repair quantity increased.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Survival_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "survival",
+    "rarity": "normal",
+    "max_level": null,
+    "effect": "Item repair quantity increased.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "emergency_ration_totem_survival",
+    "name_en": "Emergency Ration Totem",
+    "name_th": null,
+    "description": "Receive an additional mission every 10 levels, in which you could get rations. (Receive 1 at the start of the game.)",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Survival_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "survival",
+    "rarity": "rare",
+    "max_level": null,
+    "effect": "Receive an additional mission every 10 levels, in which you could get rations. (Receive 1 at the start of the game.)",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "rare_mineral_totem_survival",
+    "name_en": "Rare Mineral Totem",
+    "name_th": null,
+    "description": "Mining rare minerals efficiency increased. (Gold Ore, Silver Ore, Platinum Ore, Mana Crystal)",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Survival_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "survival",
+    "rarity": "rare",
+    "max_level": null,
+    "effect": "Mining rare minerals efficiency increased. (Gold Ore, Silver Ore, Platinum Ore, Mana Crystal)",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "gatherer_totem_survival",
+    "name_en": "Gatherer Totem",
+    "name_th": null,
+    "description": "Gathering grass, herbs, or vegetable efficiency increased.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Survival_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "survival",
+    "rarity": "rare",
+    "max_level": null,
+    "effect": "Gathering grass, herbs, or vegetable efficiency increased.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "full_belly_warrior_totem_survival",
+    "name_en": "Full Belly Warrior Totem",
+    "name_th": null,
+    "description": "When full, damage is increased for a short period.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Survival_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "survival",
+    "rarity": "rare",
+    "max_level": null,
+    "effect": "When full, damage is increased for a short period.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "chef_totem_survival",
+    "name_en": "Chef Totem",
+    "name_th": null,
+    "description": "Cooked food's Health or Energy recovery is increased.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Survival_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "survival",
+    "rarity": "rare",
+    "max_level": null,
+    "effect": "Cooked food's Health or Energy recovery is increased.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "hardcore_fishers_totem_survival",
+    "name_en": "Hardcore Fisher's Totem",
+    "name_th": null,
+    "description": "Allows Fish Traps to catch larger fish.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Survival_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "survival",
+    "rarity": "rare",
+    "max_level": null,
+    "effect": "Allows Fish Traps to catch larger fish.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "tranquility_totem_survival",
+    "name_en": "Tranquility Totem",
+    "name_th": null,
+    "description": "Health recovery is increased upon Resting.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Survival_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "survival",
+    "rarity": "epic",
+    "max_level": null,
+    "effect": "Health recovery is increased upon Resting.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "miner_totem_survival",
+    "name_en": "Miner Totem",
+    "name_th": null,
+    "description": "Mining efficiency increased.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Survival_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "survival",
+    "rarity": "epic",
+    "max_level": null,
+    "effect": "Mining efficiency increased.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "barbarian_totem_survival",
+    "name_en": "Barbarian Totem",
+    "name_th": null,
+    "description": "Meat and leather drop is increased from hunting.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Survival_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "survival",
+    "rarity": "epic",
+    "max_level": null,
+    "effect": "Meat and leather drop is increased from hunting.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "forest_sentinel_totem_survival",
+    "name_en": "Forest Sentinel Totem",
+    "name_th": null,
+    "description": "Ranged ATK damage increased, proficient in bow crafting, number of arrows crafted and recovery is increased.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Survival_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "survival",
+    "rarity": "epic",
+    "max_level": null,
+    "effect": "Ranged ATK damage increased, proficient in bow crafting, number of arrows crafted and recovery is increased.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "mark_of_death_totem_survival",
+    "name_en": "Mark of Death Totem",
+    "name_th": null,
+    "description": "Physical, magic, critical damage is increased.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Survival_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "survival",
+    "rarity": "epic",
+    "max_level": null,
+    "effect": "Physical, magic, critical damage is increased.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "tracker_totem_survival",
+    "name_en": "Tracker Totem",
+    "name_th": null,
+    "description": "Wearing light armor increases stealth and Evasion.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Survival_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "survival",
+    "rarity": "epic",
+    "max_level": null,
+    "effect": "Wearing light armor increases stealth and Evasion.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "vigorous_work_totem_survival",
+    "name_en": "Vigorous Work Totem",
+    "name_th": null,
+    "description": "Decreases energy consumption of Gathering, Logging and Mining.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Survival_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "survival",
+    "rarity": "epic",
+    "max_level": null,
+    "effect": "Decreases energy consumption of Gathering, Logging and Mining.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "death_spirit_totem_survival",
+    "name_en": "Death Spirit Totem",
+    "name_th": null,
+    "description": "When you take damage, recover energy as much as the damage taken of your max health.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Survival_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "survival",
+    "rarity": "legendary",
+    "max_level": null,
+    "effect": "When you take damage, recover energy as much as the damage taken of your max health.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "artisans_touch_totem_survival",
+    "name_en": "Artisan's Touch Totem",
+    "name_th": null,
+    "description": "Increased chance to craft better weapons.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Survival_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "survival",
+    "rarity": "legendary",
+    "max_level": null,
+    "effect": "Increased chance to craft better weapons.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "satiety_fullness_totem_survival",
+    "name_en": "Satiety Fullness Totem",
+    "name_th": null,
+    "description": "Recovers more Health when character is not starving.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Survival_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "survival",
+    "rarity": "legendary",
+    "max_level": null,
+    "effect": "Recovers more Health when character is not starving.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  },
+  {
+    "id": "resource_totem_survival",
+    "name_en": "Resource Totem",
+    "name_th": null,
+    "description": "Materials needed to craft an item is decreased.",
+    "version": "1.3.13",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Survival_Totems",
+      "https://the-wild-darkness.fandom.com/wiki/Totems"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "survival",
+    "rarity": "legendary",
+    "max_level": null,
+    "effect": "Materials needed to craft an item is decreased.",
+    "scaling": null,
+    "recommended_classes": null,
+    "notes": null
+  }
+]
