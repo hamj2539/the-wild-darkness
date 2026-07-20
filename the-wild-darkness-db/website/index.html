@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Wild Darkness Database</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
+  <h1>The Wild Darkness <span>Database</span></h1>
+  <div class="topbar-search">
+    <input type="search" id="searchInput" placeholder="Search this category…" autocomplete="off">
+  </div>
+</header>
+
+<div class="layout">
+  <nav class="sidebar" id="sidebar">
+    <ul id="navList"></ul>
+    <div class="sidebar-footer">
+      <a href="https://the-wild-darkness.fandom.com" target="_blank" rel="noopener">Data source: official wiki</a>
+      <div id="versionLabel">v1.0</div>
+    </div>
+  </nav>
+
+  <main class="content">
+    <section id="homeView" class="view">
+      <h2>Overview</h2>
+      <p class="subtitle">A structured, version-controlled database of <em>The Wild Darkness</em> game data. Select a category from the menu to browse, search, and inspect entries.</p>
+      <div class="stat-grid" id="statGrid"></div>
+    </section>
+
+    <section id="listView" class="view" hidden>
+      <div class="list-header">
+        <h2 id="listTitle"></h2>
+        <span class="count-badge" id="listCount"></span>
+      </div>
+      <div class="card-grid" id="cardGrid"></div>
+      <p class="empty-state" id="emptyState" hidden>No entries match your search.</p>
+    </section>
+  </main>
+</div>
+
+<div class="modal-backdrop" id="modalBackdrop">
+  <div class="modal" role="dialog" aria-modal="true">
+    <button class="modal-close" id="modalClose" aria-label="Close">✕</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

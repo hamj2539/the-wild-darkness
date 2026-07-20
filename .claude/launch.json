@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "wild-darkness-web",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["the-wild-darkness-db/scripts/dev-server.js"],
+      "port": 8080
+    }
+  ]
+}

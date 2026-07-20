@@ -45,6 +45,19 @@ website/     Static site consuming data/
 See [`docs/SCHEMA.md`](docs/SCHEMA.md) for full field definitions per entity,
 and [`data/changelog.json`](data/changelog.json) for version history.
 
+## Website
+
+A static, searchable browser for the database lives in [`website/`](website).
+It's plain HTML/CSS/JS with no build step or dependencies — it fetches the
+JSON files in `data/` directly at runtime, so it must be served over HTTP
+(not opened as a `file://` URL). To run it locally:
+
+```
+node scripts/dev-server.js
+```
+
+Then open `http://localhost:8080/`.
+
 ## Coding rules
 
 - UTF-8, 2-space indentation, JSON only, snake_case keys
