@@ -840,6 +840,7 @@ window.WD_DATA = {
       "id": "jagged_blade_totem_battle",
       "name_en": "Jagged Blade Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a8/Jagged_Blade_Totem.jpg/revision/latest",
       "description": "Increases bleeding chance when attacking normally.",
       "version": "1.3.13",
       "source": [
@@ -859,6 +860,7 @@ window.WD_DATA = {
       "id": "courageous_totem_battle",
       "name_en": "Courageous Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/3f/Courageous_Totem.jpg/revision/latest",
       "description": "Two-handed weapons' damage increased.",
       "version": "1.3.13",
       "source": [
@@ -878,6 +880,7 @@ window.WD_DATA = {
       "id": "iron_defense_totem_battle",
       "name_en": "Iron Defense Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/95/Iron_Defence_Totem.jpg/revision/latest",
       "description": "Shield Block chance and Shield damage reduction increased.",
       "version": "1.3.13",
       "source": [
@@ -897,6 +900,7 @@ window.WD_DATA = {
       "id": "martial_arts_totem_battle",
       "name_en": "Martial Arts Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/fe/Martial_arts_totem.png/revision/latest",
       "description": "Chance of physical damage critical damage is increased.",
       "version": "1.3.13",
       "source": [
@@ -916,6 +920,7 @@ window.WD_DATA = {
       "id": "surprise_attack_totem_battle",
       "name_en": "Surprise Attack Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b0/Surprise_Attack_Totem.jpg/revision/latest",
       "description": "Surprise attack's damage increased.",
       "version": "1.3.13",
       "source": [
@@ -935,6 +940,7 @@ window.WD_DATA = {
       "id": "berserk_totem_battle",
       "name_en": "Berserk Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/cb/Berserk_totem.png/revision/latest",
       "description": "Skill energy reduction and ATK damage is increased.",
       "version": "1.3.13",
       "source": [
@@ -954,6 +960,7 @@ window.WD_DATA = {
       "id": "passionate_totem_battle",
       "name_en": "Passionate Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/76/Passionate_Totem.jpg/revision/latest",
       "description": "Upon a CRIT, chance of Chain Attack is increased.",
       "version": "1.3.13",
       "source": [
@@ -973,6 +980,7 @@ window.WD_DATA = {
       "id": "parry_totem_battle",
       "name_en": "Parry Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/55/Parry_totem.png/revision/latest",
       "description": "Parry chance is increased and successful parry will reduce enemy's damage for a short period.",
       "version": "1.3.13",
       "source": [
@@ -992,6 +1000,7 @@ window.WD_DATA = {
       "id": "counterattack_totem_battle",
       "name_en": "Counterattack Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/ed/Counterattack_Totem.jpg/revision/latest",
       "description": "Successful Shield Block, Parry, or Evasion will increase Counter chance and damage.",
       "version": "1.3.13",
       "source": [
@@ -1011,6 +1020,7 @@ window.WD_DATA = {
       "id": "fatal_blow_totem_battle",
       "name_en": "Fatal Blow Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/11/Fatal_Blow_Totem.jpg/revision/latest",
       "description": "When an enemy has low health, damage increased.",
       "version": "1.3.13",
       "source": [
@@ -1030,6 +1040,7 @@ window.WD_DATA = {
       "id": "cheap_shot_totem_battle",
       "name_en": "Cheap Shot Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e4/Cheap_shot_totem.png/revision/latest",
       "description": "Higher chance to CRIT on enemies Bleeding or Stunned.",
       "version": "1.3.13",
       "source": [
@@ -1049,6 +1060,7 @@ window.WD_DATA = {
       "id": "guardian_totem_battle",
       "name_en": "Guardian Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/84/Guardian_totem.png/revision/latest",
       "description": "Armor's Health bonus is increased.",
       "version": "1.3.13",
       "source": [
@@ -1068,6 +1080,7 @@ window.WD_DATA = {
       "id": "spirit_protection_totem_battle",
       "name_en": "Spirit Protection Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/cd/Spirit_protection_totem.png/revision/latest",
       "description": "Successful Shield Block, Parry, or Evasion will recover Energy.",
       "version": "1.3.13",
       "source": [
@@ -1087,6 +1100,7 @@ window.WD_DATA = {
       "id": "battle_beast_totem_battle",
       "name_en": "Battle Beast Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/bc/Battle_beast_totem.png/revision/latest",
       "description": "Increase Beast's hunger recovery, and increase its ATK and health.",
       "version": "1.3.13",
       "source": [
@@ -1106,6 +1120,7 @@ window.WD_DATA = {
       "id": "thunderclap_totem_battle",
       "name_en": "Thunderclap Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/df/Thunderclap_totem.png/revision/latest",
       "description": "Chance to stun when attacking.",
       "version": "1.3.13",
       "source": [
@@ -1125,6 +1140,7 @@ window.WD_DATA = {
       "id": "vampire_totem_battle",
       "name_en": "Vampire Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/01/Vampire_totem.png/revision/latest",
       "description": "Recover Energy from damaging enemies. (Multiple hits will be summed up.)",
       "version": "1.3.13",
       "source": [
@@ -1144,6 +1160,7 @@ window.WD_DATA = {
       "id": "forestall_totem_battle",
       "name_en": "Forestall Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/1a/Forestall.png/revision/latest",
       "description": "When an enemy has full health, damage increased.",
       "version": "1.3.13",
       "source": [
@@ -1163,6 +1180,7 @@ window.WD_DATA = {
       "id": "tactical_totem_battle",
       "name_en": "Tactical Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/30/Tactical_totem.png/revision/latest",
       "description": "Successful Shield Block, Parry, or Dodge reduces the next skill's Energy Usage, and the skill cooldown disappears.",
       "version": "1.3.13",
       "source": [
@@ -1182,6 +1200,7 @@ window.WD_DATA = {
       "id": "spell_knowledge_totem_magic",
       "name_en": "Spell Knowledge Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/22/Spell_Knowledge_Totem.jpg/revision/latest",
       "description": "Start the game with some knowledge about Incantations, and obtain additional Incantations when copying them.",
       "version": "1.3.13",
       "source": [
@@ -1201,6 +1220,7 @@ window.WD_DATA = {
       "id": "magic_enhancement_totem_magic",
       "name_en": "Magic Enhancement Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a5/Magic_enhancement_totem.png/revision/latest",
       "description": "Increases chance to enchant better attributes.",
       "version": "1.3.13",
       "source": [
@@ -1220,6 +1240,7 @@ window.WD_DATA = {
       "id": "magic_amplification_totem_magic",
       "name_en": "Magic Amplification Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/10/Magic_Amplification_Totem.jpg/revision/latest",
       "description": "When instability is increased, Magic CRIT chance and Magic CRIT DMG is increased.",
       "version": "1.3.13",
       "source": [
@@ -1239,6 +1260,7 @@ window.WD_DATA = {
       "id": "frost_totem_magic",
       "name_en": "Frost Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/20/Frost_Totem.jpg/revision/latest",
       "description": "Frost Magic DMG is increased. Strong resistance against hot and cold.",
       "version": "1.3.13",
       "source": [
@@ -1258,6 +1280,7 @@ window.WD_DATA = {
       "id": "alchemy_totem_magic",
       "name_en": "Alchemy Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/31/Alchemy_totem.png/revision/latest",
       "description": "Obtain additional Potions upon crafting and start the game with some potions identified.",
       "version": "1.3.13",
       "source": [
@@ -1277,6 +1300,7 @@ window.WD_DATA = {
       "id": "lore_keeper_totem_magic",
       "name_en": "Lore Keeper Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/eb/Lore_keeper_totem.png/revision/latest",
       "description": "Able to identify equipment upon obtaining them, and enhancement is boosted.",
       "version": "1.3.13",
       "source": [
@@ -1296,6 +1320,7 @@ window.WD_DATA = {
       "id": "mana_storm_totem_magic",
       "name_en": "Mana Storm Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/82/Mana_storm_totem.png/revision/latest",
       "description": "Offensive magic Energy consumption and damage is increased.",
       "version": "1.3.13",
       "source": [
@@ -1315,6 +1340,7 @@ window.WD_DATA = {
       "id": "fire_totem_magic",
       "name_en": "Fire Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/7a/Fire_Totem.jpg/revision/latest",
       "description": "Fire Magic DMG is increased. Bonfire, etc. duration is increased.",
       "version": "1.3.13",
       "source": [
@@ -1334,6 +1360,7 @@ window.WD_DATA = {
       "id": "poison_totem_magic",
       "name_en": "Poison Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/0d/Poison_totem.png/revision/latest",
       "description": "Poison damage is increased. Ignore any negative potion effects, and resistance to poison and illness is increased.",
       "version": "1.3.13",
       "source": [
@@ -1353,6 +1380,7 @@ window.WD_DATA = {
       "id": "battle_mage_totem_magic",
       "name_en": "Battle Mage Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/ad/Battle_mage_totem.png/revision/latest",
       "description": "Equipping armor will reduce Magic instability.",
       "version": "1.3.13",
       "source": [
@@ -1372,6 +1400,7 @@ window.WD_DATA = {
       "id": "magicians_totem_magic",
       "name_en": "Magician's Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/27/Magicians_totem.png/revision/latest",
       "description": "Reduce Magic instability and Energy used when using the same magic consecutively.",
       "version": "1.3.13",
       "source": [
@@ -1391,6 +1420,7 @@ window.WD_DATA = {
       "id": "destruction_magic_totem_magic",
       "name_en": "Destruction Magic Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/05/DestructionMagicTotem.png/revision/latest",
       "description": "Magic DMG is increased.",
       "version": "1.3.13",
       "source": [
@@ -1410,6 +1440,7 @@ window.WD_DATA = {
       "id": "electric_totem_magic",
       "name_en": "Electric Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a2/Electric_totem.png/revision/latest",
       "description": "Electric Magic DMG is increased. Your reflexes become heightened.",
       "version": "1.3.13",
       "source": [
@@ -1429,6 +1460,7 @@ window.WD_DATA = {
       "id": "light_totem_magic",
       "name_en": "Light Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d6/Light_totem.png/revision/latest",
       "description": "Divine magic DMG is increased. Your Health and Energy rate recovery rate is increased by a light source.",
       "version": "1.3.13",
       "source": [
@@ -1448,6 +1480,7 @@ window.WD_DATA = {
       "id": "energy_drain_totem_magic",
       "name_en": "Energy Drain Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/ab/Energy_drain_totem.png/revision/latest",
       "description": "Energy used for magic is decreased.",
       "version": "1.3.13",
       "source": [
@@ -1467,6 +1500,7 @@ window.WD_DATA = {
       "id": "incantation_totem_magic",
       "name_en": "Incantation Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a9/Incantation_totem.png/revision/latest",
       "description": "Have a chance of retaining the Incantation recovering Energy.",
       "version": "1.3.13",
       "source": [
@@ -1486,6 +1520,7 @@ window.WD_DATA = {
       "id": "dark_totem_magic",
       "name_en": "Dark Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/9e/Dark_totem.png/revision/latest",
       "description": "Dark Magic DMG is increased. Your Energy recovery rate is increased in the dark.",
       "version": "1.3.13",
       "source": [
@@ -1505,6 +1540,7 @@ window.WD_DATA = {
       "id": "concentration_totem_magic",
       "name_en": "Concentration Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/86/Concentration_totem.png/revision/latest",
       "description": "Decrease Mana penalty and the chance of strange effect when instability is high.",
       "version": "1.3.13",
       "source": [
@@ -1524,6 +1560,7 @@ window.WD_DATA = {
       "id": "magic_barrier_totem_magic",
       "name_en": "Magic Barrier Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a5/Magic_barrier_totem.png/revision/latest",
       "description": "Absorb partial incoming damage using Energy.",
       "version": "1.3.13",
       "source": [
@@ -1543,6 +1580,7 @@ window.WD_DATA = {
       "id": "strong_digestion_totem_survival",
       "name_en": "Strong Digestion Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/81/Strong_digestion_totem.png/revision/latest",
       "description": "Hunger recovery is increased, and Energy is recovered scaled to Hunger.",
       "version": "1.3.13",
       "source": [
@@ -1562,6 +1600,7 @@ window.WD_DATA = {
       "id": "lumberjack_totem_survival",
       "name_en": "Lumberjack Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/9e/Lumberjack_totem.png/revision/latest",
       "description": "Logging efficiency increased.",
       "version": "1.3.13",
       "source": [
@@ -1581,6 +1620,7 @@ window.WD_DATA = {
       "id": "farmer_totem_survival",
       "name_en": "Farmer Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/63/Farmer_totem.png/revision/latest",
       "description": "Increased drop rate of strange seeds, and cultivate larger yields.",
       "version": "1.3.13",
       "source": [
@@ -1600,6 +1640,7 @@ window.WD_DATA = {
       "id": "life_totem_survival",
       "name_en": "Life Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/f1/Life_totem.png/revision/latest",
       "description": "Max health increased.",
       "version": "1.3.13",
       "source": [
@@ -1619,6 +1660,7 @@ window.WD_DATA = {
       "id": "retaliation_totem_survival",
       "name_en": "Retaliation Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/f7/Retaliation_totem.png/revision/latest",
       "description": "Increased ATK upon successful shield block, parry, or evasion for a short period.",
       "version": "1.3.13",
       "source": [
@@ -1638,6 +1680,7 @@ window.WD_DATA = {
       "id": "artisans_knowledge_totem_survival",
       "name_en": "Artisan's Knowledge Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/ba/Artisans_knowledge_totem.png/revision/latest",
       "description": "Recipes received upon constructing crafting buildings increased.",
       "version": "1.3.13",
       "source": [
@@ -1657,6 +1700,7 @@ window.WD_DATA = {
       "id": "repair_master_totem_survival",
       "name_en": "Repair Master Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/29/Repair_master_totem.png/revision/latest",
       "description": "Item repair quantity increased.",
       "version": "1.3.13",
       "source": [
@@ -1676,6 +1720,7 @@ window.WD_DATA = {
       "id": "emergency_ration_totem_survival",
       "name_en": "Emergency Ration Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/67/Emergency_ration_totem.png/revision/latest",
       "description": "Receive an additional mission every 10 levels, in which you could get rations. (Receive 1 at the start of the game.)",
       "version": "1.3.13",
       "source": [
@@ -1695,6 +1740,7 @@ window.WD_DATA = {
       "id": "rare_mineral_totem_survival",
       "name_en": "Rare Mineral Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/44/Rare_mineral_totem.png/revision/latest",
       "description": "Mining rare minerals efficiency increased. (Gold Ore, Silver Ore, Platinum Ore, Mana Crystal)",
       "version": "1.3.13",
       "source": [
@@ -1714,6 +1760,7 @@ window.WD_DATA = {
       "id": "gatherer_totem_survival",
       "name_en": "Gatherer Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d4/Gatherer_totem.png/revision/latest",
       "description": "Gathering grass, herbs, or vegetable efficiency increased.",
       "version": "1.3.13",
       "source": [
@@ -1733,6 +1780,7 @@ window.WD_DATA = {
       "id": "full_belly_warrior_totem_survival",
       "name_en": "Full Belly Warrior Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b6/Full_belly_warrior_totem.png/revision/latest",
       "description": "When full, damage is increased for a short period.",
       "version": "1.3.13",
       "source": [
@@ -1752,6 +1800,7 @@ window.WD_DATA = {
       "id": "chef_totem_survival",
       "name_en": "Chef Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/0c/Chef_totem.png/revision/latest",
       "description": "Cooked food's Health or Energy recovery is increased.",
       "version": "1.3.13",
       "source": [
@@ -1771,6 +1820,7 @@ window.WD_DATA = {
       "id": "hardcore_fishers_totem_survival",
       "name_en": "Hardcore Fisher's Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e3/Hardcore_fishers_totem.png/revision/latest",
       "description": "Allows Fish Traps to catch larger fish.",
       "version": "1.3.13",
       "source": [
@@ -1790,6 +1840,7 @@ window.WD_DATA = {
       "id": "tranquility_totem_survival",
       "name_en": "Tranquility Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/8d/Tranquility_totem.png/revision/latest",
       "description": "Health recovery is increased upon Resting.",
       "version": "1.3.13",
       "source": [
@@ -1809,6 +1860,7 @@ window.WD_DATA = {
       "id": "miner_totem_survival",
       "name_en": "Miner Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d2/Miner_totem.png/revision/latest",
       "description": "Mining efficiency increased.",
       "version": "1.3.13",
       "source": [
@@ -1828,6 +1880,7 @@ window.WD_DATA = {
       "id": "barbarian_totem_survival",
       "name_en": "Barbarian Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/bf/Barbarian_totem.png/revision/latest",
       "description": "Meat and leather drop is increased from hunting.",
       "version": "1.3.13",
       "source": [
@@ -1847,6 +1900,7 @@ window.WD_DATA = {
       "id": "forest_sentinel_totem_survival",
       "name_en": "Forest Sentinel Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/92/Forest_Sentinel_Totem.jpg/revision/latest",
       "description": "Ranged ATK damage increased, proficient in bow crafting, number of arrows crafted and recovery is increased.",
       "version": "1.3.13",
       "source": [
@@ -1866,6 +1920,7 @@ window.WD_DATA = {
       "id": "mark_of_death_totem_survival",
       "name_en": "Mark of Death Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/ac/Mark_of_Death_Totem.jpg/revision/latest",
       "description": "Physical, magic, critical damage is increased.",
       "version": "1.3.13",
       "source": [
@@ -1885,6 +1940,7 @@ window.WD_DATA = {
       "id": "tracker_totem_survival",
       "name_en": "Tracker Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/99/Tracker_totem.png/revision/latest",
       "description": "Wearing light armor increases stealth and Evasion.",
       "version": "1.3.13",
       "source": [
@@ -1904,6 +1960,7 @@ window.WD_DATA = {
       "id": "vigorous_work_totem_survival",
       "name_en": "Vigorous Work Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/10/Vigorous_work_totem.png/revision/latest",
       "description": "Decreases energy consumption of Gathering, Logging and Mining.",
       "version": "1.3.13",
       "source": [
@@ -1923,6 +1980,7 @@ window.WD_DATA = {
       "id": "death_spirit_totem_survival",
       "name_en": "Death Spirit Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/02/Death_spirit_totem.png/revision/latest",
       "description": "When you take damage, recover energy as much as the damage taken of your max health.",
       "version": "1.3.13",
       "source": [
@@ -1942,6 +2000,7 @@ window.WD_DATA = {
       "id": "artisans_touch_totem_survival",
       "name_en": "Artisan's Touch Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/50/Artisans_touch_totem.png/revision/latest",
       "description": "Increased chance to craft better weapons.",
       "version": "1.3.13",
       "source": [
@@ -1961,6 +2020,7 @@ window.WD_DATA = {
       "id": "satiety_fullness_totem_survival",
       "name_en": "Satiety Fullness Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b3/Satiety_fullness_totem.png/revision/latest",
       "description": "Recovers more Health when character is not starving.",
       "version": "1.3.13",
       "source": [
@@ -1980,6 +2040,7 @@ window.WD_DATA = {
       "id": "resource_totem_survival",
       "name_en": "Resource Totem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d1/Resource_totem.png/revision/latest",
       "description": "Materials needed to craft an item is decreased.",
       "version": "1.3.13",
       "source": [

@@ -121,5 +121,15 @@
       "Added image_url to all 21 magic.json entries, hotlinked to each spell's icon on the official wiki's CDN",
       "These came essentially for free: the Spells wiki page already embeds a thumbnail icon next to every spell (both in its table of contents and next to each spell's own heading), so all 21 URLs were extracted from that single page rather than needing 21 separate page visits"
     ]
+  },
+  {
+    "version": "v1.0.3",
+    "date": "2026-07-20",
+    "changes": [
+      "Added image_url to all 61 totems.json entries, hotlinked to each totem's icon on the official wiki's CDN",
+      "Same free-extraction pattern as Magic: the Battle_Totems/Magic_Totems/Survival_Totems pages each embed a thumbnail icon per totem, so all 61 URLs came from 3 page visits instead of 61",
+      "Matched icons to totems by normalized name (case/punctuation-insensitive, 'totem' word stripped) rather than exact string match, since wiki alt text varies in capitalization and formatting from the totem names already in the database",
+      "One manual override was needed: the wiki's Battle_Totems page spells the Iron Defense Totem's icon file as 'Iron_Defence_Totem.jpg' (British spelling) while both the page text and our data use 'Defense' (American spelling) — confirmed as the same totem before mapping, not guessed"
+    ]
   }
 ]
