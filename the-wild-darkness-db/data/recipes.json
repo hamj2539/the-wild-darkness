@@ -1,1 +1,1080 @@
-[]
+[
+  {
+    "id": "left_over_gruel_recipe",
+    "name_en": "Left-over Gruel",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "left_over_gruel",
+    "ingredients": [
+      "2x Cuisine Filler"
+    ],
+    "station": "Cooking Oven / Cooking Pot",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "porridge_recipe",
+    "name_en": "Porridge",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "porridge",
+    "ingredients": [
+      "1x Water Bottle",
+      "2x Cuisine Filler"
+    ],
+    "station": "Cooking Oven / Cooking Pot",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "ice_cream_recipe",
+    "name_en": "Ice Cream",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "ice_cream",
+    "ingredients": [
+      "1x Ice Filler",
+      "1x Milk",
+      "1x [Honey or Fruit Filler]"
+    ],
+    "station": "Cooking Oven / Cooking Pot",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "ginseng_tea_recipe",
+    "name_en": "Ginseng Tea",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "ginseng_tea",
+    "ingredients": [
+      "1x Water Bottle",
+      "1x Ginseng",
+      "1x Lingzhi Mushroom",
+      "1x [Lavender or Licorice]"
+    ],
+    "station": "Cooking Oven / Cooking Pot",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "honey_tea_recipe",
+    "name_en": "Honey Tea",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "honey_tea",
+    "ingredients": [
+      "1x Water Bottle",
+      "1x Honey"
+    ],
+    "station": "Cooking Oven / Cooking Pot",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "lavender_tea_recipe",
+    "name_en": "Lavender Tea",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "lavender_tea",
+    "ingredients": [
+      "1x Water Bottle",
+      "1x Lavender"
+    ],
+    "station": "Cooking Oven / Cooking Pot",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "licorice_tea_recipe",
+    "name_en": "Licorice Tea",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "licorice_tea",
+    "ingredients": [
+      "1x Water Bottle",
+      "1x Licorice"
+    ],
+    "station": "Cooking Oven / Cooking Pot",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "lingzhi_tea_recipe",
+    "name_en": "Lingzhi Tea",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "lingzhi_tea",
+    "ingredients": [
+      "1x Water Bottle",
+      "1x Lingzhi Mushroom"
+    ],
+    "station": "Cooking Oven / Cooking Pot",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "salad_recipe",
+    "name_en": "Salad",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "salad",
+    "ingredients": [
+      "2x Cabbage",
+      "1x Vegetable Filler"
+    ],
+    "station": "Cooking Oven / Cooking Pot",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "fruit_salad_recipe",
+    "name_en": "Fruit Salad",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "fruit_salad",
+    "ingredients": [
+      "2x Fruit Filler",
+      "1x Vegetable Filler"
+    ],
+    "station": "Cooking Oven / Cooking Pot",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "mushroom_salad_recipe",
+    "name_en": "Mushroom Salad",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "mushroom_salad",
+    "ingredients": [
+      "2x Matsutake Mushroom",
+      "1x Vegetable Filler"
+    ],
+    "station": "Cooking Oven / Cooking Pot",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "vegetable_stew_recipe",
+    "name_en": "Vegetable Stew",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "vegetable_stew",
+    "ingredients": [
+      "1x Water Bottle",
+      "1x Salt",
+      "2x Vegetable Filler",
+      "1x Cuisine Filler"
+    ],
+    "station": "Cooking Oven / Cooking Pot",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "mushroom_stew_recipe",
+    "name_en": "Mushroom Stew",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "mushroom_stew",
+    "ingredients": [
+      "1x Water Bottle",
+      "1x Salt",
+      "2x Matsutake Mushroom",
+      "1x Cuisine Filler"
+    ],
+    "station": "Cooking Oven / Cooking Pot",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "egg_roll_recipe",
+    "name_en": "Egg Roll",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "egg_roll",
+    "ingredients": [
+      "[2x Bird Egg or 1x Raptor Egg]",
+      "1x Salt",
+      "1x Cuisine Filler"
+    ],
+    "station": "Cooking Oven / Cooking Pot",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "meat_stew_recipe",
+    "name_en": "Meat Stew",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "meat_stew",
+    "ingredients": [
+      "1x Water Bottle",
+      "1x Meat Filler",
+      "1x Cuisine Filler",
+      "1x Salt"
+    ],
+    "station": "Cooking Oven / Cooking Pot",
+    "unlock": null,
+    "notes": "Order matters: Salt must be added last (after the water)."
+  },
+  {
+    "id": "fish_stew_recipe",
+    "name_en": "Fish Stew",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "fish_stew",
+    "ingredients": [
+      "1x Water Bottle",
+      "[1x Fish or 2x Small Fish]",
+      "1x Cuisine Filler"
+    ],
+    "station": "Cooking Oven / Cooking Pot",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "sashimi_recipe",
+    "name_en": "Sashimi",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "sashimi",
+    "ingredients": [
+      "1x Ice Filler",
+      "[1x Fish or 2x Small Fish]"
+    ],
+    "station": "Cooking Oven / Cooking Pot",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "meat_sashimi_recipe",
+    "name_en": "Meat Sashimi",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "meat_sashimi",
+    "ingredients": [
+      "1x Ice Filler",
+      "1x Meat Filler"
+    ],
+    "station": "Cooking Oven / Cooking Pot",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "caterpillar_skewer_recipe",
+    "name_en": "Caterpillar Skewer",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "caterpillar_skewer",
+    "ingredients": [
+      "4x Caterpillar",
+      "1x Treant Sap"
+    ],
+    "station": "Cooking Oven / Cooking Pot",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "steak_recipe",
+    "name_en": "Steak",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "steak",
+    "ingredients": [
+      "1x Salt",
+      "1x Meat Filler",
+      "1x Vegetable Filler"
+    ],
+    "station": "Cooking Oven / Cooking Pot",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "bread_recipe",
+    "name_en": "Bread",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "bread",
+    "ingredients": [
+      "1x Milk",
+      "1x Wheat"
+    ],
+    "station": "Cooking Oven / Cooking Pot",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "tofu_recipe",
+    "name_en": "Tofu",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "tofu",
+    "ingredients": [
+      "1x Water Bottle",
+      "1x Salt",
+      "2x Beans"
+    ],
+    "station": "Cooking Oven / Cooking Pot",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "kimchi_recipe",
+    "name_en": "Kimchi",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "kimchi",
+    "ingredients": [
+      "1x Salted Fish",
+      "1x Cuisine Filler",
+      "2x Chinese Cabbage"
+    ],
+    "station": "Cooking Oven / Cooking Pot",
+    "unlock": null,
+    "notes": "Order matters when adding ingredients."
+  },
+  {
+    "id": "sandwich_recipe",
+    "name_en": "Sandwich",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "sandwich",
+    "ingredients": [
+      "1x Bread",
+      "1x Vegetable Filler",
+      "1x Cuisine Filler"
+    ],
+    "station": "Cooking Oven / Cooking Pot",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "hamburger_recipe",
+    "name_en": "Hamburger",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "hamburger",
+    "ingredients": [
+      "1x Bread",
+      "1x Salt",
+      "1x Meat Filler",
+      "1x Cuisine Filler"
+    ],
+    "station": "Cooking Oven / Cooking Pot",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "apple_pie_recipe",
+    "name_en": "Apple Pie",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "apple_pie",
+    "ingredients": [
+      "1x Bread",
+      "2x Apple"
+    ],
+    "station": "Cooking Oven / Cooking Pot",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "berry_pie_recipe",
+    "name_en": "Berry Pie",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "berry_pie",
+    "ingredients": [
+      "1x Bread",
+      "[2x Berries or 1x King's Berries]"
+    ],
+    "station": "Cooking Oven / Cooking Pot",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "pumpkin_pie_recipe",
+    "name_en": "Pumpkin Pie",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "pumpkin_pie",
+    "ingredients": [
+      "1x Bread",
+      "1x Pumpkin"
+    ],
+    "station": "Cooking Oven / Cooking Pot",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "pizza_recipe",
+    "name_en": "Pizza",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "pizza",
+    "ingredients": [
+      "1x Bread",
+      "1x Salt",
+      "1x Cheese",
+      "1x Vegetable Filler",
+      "1x Cuisine Filler"
+    ],
+    "station": "Cooking Oven / Cooking Pot",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "tofu_salad_recipe",
+    "name_en": "Tofu Salad",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "tofu_salad",
+    "ingredients": [
+      "2x Tofu",
+      "1x Vegetable Filler"
+    ],
+    "station": "Cooking Oven / Cooking Pot",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "fried_fish_recipe",
+    "name_en": "Fried Fish",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "fried_fish",
+    "ingredients": [
+      "1x Fish",
+      "1x Soybean Oil"
+    ],
+    "station": "Cooking Oven / Cooking Pot",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "fried_potato_recipe",
+    "name_en": "Fried Potato",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "fried_potato",
+    "ingredients": [
+      "1x Potato",
+      "1x Soybean Oil"
+    ],
+    "station": "Cooking Oven / Cooking Pot",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "fried_pumpkin_recipe",
+    "name_en": "Fried Pumpkin",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "fried_pumpkin",
+    "ingredients": [
+      "1x Pumpkin",
+      "1x Soybean Oil"
+    ],
+    "station": "Cooking Oven / Cooking Pot",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "fried_meat_recipe",
+    "name_en": "Fried Meat",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "fried_meat",
+    "ingredients": [
+      "1x Meat",
+      "1x Soybean Oil"
+    ],
+    "station": "Cooking Oven / Cooking Pot",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "bulgogi_recipe",
+    "name_en": "Bulgogi",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "bulgogi",
+    "ingredients": [
+      "1x Soy Sauce",
+      "2x Vegetable Filler",
+      "1x Meat Filler"
+    ],
+    "station": "Cooking Oven / Cooking Pot",
+    "unlock": null,
+    "notes": "Order matters; see the Bulgogi wiki page for details."
+  },
+  {
+    "id": "soy_sauce_recipe",
+    "name_en": "Soy Sauce",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "soy_sauce",
+    "ingredients": [
+      "2x Water Bottle",
+      "2x Salt",
+      "1x Meju"
+    ],
+    "station": "Fermented Jar",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "salted_fish_recipe",
+    "name_en": "Salted Fish",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "salted_fish",
+    "ingredients": [
+      "2x Small Fish",
+      "1x Salt"
+    ],
+    "station": "Fermented Jar",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "ripe_kimchi_recipe",
+    "name_en": "Ripe Kimchi",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "ripe_kimchi",
+    "ingredients": [
+      "1x Kimchi"
+    ],
+    "station": "Fermented Jar",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "cheese_recipe",
+    "name_en": "Cheese",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "cheese",
+    "ingredients": [
+      "1x Salt",
+      "1x Milk"
+    ],
+    "station": "Cheese Ripener",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "small_jerky_recipe",
+    "name_en": "Small Jerky",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "small_jerky",
+    "ingredients": [
+      "1x Small Meat"
+    ],
+    "station": "Jerky Dryer",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "jerky_recipe",
+    "name_en": "Jerky",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "jerky",
+    "ingredients": [
+      "1x Meat"
+    ],
+    "station": "Jerky Dryer",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "contaminated_small_jerky_recipe",
+    "name_en": "Contaminated Small Jerky",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "contaminated_small_jerky",
+    "ingredients": [
+      "1x Small Contaminated Meat"
+    ],
+    "station": "Jerky Dryer",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "contaminated_jerky_recipe",
+    "name_en": "Contaminated Jerky",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "contaminated_jerky",
+    "ingredients": [
+      "1x Contaminated Meat"
+    ],
+    "station": "Jerky Dryer",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "small_dried_fish_recipe",
+    "name_en": "Small Dried Fish",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "small_dried_fish",
+    "ingredients": [
+      "1x Small Fish"
+    ],
+    "station": "Jerky Dryer",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "dried_fish_recipe",
+    "name_en": "Dried Fish",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "dried_fish",
+    "ingredients": [
+      "1x Fish"
+    ],
+    "station": "Jerky Dryer",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "meju_recipe",
+    "name_en": "Meju",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "meju",
+    "ingredients": [
+      "2x Beans"
+    ],
+    "station": "Jerky Dryer",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "smoked_sausage_recipe",
+    "name_en": "Smoked Sausage",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "smoked_sausage",
+    "ingredients": [
+      "2x Bush",
+      "1x Branch",
+      "(1x Meat or 2x Small Meat)"
+    ],
+    "station": "Smoker",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "contaminated_smoked_sausage_recipe",
+    "name_en": "Contaminated Smoked Sausage",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "contaminated_smoked_sausage",
+    "ingredients": [
+      "2x Bush",
+      "1x Branch",
+      "(1x Contaminated Meat or 2x Small Contaminated Meat)"
+    ],
+    "station": "Smoker",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "nourishing_pet_snack_yield_2_recipe",
+    "name_en": "Nourishing Pet Snack (yield 2)",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "nourishing_pet_snack_yield_2",
+    "ingredients": [
+      "4x Branch",
+      "1x [Contaminated] Meat"
+    ],
+    "station": "Smoker",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "nourishing_pet_snack_yield_1_recipe",
+    "name_en": "Nourishing Pet Snack (yield 1)",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "nourishing_pet_snack_yield_1",
+    "ingredients": [
+      "2x Branch",
+      "1x Small [Contaminated] Meat"
+    ],
+    "station": "Smoker",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "soybean_oil_recipe",
+    "name_en": "Soybean Oil",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "soybean_oil",
+    "ingredients": [
+      "1x Beans"
+    ],
+    "station": "Juicer",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "carrot_juice_recipe",
+    "name_en": "Carrot Juice",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "carrot_juice",
+    "ingredients": [
+      "2x Carrot",
+      "1x Water Bottle"
+    ],
+    "station": "Juicer",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "apple_juice_recipe",
+    "name_en": "Apple Juice",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "apple_juice",
+    "ingredients": [
+      "2x Apple",
+      "1x Water Bottle"
+    ],
+    "station": "Juicer",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "tomato_juice_recipe",
+    "name_en": "Tomato Juice",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "tomato_juice",
+    "ingredients": [
+      "2x Tomato",
+      "1x Water Bottle"
+    ],
+    "station": "Juicer",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "berry_juice_recipe",
+    "name_en": "Berry Juice",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "berry_juice",
+    "ingredients": [
+      "4x Berries",
+      "1x Water Bottle"
+    ],
+    "station": "Juicer",
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "kings_berry_juice_recipe",
+    "name_en": "King's Berry Juice",
+    "name_th": null,
+    "description": null,
+    "version": "1.2.74",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Recipes"
+    ],
+    "updated_at": "2026-07-20",
+    "result": "kings_berry_juice",
+    "ingredients": [
+      "4x King's Berries",
+      "1x Water Bottle"
+    ],
+    "station": "Juicer",
+    "unlock": null,
+    "notes": null
+  }
+]

@@ -27,5 +27,14 @@
       "mana_cost and cooldown left as null: the wiki's 'Spell Specifications' table gives Energy/damage figures per element but does not map unambiguously to individual spells in extracted text, so values were not guessed",
       "craft_source set to Spellbook / Magical Sphere per the wiki's stated acquisition methods"
     ]
+  },
+  {
+    "version": "v0.4",
+    "date": "2026-07-20",
+    "changes": [
+      "Populated data/recipes.json with 56 recipes (cooked, fermented, dried, smoked, and juiced cuisine) with exact ingredient lists and crafting station, sourced from the official Fandom wiki (Recipes page, accurate as of game version 1.2.74)",
+      "Populated data/foods.json with 44 finished cuisine/beverage items, cross-referencing their ingredients and station from the matching recipe",
+      "satiety/hp/energy/buffs/duration in foods.json left null: individual food item wiki pages are stubs with only vague qualitative effect text (e.g. Meat Stew: 'restores a lot of hunger and energy, some thirst, health and fatigue') and no exact numbers, so values were not guessed"
+    ]
   }
 ]
