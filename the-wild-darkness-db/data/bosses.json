@@ -1,1 +1,1039 @@
-[]
+[
+  {
+    "id": "forgotten_guardian",
+    "name_en": "Forgotten Guardian",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "story",
+    "location": "Suspicious Dungeon (2F) in Forest Entrance (Forest Entrance in Difficult)",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": [
+      "Light Tablet"
+    ],
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "Only the Story Bosses table (location, unique reward) is confirmed so far; behavior/strategy/full drop table require visiting this boss's own wiki page."
+  },
+  {
+    "id": "protector_of_relics_1",
+    "name_en": "Protector of Relics",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "story",
+    "location": "Dimensional Ruins (2F) in Strange Forest (Deep Forest Valley in Difficult)",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": [
+      "Broken Dimensional Tablet"
+    ],
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "Only the Story Bosses table (location, unique reward) is confirmed so far; behavior/strategy/full drop table require visiting this boss's own wiki page."
+  },
+  {
+    "id": "woken_machine",
+    "name_en": "Woken Machine",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "story",
+    "location": "Unknown Ruins (2F) in Desolate Meadow",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": [
+      "Light Tablet"
+    ],
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "Only the Story Bosses table (location, unique reward) is confirmed so far; behavior/strategy/full drop table require visiting this boss's own wiki page."
+  },
+  {
+    "id": "ruins_golem_1",
+    "name_en": "Ruins Golem",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "story",
+    "location": "Unknown Ruins (2F) in Desolate Meadow",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": [
+      "Dark Relic Piece"
+    ],
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "Only the Story Bosses table (location, unique reward) is confirmed so far; behavior/strategy/full drop table require visiting this boss's own wiki page."
+  },
+  {
+    "id": "protector_of_relics_2",
+    "name_en": "Protector of Relics",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "story",
+    "location": "Dimensional Ruins in Barren Valley",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": [
+      "Water Tablet"
+    ],
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "Only the Story Bosses table (location, unique reward) is confirmed so far; behavior/strategy/full drop table require visiting this boss's own wiki page."
+  },
+  {
+    "id": "death",
+    "name_en": "Death",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "story",
+    "location": "Unknown Ruins in Dense Jungle",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": [
+      "Light Tablet"
+    ],
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "Only the Story Bosses table (location, unique reward) is confirmed so far; behavior/strategy/full drop table require visiting this boss's own wiki page."
+  },
+  {
+    "id": "ruins_golem_2",
+    "name_en": "Ruins Golem",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "story",
+    "location": "Unknown Ruins in Dense Jungle",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": [
+      "Dark Relic Piece"
+    ],
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "Only the Story Bosses table (location, unique reward) is confirmed so far; behavior/strategy/full drop table require visiting this boss's own wiki page."
+  },
+  {
+    "id": "protector_of_relics_3",
+    "name_en": "Protector of Relics",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "story",
+    "location": "Dimensional Ruins in Snowy Ridge",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": [
+      "Fire Tablet"
+    ],
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "Only the Story Bosses table (location, unique reward) is confirmed so far; behavior/strategy/full drop table require visiting this boss's own wiki page."
+  },
+  {
+    "id": "cursed_tree",
+    "name_en": "Cursed Tree",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "story",
+    "location": "Unknown Ruins in Frozen Hill",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": [
+      "Light Tablet"
+    ],
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "Only the Story Bosses table (location, unique reward) is confirmed so far; behavior/strategy/full drop table require visiting this boss's own wiki page."
+  },
+  {
+    "id": "strong_ruins_golem",
+    "name_en": "Strong Ruins Golem",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "story",
+    "location": "Unknown Ruins in Frozen Hill",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": [
+      "Dark Relic Piece"
+    ],
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "Only the Story Bosses table (location, unique reward) is confirmed so far; behavior/strategy/full drop table require visiting this boss's own wiki page."
+  },
+  {
+    "id": "rotten_mine_supervisor",
+    "name_en": "Rotten Mine Supervisor",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "story",
+    "location": "Ancient Mine (4F) in Frozen Hill",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": [
+      "(On Difficult only) Snow Totem Decor"
+    ],
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "Only the Story Bosses table (location, unique reward) is confirmed so far; behavior/strategy/full drop table require visiting this boss's own wiki page."
+  },
+  {
+    "id": "dark_knight",
+    "name_en": "Dark Knight",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "story",
+    "location": "Ancient Mine (11F) in Frozen Hill",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": [
+      "Dwarf Relic Piece"
+    ],
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "Only the Story Bosses table (location, unique reward) is confirmed so far; behavior/strategy/full drop table require visiting this boss's own wiki page."
+  },
+  {
+    "id": "minotaur_leader",
+    "name_en": "Minotaur Leader",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "story",
+    "location": "Ancient Mine (15F) in Frozen Hill",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": [
+      "Light Tablet"
+    ],
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "Only the Story Bosses table (location, unique reward) is confirmed so far; behavior/strategy/full drop table require visiting this boss's own wiki page."
+  },
+  {
+    "id": "light_gatekeeper",
+    "name_en": "Light Gatekeeper",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "story",
+    "location": "Ancient Mine (15F) in Frozen Hill",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": [
+      "Unlocks Ending 3 if defeated before entering Dark Lord's Castle"
+    ],
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "Only the Story Bosses table (location, unique reward) is confirmed so far; behavior/strategy/full drop table require visiting this boss's own wiki page."
+  },
+  {
+    "id": "demon_of_pain",
+    "name_en": "Demon of Pain",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "story",
+    "location": "Unknown Ruins (4) in Dwarf Ruins in Burning Canyon",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": [
+      "Light Tablet"
+    ],
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "Only the Story Bosses table (location, unique reward) is confirmed so far; behavior/strategy/full drop table require visiting this boss's own wiki page."
+  },
+  {
+    "id": "ancient_ruins_golem",
+    "name_en": "Ancient Ruins Golem",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "story",
+    "location": "Unknown Ruins (4) in Dwarf Ruins in Burning Canyon",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": [
+      "Dark Relic Piece"
+    ],
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "Only the Story Bosses table (location, unique reward) is confirmed so far; behavior/strategy/full drop table require visiting this boss's own wiki page."
+  },
+  {
+    "id": "corrupted_goblin",
+    "name_en": "Corrupted Goblin",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "story",
+    "location": "Dwarf Ruins in Burning Canyon",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": null,
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "Only the Story Bosses table (location, unique reward) is confirmed so far; behavior/strategy/full drop table require visiting this boss's own wiki page."
+  },
+  {
+    "id": "dwarf_robot",
+    "name_en": "Dwarf Robot",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "story",
+    "location": "Dwarf Ruins in Burning Canyon",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": [
+      "Broken Ancient Mythril Forge"
+    ],
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "Only the Story Bosses table (location, unique reward) is confirmed so far; behavior/strategy/full drop table require visiting this boss's own wiki page."
+  },
+  {
+    "id": "forgotten_guardians",
+    "name_en": "Forgotten Guardians",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "story",
+    "location": "Ruins of Light VI in Sealed Land",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": [
+      "1 Light Tablet each"
+    ],
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "Only the Story Bosses table (location, unique reward) is confirmed so far; behavior/strategy/full drop table require visiting this boss's own wiki page."
+  },
+  {
+    "id": "forgotten_guardian_forgotten_statues",
+    "name_en": "Forgotten Guardian (Forgotten Statues)",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "story",
+    "location": "(on Difficult only) after collecting Light Tablets in Sealed Land",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": [
+      "Must defeat two Forgotten Statues and one Forgotten Guardian to leave room"
+    ],
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "Only the Story Bosses table (location, unique reward) is confirmed so far; behavior/strategy/full drop table require visiting this boss's own wiki page."
+  },
+  {
+    "id": "forgotten_guardian_spirits",
+    "name_en": "Forgotten Guardian Spirits",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "story",
+    "location": "(on Difficult only) after approaching and repairing Ruins of Light VI in Sealed Land",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": null,
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "Only the Story Bosses table (location, unique reward) is confirmed so far; behavior/strategy/full drop table require visiting this boss's own wiki page."
+  },
+  {
+    "id": "ancient_protector_of_ruins",
+    "name_en": "Ancient Protector of Ruins",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "story",
+    "location": "Dimensional Ruins in Sealed Land (Sandy Wind Cliff in Difficult)",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": [
+      "Lunar Tablet"
+    ],
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "Only the Story Bosses table (location, unique reward) is confirmed so far; behavior/strategy/full drop table require visiting this boss's own wiki page."
+  },
+  {
+    "id": "dimensional_gatekeeper",
+    "name_en": "Dimensional Gatekeeper",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "story",
+    "location": "Land Frozen in Time via Dimensional Tablet at Mysterious Megalith in Strange Forest",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": [
+      "Unlocks Space-Time Sphere"
+    ],
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "Only the Story Bosses table (location, unique reward) is confirmed so far; behavior/strategy/full drop table require visiting this boss's own wiki page."
+  },
+  {
+    "id": "confused_wizard",
+    "name_en": "Confused Wizard",
+    "name_th": null,
+    "description": null,
+    "version": "1.3.58",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses",
+      "https://the-wild-darkness.fandom.com/wiki/Confused_Wizard"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "story",
+    "location": "Elven Sanctuary / Infinite Abyss of Dreams / Ruins where the Devil Sleeps",
+    "also_known_as": "Old Mage (Ruins where the Devil Sleeps / Infinite Abyss of Dreams variant)",
+    "skills": null,
+    "behavior": "Spawns Strong and Weak Barricades, then teleports behind them to attack with ranged magic damage (fire, ice, electric, dimensional). The Old Mage variant also spawns Magic Explosives that detonate after a delay or on touch.",
+    "drops": [
+      "Reveals the Space-Time Sphere in Ending 2 (visiting it is not required to complete Ending 2)",
+      "Elven Relic (Endings 3 and 4)",
+      "Dark Lord's Sword (Ending 3)",
+      "Old Mage variant may drop 1+ Devil's Blood, Devil's Horn, and/or Devil's Blade"
+    ],
+    "recommended_level": null,
+    "strategy": "Ranged attacks help; breaking weak barricades lets you reach the wizard when he teleports away, so Teleport is a great spell to bring. Dark Veil causes him to miss more often. Light Barrier protects against his freezing ice attack and repeated ranged spam.",
+    "notes": null
+  },
+  {
+    "id": "summoned_demon",
+    "name_en": "Summoned Demon",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "story",
+    "location": "Dark Lord's Castle via Dark Relic at Ancient Gate in Endless Wasteland",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": null,
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "Only the Story Bosses table (location, unique reward) is confirmed so far; behavior/strategy/full drop table require visiting this boss's own wiki page."
+  },
+  {
+    "id": "dark_lord",
+    "name_en": "Dark Lord",
+    "name_th": null,
+    "description": null,
+    "version": "1.3.58",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses",
+      "https://the-wild-darkness.fandom.com/wiki/Dark_Lord"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "story",
+    "location": "Dark Lord's Castle / Corrupted Spirit King's World / Infinite Abyss of Dreams / Ruins where the Devil Sleeps",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": "Aggressive. May apply Spell Ban. Ranged (from two spaces away) and melee attacks. Generates Guardian's Light and Unstable Darkness tiles. Dark Lord of Terror / Monarch of Destruction share this behavior plus: teleports away and clones itself at points in the fight, may apply Fear after cloning, may apply Unable to use magic with a ranged attack.",
+    "drops": [
+      "Dark Lord's Armor (Ending 3)",
+      "Monarch of Destruction variant may drop 1+ Devil's Blood, Devil's Horn, and/or Devil's Blade"
+    ],
+    "recommended_level": null,
+    "strategy": "Unstable Darkness explodes across the map dealing massive Dark damage; standing on Guardian's Light tiles protects you. Teleport Spell is very useful. The Dark Lord may knock you off Guardian's Light tiles, so keep Light Barrier ready. In Difficult mode it can apply Spell Ban (use Flash Strike/Light Barrier outside that window) and Fear.",
+    "notes": null
+  },
+  {
+    "id": "forest_sentry",
+    "name_en": "Forest Sentry",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "story",
+    "location": "Spirit King's World via Elven Relic at Ancient Gate in Endless Wasteland",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": [
+      "(none, Ending 3 only)"
+    ],
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "Only the Story Bosses table (location, unique reward) is confirmed so far; behavior/strategy/full drop table require visiting this boss's own wiki page."
+  },
+  {
+    "id": "earth_spirit_king",
+    "name_en": "Earth Spirit King",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "story",
+    "location": "Spirit King's World via Elven Relic at Ancient Gate in Endless Wasteland",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": [
+      "(none, Ending 3 only)"
+    ],
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "Only the Story Bosses table (location, unique reward) is confirmed so far; behavior/strategy/full drop table require visiting this boss's own wiki page."
+  },
+  {
+    "id": "furious_demon",
+    "name_en": "Furious Demon",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "story",
+    "location": "Corrupted Spirit King's World via Elven Relic at Ancient Gate in Endless Wasteland",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": [
+      "(none, Ending 4 only)"
+    ],
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "Only the Story Bosses table (location, unique reward) is confirmed so far; behavior/strategy/full drop table require visiting this boss's own wiki page."
+  },
+  {
+    "id": "dark_lord_of_terror",
+    "name_en": "Dark Lord of Terror",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "story",
+    "location": "Corrupted Spirit King's World via Elven Relic at Ancient Gate in Endless Wasteland",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": [
+      "(none, Ending 4 only)"
+    ],
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "Only the Story Bosses table (location, unique reward) is confirmed so far; behavior/strategy/full drop table require visiting this boss's own wiki page."
+  },
+  {
+    "id": "fallen_angel",
+    "name_en": "Fallen Angel",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "story",
+    "location": "Abandoned Castle in Dark Ruins",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": [
+      "Heart of a Fallen Angel"
+    ],
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "Only the Story Bosses table (location, unique reward) is confirmed so far; behavior/strategy/full drop table require visiting this boss's own wiki page."
+  },
+  {
+    "id": "qilin",
+    "name_en": "Qilin",
+    "name_th": null,
+    "description": null,
+    "version": "1.3.58",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses",
+      "https://the-wild-darkness.fandom.com/wiki/Qilin"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "story",
+    "location": "Mystical Beast's Dungeon Incantation",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": "Aggressive. Applies Skill Ban to the player (spells are not blocked). Periodic heavy attacks. Summons Cursed Tree Roots that drop Hard Fruits when destroyed; Hard Fruits grant a Barrier/Shield effect for 30AP.",
+    "drops": [
+      "Either Mystical Beast's Heart or Mystical Beast's Brain (wiki notes the split appears to be entirely random; no proven method to influence which drops)"
+    ],
+    "recommended_level": null,
+    "strategy": "Destroying Cursed Tree Roots doesn't generate shields fast enough to offset the Qilin's massive attacks and is a distraction; Light Barrier creates an equivalent shield and is more reliable. The Blindness effect from Flash Strike is effective against this boss.",
+    "notes": null
+  },
+  {
+    "id": "seized_spirit",
+    "name_en": "Seized Spirit",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "story",
+    "location": "First Dungeon of Adversity in Spirit Land",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": [
+      "Debris of Green Adversity and Rescued Soul"
+    ],
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "Only the Story Bosses table (location, unique reward) is confirmed so far; behavior/strategy/full drop table require visiting this boss's own wiki page."
+  },
+  {
+    "id": "restrained_spirit",
+    "name_en": "Restrained Spirit",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "story",
+    "location": "Second Dungeon of Adversity in Spirit Land",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": [
+      "Debris of Yellow Adversity and Rescued Soul"
+    ],
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "Only the Story Bosses table (location, unique reward) is confirmed so far; behavior/strategy/full drop table require visiting this boss's own wiki page."
+  },
+  {
+    "id": "eternally_shackled_spirit",
+    "name_en": "Eternally Shackled Spirit",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "story",
+    "location": "Third Dungeon of Adversity in Spirit Land",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": [
+      "Debris of Purple Adversity and Rescued Soul"
+    ],
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "Only the Story Bosses table (location, unique reward) is confirmed so far; behavior/strategy/full drop table require visiting this boss's own wiki page."
+  },
+  {
+    "id": "netherworld_judge_and_executioner",
+    "name_en": "Netherworld Judge and Executioner",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "story",
+    "location": "Destiny Dungeon in Spirit Land",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": [
+      "Unlocks final Reincarnation Altar"
+    ],
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "Only the Story Bosses table (location, unique reward) is confirmed so far; behavior/strategy/full drop table require visiting this boss's own wiki page."
+  },
+  {
+    "id": "merciless_cook",
+    "name_en": "Merciless Cook",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "story",
+    "location": "Ogre's Den in Strange Land's Underground Site after Somewhere in a Strange Land",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": [
+      "1 x Piece of Malice"
+    ],
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "Only the Story Bosses table (location, unique reward) is confirmed so far; behavior/strategy/full drop table require visiting this boss's own wiki page."
+  },
+  {
+    "id": "fallen_gang_leader",
+    "name_en": "Fallen Gang Leader",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "story",
+    "location": "Ogre's Den in Strange Land's Underground Site after Somewhere in a Strange Land",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": [
+      "2 x Piece of Malice"
+    ],
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "Only the Story Bosses table (location, unique reward) is confirmed so far; behavior/strategy/full drop table require visiting this boss's own wiki page."
+  },
+  {
+    "id": "guardian_of_light",
+    "name_en": "Guardian of Light",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "ruins_devil_sleeps_and_infinite_abyss",
+    "location": "Ruins where the Devil Sleeps (random) and Infinite Abyss of Dreams (repeats every 27 floors)",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": null,
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "One of the 9 bosses that rotate through both Ruins where the Devil Sleeps and Infinite Abyss of Dreams (same 9-boss pool, confirmed on the Bosses index); individual behavior/strategy/drops not yet verified from this boss's own wiki page."
+  },
+  {
+    "id": "old_mage",
+    "name_en": "Old Mage",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "ruins_devil_sleeps_and_infinite_abyss",
+    "location": "Ruins where the Devil Sleeps (random) and Infinite Abyss of Dreams (repeats every 27 floors)",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": null,
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "One of the 9 bosses that rotate through both Ruins where the Devil Sleeps and Infinite Abyss of Dreams (same 9-boss pool, confirmed on the Bosses index); individual behavior/strategy/drops not yet verified from this boss's own wiki page."
+  },
+  {
+    "id": "wrath_of_the_forest",
+    "name_en": "Wrath of the Forest",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "ruins_devil_sleeps_and_infinite_abyss",
+    "location": "Ruins where the Devil Sleeps (random) and Infinite Abyss of Dreams (repeats every 27 floors)",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": null,
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "One of the 9 bosses that rotate through both Ruins where the Devil Sleeps and Infinite Abyss of Dreams (same 9-boss pool, confirmed on the Bosses index); individual behavior/strategy/drops not yet verified from this boss's own wiki page."
+  },
+  {
+    "id": "soul_harvester",
+    "name_en": "Soul Harvester",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "ruins_devil_sleeps_and_infinite_abyss",
+    "location": "Ruins where the Devil Sleeps (random) and Infinite Abyss of Dreams (repeats every 27 floors)",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": null,
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "One of the 9 bosses that rotate through both Ruins where the Devil Sleeps and Infinite Abyss of Dreams (same 9-boss pool, confirmed on the Bosses index); individual behavior/strategy/drops not yet verified from this boss's own wiki page."
+  },
+  {
+    "id": "reckless_machine",
+    "name_en": "Reckless Machine",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "ruins_devil_sleeps_and_infinite_abyss",
+    "location": "Ruins where the Devil Sleeps (random) and Infinite Abyss of Dreams (repeats every 27 floors)",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": null,
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "One of the 9 bosses that rotate through both Ruins where the Devil Sleeps and Infinite Abyss of Dreams (same 9-boss pool, confirmed on the Bosses index); individual behavior/strategy/drops not yet verified from this boss's own wiki page."
+  },
+  {
+    "id": "werebeast_leader",
+    "name_en": "Werebeast Leader",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "ruins_devil_sleeps_and_infinite_abyss",
+    "location": "Ruins where the Devil Sleeps (random) and Infinite Abyss of Dreams (repeats every 27 floors)",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": null,
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "One of the 9 bosses that rotate through both Ruins where the Devil Sleeps and Infinite Abyss of Dreams (same 9-boss pool, confirmed on the Bosses index); individual behavior/strategy/drops not yet verified from this boss's own wiki page."
+  },
+  {
+    "id": "android_dwarf",
+    "name_en": "Android Dwarf",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "ruins_devil_sleeps_and_infinite_abyss",
+    "location": "Ruins where the Devil Sleeps (random) and Infinite Abyss of Dreams (repeats every 27 floors)",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": null,
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "One of the 9 bosses that rotate through both Ruins where the Devil Sleeps and Infinite Abyss of Dreams (same 9-boss pool, confirmed on the Bosses index); individual behavior/strategy/drops not yet verified from this boss's own wiki page."
+  },
+  {
+    "id": "dreadful_devil",
+    "name_en": "Dreadful Devil",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "ruins_devil_sleeps_and_infinite_abyss",
+    "location": "Ruins where the Devil Sleeps (random) and Infinite Abyss of Dreams (repeats every 27 floors)",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": null,
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "One of the 9 bosses that rotate through both Ruins where the Devil Sleeps and Infinite Abyss of Dreams (same 9-boss pool, confirmed on the Bosses index); individual behavior/strategy/drops not yet verified from this boss's own wiki page."
+  },
+  {
+    "id": "monarch_of_destruction",
+    "name_en": "Monarch of Destruction",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "ruins_devil_sleeps_and_infinite_abyss",
+    "location": "Ruins where the Devil Sleeps (random) and Infinite Abyss of Dreams (repeats every 27 floors)",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": null,
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "One of the 9 bosses that rotate through both Ruins where the Devil Sleeps and Infinite Abyss of Dreams (same 9-boss pool, confirmed on the Bosses index); individual behavior/strategy/drops not yet verified from this boss's own wiki page."
+  },
+  {
+    "id": "ogre_leader_of_retaliation",
+    "name_en": "Ogre Leader of Retaliation",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Bosses"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "ruins_devil_sleeps_miniboss",
+    "location": "Ruins where the Devil Sleeps (guaranteed miniboss on every attempt)",
+    "also_known_as": null,
+    "skills": null,
+    "behavior": null,
+    "drops": null,
+    "recommended_level": null,
+    "strategy": "General boss strategy (applies to nearly all bosses): Light Barrier absorbs damage for up to 3 turns; Flash Strike deals divine damage most bosses are weak to and blinds them; bring healing (potions/bandages/Light Purification); apply elemental potions or Poisoned Weapon to your weapon; Teleport is invaluable against mobile bosses; distractions (Beehive/summons) can buy time to heal.",
+    "notes": "Confirmed as the guaranteed miniboss of every Ruins where the Devil Sleeps attempt (accompanies one of the 9 rotating bosses); individual behavior/strategy/drops not yet verified from its own wiki page."
+  }
+]

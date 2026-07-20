@@ -1,1 +1,1905 @@
-[]
+[
+  {
+    "id": "forest_wolf",
+    "name_en": "Forest Wolf",
+    "name_th": null,
+    "description": null,
+    "version": "1.3.58",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures",
+      "https://the-wild-darkness.fandom.com/wiki/Canines"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Mammals",
+    "map": [
+      "Forest Entrance",
+      "Strange Forest",
+      "Desolate Meadow"
+    ],
+    "biome": null,
+    "drops": [
+      "Hide",
+      "Wolf Tooth",
+      "Tough Hide (rare)",
+      "Beast's Claws (rare)"
+    ],
+    "weakness": null,
+    "resistance": null,
+    "behavior": "Aggressive",
+    "notes": null
+  },
+  {
+    "id": "grey_wolf",
+    "name_en": "Grey Wolf",
+    "name_th": null,
+    "description": null,
+    "version": "1.3.58",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures",
+      "https://the-wild-darkness.fandom.com/wiki/Canines"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Mammals",
+    "map": [
+      "Desolate Meadow",
+      "Endless Wasteland",
+      "Barren Valley"
+    ],
+    "biome": null,
+    "drops": [
+      "Hide",
+      "Wolf Tooth",
+      "Tough Hide (rare)",
+      "Beast's Claws (rare)"
+    ],
+    "weakness": null,
+    "resistance": null,
+    "behavior": "Aggressive",
+    "notes": null
+  },
+  {
+    "id": "white_wolf",
+    "name_en": "White Wolf",
+    "name_th": null,
+    "description": null,
+    "version": "1.3.58",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures",
+      "https://the-wild-darkness.fandom.com/wiki/Canines"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Mammals",
+    "map": [
+      "Snowy Ridge",
+      "Cold Terrain",
+      "Frozen Hill"
+    ],
+    "biome": null,
+    "drops": [
+      "Hide",
+      "Wolf Tooth",
+      "Tough Hide (rare)",
+      "Beast's Claws (rare)"
+    ],
+    "weakness": [
+      "Note: deals Frost damage itself"
+    ],
+    "resistance": null,
+    "behavior": "Aggressive",
+    "notes": null
+  },
+  {
+    "id": "black_wolf",
+    "name_en": "Black Wolf",
+    "name_th": null,
+    "description": null,
+    "version": "1.3.58",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures",
+      "https://the-wild-darkness.fandom.com/wiki/Canines"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Mammals",
+    "map": [
+      "Barren Valley",
+      "Forsaken Basin"
+    ],
+    "biome": null,
+    "drops": [
+      "Hide",
+      "Wolf Tooth",
+      "Tough Hide (rare)",
+      "Beast's Claws (rare)"
+    ],
+    "weakness": null,
+    "resistance": null,
+    "behavior": "Aggressive",
+    "notes": null
+  },
+  {
+    "id": "hell_hound",
+    "name_en": "Hell Hound",
+    "name_th": null,
+    "description": null,
+    "version": "1.3.58",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures",
+      "https://the-wild-darkness.fandom.com/wiki/Canines"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Mammals",
+    "map": [
+      "Burning Canyon",
+      "Sealed Land"
+    ],
+    "biome": null,
+    "drops": [
+      "Hide",
+      "Wolf Tooth",
+      "Tough Hide (rare)",
+      "Beast's Claws (rare)"
+    ],
+    "weakness": null,
+    "resistance": null,
+    "behavior": "Aggressive",
+    "notes": "Deals Fire damage."
+  },
+  {
+    "id": "hungry_wild_dog",
+    "name_en": "Hungry Wild Dog",
+    "name_th": null,
+    "description": null,
+    "version": "1.3.58",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures",
+      "https://the-wild-darkness.fandom.com/wiki/Canines"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Mammals",
+    "map": [
+      "Strange Land's Underground Site"
+    ],
+    "biome": null,
+    "drops": [
+      "Hide",
+      "Wolf Tooth",
+      "Tough Hide (rare)",
+      "Beast's Claws (rare)"
+    ],
+    "weakness": null,
+    "resistance": null,
+    "behavior": "Aggressive",
+    "notes": null
+  },
+  {
+    "id": "rancid_wild_dog",
+    "name_en": "Rancid Wild Dog",
+    "name_th": null,
+    "description": null,
+    "version": "1.3.58",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures",
+      "https://the-wild-darkness.fandom.com/wiki/Canines"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Mammals",
+    "map": [
+      "Ancient Mine 1-3"
+    ],
+    "biome": null,
+    "drops": [
+      "Hide",
+      "Wolf Tooth",
+      "Tough Hide (rare)",
+      "Beast's Claws (rare)"
+    ],
+    "weakness": null,
+    "resistance": null,
+    "behavior": "Aggressive",
+    "notes": "Deals Poison damage."
+  },
+  {
+    "id": "rotten_corpse_dog",
+    "name_en": "Rotten Corpse Dog",
+    "name_th": null,
+    "description": null,
+    "version": "1.3.58",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures",
+      "https://the-wild-darkness.fandom.com/wiki/Canines"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Mammals",
+    "map": [
+      "Ancient Mine 5+"
+    ],
+    "biome": null,
+    "drops": [
+      "Hide",
+      "Wolf Tooth",
+      "Tough Hide (rare)",
+      "Beast's Claws (rare)"
+    ],
+    "weakness": null,
+    "resistance": null,
+    "behavior": "Aggressive",
+    "notes": null
+  },
+  {
+    "id": "ferocious_hunting_dog",
+    "name_en": "Ferocious Hunting Dog",
+    "name_th": null,
+    "description": null,
+    "version": "1.3.58",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures",
+      "https://the-wild-darkness.fandom.com/wiki/Canines"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Mammals",
+    "map": [
+      "Strange Land's Underground Site",
+      "Ogre's Den"
+    ],
+    "biome": null,
+    "drops": [
+      "Hide",
+      "Wolf Tooth",
+      "Tough Hide (rare)",
+      "Beast's Claws (rare)"
+    ],
+    "weakness": null,
+    "resistance": null,
+    "behavior": "Aggressive",
+    "notes": "Deals Poison damage."
+  },
+  {
+    "id": "forest_wolf_pup",
+    "name_en": "Forest Wolf Pup",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Mammals",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "gray_wolf_pup",
+    "name_en": "Gray Wolf Pup",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Mammals",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "white_wolf_pup",
+    "name_en": "White Wolf Pup",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Mammals",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "brown_wolf_pup",
+    "name_en": "Brown Wolf Pup",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Mammals",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "black_wolf_pup",
+    "name_en": "Black Wolf Pup",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Mammals",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "red_wolf_pup",
+    "name_en": "Red Wolf Pup",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Mammals",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "black_bear",
+    "name_en": "Black Bear",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Mammals",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "brown_bear",
+    "name_en": "Brown Bear",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Mammals",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "white_bear",
+    "name_en": "White Bear",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Mammals",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "black_bear_cub",
+    "name_en": "Black Bear Cub",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Mammals",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "brown_bear_cub",
+    "name_en": "Brown Bear Cub",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Mammals",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "polar_bear_cub",
+    "name_en": "Polar Bear Cub",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Mammals",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "forest_leopard_cat",
+    "name_en": "Forest Leopard Cat",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Mammals",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "meadow_leopard_cat",
+    "name_en": "Meadow Leopard Cat",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Mammals",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "lynx",
+    "name_en": "Lynx",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Mammals",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "serval",
+    "name_en": "Serval",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Mammals",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "grey_serval",
+    "name_en": "Grey Serval",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Mammals",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "badger",
+    "name_en": "Badger",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Mammals",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "rabbit",
+    "name_en": "Rabbit",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Mammals",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "bat",
+    "name_en": "Bat",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Mammals",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "rat",
+    "name_en": "Rat",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Mammals",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "boar",
+    "name_en": "Boar",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Mammals",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "mountain_goat",
+    "name_en": "Mountain Goat",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Mammals",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "snow_fox",
+    "name_en": "Snow Fox",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Mammals",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "fire_spirit",
+    "name_en": "Fire Spirit",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Mammals",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "king_lizard",
+    "name_en": "King Lizard",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Reptiles",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "basilisk",
+    "name_en": "Basilisk",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Reptiles",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "dimensional_lizard",
+    "name_en": "Dimensional Lizard",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Reptiles",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "snake",
+    "name_en": "Snake",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Reptiles",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "raptor",
+    "name_en": "Raptor",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Reptiles",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "bee",
+    "name_en": "Bee",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Bugs",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "maggot",
+    "name_en": "Maggot",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Bugs",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "spider",
+    "name_en": "Spider",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Bugs",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "silk_spider",
+    "name_en": "Silk Spider",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Bugs",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "giant_tomb_bug",
+    "name_en": "Giant Tomb Bug",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Bugs",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "grub",
+    "name_en": "Grub",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Bugs",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "piranha",
+    "name_en": "Piranha",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Other",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "poisonous_toad",
+    "name_en": "Poisonous Toad",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Other",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "monster_bird",
+    "name_en": "Monster Bird",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Beasts",
+    "subcategory": "Other",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "dungeon_worker",
+    "name_en": "Dungeon Worker",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Humanoid",
+    "subcategory": null,
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "captured_slave",
+    "name_en": "Captured Slave",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Humanoid",
+    "subcategory": null,
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "bladed_executioner_the_invincible",
+    "name_en": "Bladed Executioner / The Invincible",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Humanoid",
+    "subcategory": null,
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "mole_person",
+    "name_en": "Mole Person",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Humanoid",
+    "subcategory": null,
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "crazy_mole_person",
+    "name_en": "Crazy Mole Person",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Humanoid",
+    "subcategory": null,
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "religious_fanatic",
+    "name_en": "Religious Fanatic",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Humanoid",
+    "subcategory": null,
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "fallen_race",
+    "name_en": "Fallen Race",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Humanoid",
+    "subcategory": null,
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "guard_gatekeeper",
+    "name_en": "Guard / Gatekeeper",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Humanoid",
+    "subcategory": null,
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "dark_remnants",
+    "name_en": "Dark Remnants",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Humanoid",
+    "subcategory": null,
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "dark_army",
+    "name_en": "Dark Army",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Humanoid",
+    "subcategory": null,
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "grave_mummy",
+    "name_en": "Grave Mummy",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Humanoid",
+    "subcategory": "Undead",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "skeleton",
+    "name_en": "Skeleton",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Humanoid",
+    "subcategory": "Undead",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "soldiers_spirit",
+    "name_en": "Soldier's Spirit",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Humanoid",
+    "subcategory": "Undead",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "champions_spirit",
+    "name_en": "Champion's Spirit",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Humanoid",
+    "subcategory": "Undead",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "golem",
+    "name_en": "Golem",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Humanoid",
+    "subcategory": "Undead",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "moving_statue",
+    "name_en": "Moving Statue",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Humanoid",
+    "subcategory": "Undead",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "living_machine",
+    "name_en": "Living Machine",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Humanoid",
+    "subcategory": "Undead",
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "ogre_bandit_clan",
+    "name_en": "Ogre Bandit Clan",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Mythical",
+    "subcategory": null,
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "crazy_fairy",
+    "name_en": "Crazy Fairy",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Mythical",
+    "subcategory": null,
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "brainwashed_fairy",
+    "name_en": "Brainwashed Fairy",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Mythical",
+    "subcategory": null,
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "earth_spirit_sentinal_sentry_guardian",
+    "name_en": "Earth Spirit (Sentinal/Sentry/Guardian)",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Mythical",
+    "subcategory": null,
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "goblin_treasure_hunter",
+    "name_en": "Goblin (Treasure Hunter)",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Mythical",
+    "subcategory": null,
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "cow_head_monster",
+    "name_en": "Cow Head Monster",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Mythical",
+    "subcategory": null,
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "water_rascal",
+    "name_en": "Water Rascal",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Mythical",
+    "subcategory": null,
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "mimic",
+    "name_en": "Mimic",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Mythical",
+    "subcategory": null,
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "mineral_predator",
+    "name_en": "Mineral Predator",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Mythical",
+    "subcategory": null,
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "gargoyle_ruins_dark",
+    "name_en": "Gargoyle (Ruins, Dark)",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Mythical",
+    "subcategory": null,
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "minion_of_death_death_jr_spirit_manager",
+    "name_en": "Minion of Death / Death Jr. / Spirit Manager",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Mythical",
+    "subcategory": null,
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "netherworld_rabbit",
+    "name_en": "Netherworld Rabbit",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Mythical",
+    "subcategory": null,
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "netherworld_petty_thief",
+    "name_en": "Netherworld Petty Thief",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Mythical",
+    "subcategory": null,
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "netherworld_gatekeeper",
+    "name_en": "Netherworld Gatekeeper",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Mythical",
+    "subcategory": null,
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "demon",
+    "name_en": "Demon",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Mythical",
+    "subcategory": null,
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "shadow_summoned",
+    "name_en": "Shadow (summoned)",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Elemental",
+    "subcategory": null,
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "ominous_shadow",
+    "name_en": "Ominous Shadow",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Elemental",
+    "subcategory": null,
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "abyssal_shadow",
+    "name_en": "Abyssal Shadow",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Elemental",
+    "subcategory": null,
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "cursed_shadow",
+    "name_en": "Cursed Shadow",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Elemental",
+    "subcategory": null,
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "dark_spirit_furious_corrupted",
+    "name_en": "Dark Spirit (Furious, Corrupted...)",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Elemental",
+    "subcategory": null,
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "rock_monster",
+    "name_en": "Rock Monster",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Elemental",
+    "subcategory": null,
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "contaminated_monster",
+    "name_en": "Contaminated Monster",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Elemental",
+    "subcategory": null,
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "lightning_spear",
+    "name_en": "Lightning Spear",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Elemental",
+    "subcategory": null,
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "minion_of_fire",
+    "name_en": "Minion of Fire",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Elemental",
+    "subcategory": null,
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "ghost",
+    "name_en": "Ghost",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Elemental",
+    "subcategory": null,
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  },
+  {
+    "id": "ghost_soldier",
+    "name_en": "Ghost Soldier",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Creatures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Elemental",
+    "subcategory": null,
+    "map": null,
+    "biome": null,
+    "drops": null,
+    "weakness": null,
+    "resistance": null,
+    "behavior": null,
+    "notes": "Only confirmed as an existing creature via the Creatures index page; drops/map/weakness/resistance not yet individually verified from this creature's own (or family) wiki page."
+  }
+]

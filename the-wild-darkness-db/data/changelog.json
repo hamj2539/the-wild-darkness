@@ -68,5 +68,17 @@
       "Attached fully verified construction details (blueprint cost, required/unlocked technology, craft outputs) for 3 sample crafting buildings (Cooking Oven, Foundry, Weaver LV1), cross-checked against each structure's own wiki page",
       "The Building schema is not defined in the v1.0 spec; buildings.json extends the common schema with category/craft_recipe/tools_required/required_technology/unlocked_technology fields pending a dedicated schema"
     ]
+  },
+  {
+    "version": "v0.8",
+    "date": "2026-07-20",
+    "changes": [
+      "Populated data/monsters.json with 91 creatures across Beasts (Mammals/Reptiles/Bugs/Other), Humanoid (incl. Undead), Mythical, and Elemental categories, sourced from the official Fandom wiki's Creatures index page",
+      "Attached fully verified drops/map/behavior for 9 wolf/dog variants, cross-checked against the wiki's 'Canines' family page (the wiki documents these as one grouped page rather than one page per variant)",
+      "Populated data/bosses.json with all 38 named Story Bosses (location + unique reward) plus the 9-boss pool shared by Ruins where the Devil Sleeps and Infinite Abyss of Dreams, and their shared miniboss (Ogre Leader of Retaliation), sourced from the Bosses index page",
+      "Attached fully verified behavior/strategy/unique drops for 3 sample bosses (Dark Lord, Qilin, Confused Wizard/Old Mage), cross-checked against each boss's own wiki page",
+      "recommended_level and full generic drop tables are left null: the wiki does not publish a numeric level recommendation per boss, and the Bosses page only lists drop categories (Equipment, Artifact Blueprint, Crest of Transcendence, Mana Crystal, Potions, Food) shared across all bosses generically, not a per-boss table",
+      "Duplicate boss names across different encounters (e.g. 'Protector of Relics' appears at 3 separate locations, 'Ruins Golem' at 2) were disambiguated with numeric suffixes rather than merged, since each is a distinct fight"
+    ]
   }
 ]
