@@ -3,6 +3,7 @@
     "id": "forest_wolf",
     "name_en": "Forest Wolf",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": "1.3.58",
     "source": [
@@ -33,6 +34,7 @@
     "id": "grey_wolf",
     "name_en": "Grey Wolf",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": "1.3.58",
     "source": [
@@ -63,6 +65,7 @@
     "id": "white_wolf",
     "name_en": "White Wolf",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/13/White_wolf.jpg",
     "description": null,
     "version": "1.3.58",
     "source": [
@@ -95,6 +98,7 @@
     "id": "black_wolf",
     "name_en": "Black Wolf",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": "1.3.58",
     "source": [
@@ -124,6 +128,7 @@
     "id": "hell_hound",
     "name_en": "Hell Hound",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": "1.3.58",
     "source": [
@@ -153,6 +158,7 @@
     "id": "hungry_wild_dog",
     "name_en": "Hungry Wild Dog",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": "1.3.58",
     "source": [
@@ -181,6 +187,7 @@
     "id": "rancid_wild_dog",
     "name_en": "Rancid Wild Dog",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": "1.3.58",
     "source": [
@@ -209,6 +216,7 @@
     "id": "rotten_corpse_dog",
     "name_en": "Rotten Corpse Dog",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": "1.3.58",
     "source": [
@@ -237,6 +245,7 @@
     "id": "ferocious_hunting_dog",
     "name_en": "Ferocious Hunting Dog",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": "1.3.58",
     "source": [
@@ -266,6 +275,7 @@
     "id": "forest_wolf_pup",
     "name_en": "Forest Wolf Pup",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -286,6 +296,7 @@
     "id": "gray_wolf_pup",
     "name_en": "Gray Wolf Pup",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -306,6 +317,7 @@
     "id": "white_wolf_pup",
     "name_en": "White Wolf Pup",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -326,6 +338,7 @@
     "id": "brown_wolf_pup",
     "name_en": "Brown Wolf Pup",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -346,6 +359,7 @@
     "id": "black_wolf_pup",
     "name_en": "Black Wolf Pup",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -366,6 +380,7 @@
     "id": "red_wolf_pup",
     "name_en": "Red Wolf Pup",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -386,6 +401,7 @@
     "id": "black_bear",
     "name_en": "Black Bear",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -406,6 +422,7 @@
     "id": "brown_bear",
     "name_en": "Brown Bear",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -426,6 +443,7 @@
     "id": "white_bear",
     "name_en": "White Bear",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/34/White_bear.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -446,6 +464,7 @@
     "id": "black_bear_cub",
     "name_en": "Black Bear Cub",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -466,6 +485,7 @@
     "id": "brown_bear_cub",
     "name_en": "Brown Bear Cub",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -486,6 +506,7 @@
     "id": "polar_bear_cub",
     "name_en": "Polar Bear Cub",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -506,6 +527,7 @@
     "id": "forest_leopard_cat",
     "name_en": "Forest Leopard Cat",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -526,6 +548,7 @@
     "id": "meadow_leopard_cat",
     "name_en": "Meadow Leopard Cat",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -546,6 +569,7 @@
     "id": "lynx",
     "name_en": "Lynx",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -566,6 +590,7 @@
     "id": "serval",
     "name_en": "Serval",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -586,6 +611,7 @@
     "id": "grey_serval",
     "name_en": "Grey Serval",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -606,6 +632,7 @@
     "id": "badger",
     "name_en": "Badger",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -626,6 +653,7 @@
     "id": "rabbit",
     "name_en": "Rabbit",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -646,6 +674,7 @@
     "id": "bat",
     "name_en": "Bat",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -666,6 +695,7 @@
     "id": "rat",
     "name_en": "Rat",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -686,6 +716,7 @@
     "id": "boar",
     "name_en": "Boar",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -706,6 +737,7 @@
     "id": "mountain_goat",
     "name_en": "Mountain Goat",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -726,6 +758,7 @@
     "id": "snow_fox",
     "name_en": "Snow Fox",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/dd/Snow_fox.png",
     "description": null,
     "version": null,
     "source": [
@@ -746,6 +779,7 @@
     "id": "fire_spirit",
     "name_en": "Fire Spirit",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -766,6 +800,7 @@
     "id": "king_lizard",
     "name_en": "King Lizard",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -786,6 +821,7 @@
     "id": "basilisk",
     "name_en": "Basilisk",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -806,6 +842,7 @@
     "id": "dimensional_lizard",
     "name_en": "Dimensional Lizard",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -826,6 +863,7 @@
     "id": "snake",
     "name_en": "Snake",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/36/Snake.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -846,6 +884,7 @@
     "id": "raptor",
     "name_en": "Raptor",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -866,6 +905,7 @@
     "id": "bee",
     "name_en": "Bee",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -886,6 +926,7 @@
     "id": "maggot",
     "name_en": "Maggot",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -906,6 +947,7 @@
     "id": "spider",
     "name_en": "Spider",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/14/Mine_giant_spider.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -926,6 +968,7 @@
     "id": "silk_spider",
     "name_en": "Silk Spider",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -946,6 +989,7 @@
     "id": "giant_tomb_bug",
     "name_en": "Giant Tomb Bug",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -966,6 +1010,7 @@
     "id": "grub",
     "name_en": "Grub",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -986,6 +1031,7 @@
     "id": "piranha",
     "name_en": "Piranha",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1006,6 +1052,7 @@
     "id": "poisonous_toad",
     "name_en": "Poisonous Toad",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1026,6 +1073,7 @@
     "id": "monster_bird",
     "name_en": "Monster Bird",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1046,6 +1094,7 @@
     "id": "dungeon_worker",
     "name_en": "Dungeon Worker",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1066,6 +1115,7 @@
     "id": "captured_slave",
     "name_en": "Captured Slave",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1086,6 +1136,7 @@
     "id": "bladed_executioner_the_invincible",
     "name_en": "Bladed Executioner / The Invincible",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1106,6 +1157,7 @@
     "id": "mole_person",
     "name_en": "Mole Person",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1126,6 +1178,7 @@
     "id": "crazy_mole_person",
     "name_en": "Crazy Mole Person",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1146,6 +1199,7 @@
     "id": "religious_fanatic",
     "name_en": "Religious Fanatic",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1166,6 +1220,7 @@
     "id": "fallen_race",
     "name_en": "Fallen Race",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1186,6 +1241,7 @@
     "id": "guard_gatekeeper",
     "name_en": "Guard / Gatekeeper",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1206,6 +1262,7 @@
     "id": "dark_remnants",
     "name_en": "Dark Remnants",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1226,6 +1283,7 @@
     "id": "dark_army",
     "name_en": "Dark Army",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1246,6 +1304,7 @@
     "id": "grave_mummy",
     "name_en": "Grave Mummy",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1266,6 +1325,7 @@
     "id": "skeleton",
     "name_en": "Skeleton",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1286,6 +1346,7 @@
     "id": "soldiers_spirit",
     "name_en": "Soldier's Spirit",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/76/Soldier%27s_Spirit.png",
     "description": null,
     "version": null,
     "source": [
@@ -1306,6 +1367,7 @@
     "id": "champions_spirit",
     "name_en": "Champion's Spirit",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1326,6 +1388,7 @@
     "id": "golem",
     "name_en": "Golem",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1346,6 +1409,7 @@
     "id": "moving_statue",
     "name_en": "Moving Statue",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1366,6 +1430,7 @@
     "id": "living_machine",
     "name_en": "Living Machine",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1386,6 +1451,7 @@
     "id": "ogre_bandit_clan",
     "name_en": "Ogre Bandit Clan",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1406,6 +1472,7 @@
     "id": "crazy_fairy",
     "name_en": "Crazy Fairy",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1426,6 +1493,7 @@
     "id": "brainwashed_fairy",
     "name_en": "Brainwashed Fairy",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1446,6 +1514,7 @@
     "id": "earth_spirit_sentinal_sentry_guardian",
     "name_en": "Earth Spirit (Sentinal/Sentry/Guardian)",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1466,6 +1535,7 @@
     "id": "goblin_treasure_hunter",
     "name_en": "Goblin (Treasure Hunter)",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1486,6 +1556,7 @@
     "id": "cow_head_monster",
     "name_en": "Cow Head Monster",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1506,6 +1577,7 @@
     "id": "water_rascal",
     "name_en": "Water Rascal",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d4/Water_Rascal.png",
     "description": null,
     "version": null,
     "source": [
@@ -1526,6 +1598,7 @@
     "id": "mimic",
     "name_en": "Mimic",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1546,6 +1619,7 @@
     "id": "mineral_predator",
     "name_en": "Mineral Predator",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1566,6 +1640,7 @@
     "id": "gargoyle_ruins_dark",
     "name_en": "Gargoyle (Ruins, Dark)",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1586,6 +1661,7 @@
     "id": "minion_of_death_death_jr_spirit_manager",
     "name_en": "Minion of Death / Death Jr. / Spirit Manager",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1606,6 +1682,7 @@
     "id": "netherworld_rabbit",
     "name_en": "Netherworld Rabbit",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1626,6 +1703,7 @@
     "id": "netherworld_petty_thief",
     "name_en": "Netherworld Petty Thief",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1646,6 +1724,7 @@
     "id": "netherworld_gatekeeper",
     "name_en": "Netherworld Gatekeeper",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1666,6 +1745,7 @@
     "id": "demon",
     "name_en": "Demon",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1686,6 +1766,7 @@
     "id": "shadow_summoned",
     "name_en": "Shadow (summoned)",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1706,6 +1787,7 @@
     "id": "ominous_shadow",
     "name_en": "Ominous Shadow",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1726,6 +1808,7 @@
     "id": "abyssal_shadow",
     "name_en": "Abyssal Shadow",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1746,6 +1829,7 @@
     "id": "cursed_shadow",
     "name_en": "Cursed Shadow",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1766,6 +1850,7 @@
     "id": "dark_spirit_furious_corrupted",
     "name_en": "Dark Spirit (Furious, Corrupted...)",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1786,6 +1871,7 @@
     "id": "rock_monster",
     "name_en": "Rock Monster",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1806,6 +1892,7 @@
     "id": "contaminated_monster",
     "name_en": "Contaminated Monster",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1826,6 +1913,7 @@
     "id": "lightning_spear",
     "name_en": "Lightning Spear",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1846,6 +1934,7 @@
     "id": "minion_of_fire",
     "name_en": "Minion of Fire",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1866,6 +1955,7 @@
     "id": "ghost",
     "name_en": "Ghost",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1886,6 +1976,7 @@
     "id": "ghost_soldier",
     "name_en": "Ghost Soldier",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [

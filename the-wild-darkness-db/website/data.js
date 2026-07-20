@@ -4590,6 +4590,7 @@ window.WD_DATA = {
       "id": "stone_knife",
       "name_en": "Stone Knife",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/5c/Tdagger-stoneknife.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -4621,6 +4622,7 @@ window.WD_DATA = {
       "id": "work_dagger",
       "name_en": "Work Dagger",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/eb/Wdagger-work.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -4645,6 +4647,7 @@ window.WD_DATA = {
       "id": "bone_dagger",
       "name_en": "Bone Dagger",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/4e/Wdagger-bone.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -4669,6 +4672,7 @@ window.WD_DATA = {
       "id": "short_dagger",
       "name_en": "Short Dagger",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e7/Wdagger-short.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -4693,6 +4697,7 @@ window.WD_DATA = {
       "id": "sharp_knife",
       "name_en": "Sharp Knife",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b2/Wdagger-sharpknife.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -4717,6 +4722,7 @@ window.WD_DATA = {
       "id": "reptilian_scythe",
       "name_en": "Reptilian Scythe",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/f3/Wdagger-reptilianscythe.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -4741,6 +4747,7 @@ window.WD_DATA = {
       "id": "shadow_dagger",
       "name_en": "Shadow Dagger",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d3/Wdagger-shadow.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -4765,6 +4772,7 @@ window.WD_DATA = {
       "id": "kukri",
       "name_en": "Kukri",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/81/Wdagger-kukri.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -4789,6 +4797,7 @@ window.WD_DATA = {
       "id": "mythril_dagger",
       "name_en": "Mythril Dagger",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/64/Wdagger-mythril.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -4813,6 +4822,7 @@ window.WD_DATA = {
       "id": "gargoyle_dagger",
       "name_en": "Gargoyle Dagger",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/64/Wdagger-gargoyle.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -4837,6 +4847,7 @@ window.WD_DATA = {
       "id": "crude_dagger",
       "name_en": "Crude Dagger",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/88/Wdagger-crude.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -4861,6 +4872,7 @@ window.WD_DATA = {
       "id": "wind_dagger",
       "name_en": "Wind Dagger",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/95/Wdagger-wind.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -4885,6 +4897,7 @@ window.WD_DATA = {
       "id": "covert_dagger",
       "name_en": "Covert Dagger",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/88/Wdagger-covertdagger.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -4909,6 +4922,7 @@ window.WD_DATA = {
       "id": "demon_dagger",
       "name_en": "Demon Dagger",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/12/Wdagger-demondagger.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -4933,6 +4947,7 @@ window.WD_DATA = {
       "id": "stealth_dagger",
       "name_en": "Stealth Dagger",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/ff/Wdagger-stealthdagger.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -4957,6 +4972,7 @@ window.WD_DATA = {
       "id": "nameless_assassin",
       "name_en": "Nameless Assassin",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/0b/Wdagger-namelessassassin.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -4981,6 +4997,7 @@ window.WD_DATA = {
       "id": "infernal_dagger",
       "name_en": "Infernal Dagger",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/8d/Wdagger-infernaldagger.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -5005,6 +5022,7 @@ window.WD_DATA = {
       "id": "scythe_of_vengeance",
       "name_en": "Scythe of Vengeance",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/39/Wdagger-scytheofvengeance.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -5029,6 +5047,7 @@ window.WD_DATA = {
       "id": "short_sword",
       "name_en": "Short Sword",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/ba/Wsword-short.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -5060,6 +5079,7 @@ window.WD_DATA = {
       "id": "steel_sword",
       "name_en": "Steel Sword",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/1c/Wsword-steel.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -5084,6 +5104,7 @@ window.WD_DATA = {
       "id": "jaw_blade",
       "name_en": "Jaw Blade",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/30/Wsword-jawblade.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -5108,6 +5129,7 @@ window.WD_DATA = {
       "id": "knights_sword",
       "name_en": "Knight's Sword",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/30/Wsword-knight.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -5132,6 +5154,7 @@ window.WD_DATA = {
       "id": "gladius",
       "name_en": "Gladius",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/22/Wsword-gladius.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -5156,6 +5179,7 @@ window.WD_DATA = {
       "id": "black_steel_sword",
       "name_en": "Black Steel Sword",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/65/Wsword-blacksteel.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -5180,6 +5204,7 @@ window.WD_DATA = {
       "id": "forgotten_champions_sword",
       "name_en": "Forgotten Champion's Sword",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/5a/Wsword-forgottenchampion.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -5204,6 +5229,7 @@ window.WD_DATA = {
       "id": "silver_sword",
       "name_en": "Silver Sword",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/76/Wsword-silver.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -5228,6 +5254,7 @@ window.WD_DATA = {
       "id": "corrupted_knights_sword",
       "name_en": "Corrupted Knight's Sword",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/32/Wsword-corruptedknight.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -5252,6 +5279,7 @@ window.WD_DATA = {
       "id": "viking_sword",
       "name_en": "Viking Sword",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/f6/Wsword-viking.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -5276,6 +5304,7 @@ window.WD_DATA = {
       "id": "cutlass",
       "name_en": "Cutlass",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/2d/Wsword-cutlass.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -5300,6 +5329,7 @@ window.WD_DATA = {
       "id": "dark_lords_sword",
       "name_en": "Dark Lord's Sword",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/27/Wsword-darklord.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -5324,6 +5354,7 @@ window.WD_DATA = {
       "id": "lightsaber",
       "name_en": "Lightsaber",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/30/Wsword-lightsaber.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -5348,6 +5379,7 @@ window.WD_DATA = {
       "id": "manslayer_sword",
       "name_en": "Manslayer Sword",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/ed/Wsword-manslayersword.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -5372,6 +5404,7 @@ window.WD_DATA = {
       "id": "chilling_blade",
       "name_en": "Chilling Blade",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/5a/Wsword-chillingblade.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -5396,6 +5429,7 @@ window.WD_DATA = {
       "id": "power_balancer",
       "name_en": "Power Balancer",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a0/Wsword-powerbalancer.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -5420,6 +5454,7 @@ window.WD_DATA = {
       "id": "otherworldly_blade",
       "name_en": "Otherworldly Blade",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/09/Wsword-otherworldlyblade.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -5444,6 +5479,7 @@ window.WD_DATA = {
       "id": "sword_of_virtuous_sacrifice",
       "name_en": "Sword of Virtuous Sacrifice",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a9/Wsword-virtuoussacrifice.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -5468,6 +5504,7 @@ window.WD_DATA = {
       "id": "hand_axe",
       "name_en": "Hand Axe",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/51/Wblunt-handaxe.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -5499,6 +5536,7 @@ window.WD_DATA = {
       "id": "wooden_club",
       "name_en": "Wooden Club",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/34/Wblunt-woodenclub.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -5523,6 +5561,7 @@ window.WD_DATA = {
       "id": "steel_mace",
       "name_en": "Steel Mace",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a1/Wblunt-steelmace.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -5547,6 +5586,7 @@ window.WD_DATA = {
       "id": "blunt_iron_weapon",
       "name_en": "Blunt Iron Weapon",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d8/Wblunt-bluntironweapon.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -5571,6 +5611,7 @@ window.WD_DATA = {
       "id": "pecker",
       "name_en": "Pecker",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/61/Wblunt-pecker.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -5595,6 +5636,7 @@ window.WD_DATA = {
       "id": "black_iron_hammer",
       "name_en": "Black Iron Hammer",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/7a/Wblunt-blackironhammer.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -5619,6 +5661,7 @@ window.WD_DATA = {
       "id": "exotic_hammer",
       "name_en": "Exotic Hammer",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/10/Wblunt-exotichammer.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -5643,6 +5686,7 @@ window.WD_DATA = {
       "id": "dwarf_hammer",
       "name_en": "Dwarf Hammer",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/6c/Wblunt-dwarfhammer.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -5667,6 +5711,7 @@ window.WD_DATA = {
       "id": "robot_puncher",
       "name_en": "Robot Puncher",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/9b/Wblunt-robotpuncher.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -5691,6 +5736,7 @@ window.WD_DATA = {
       "id": "barbarian_club",
       "name_en": "Barbarian Club",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/9d/Wblunt-barbarianclub.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -5715,6 +5761,7 @@ window.WD_DATA = {
       "id": "war_hammer",
       "name_en": "War Hammer",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/9e/Wblunt-warhammer.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -5739,6 +5786,7 @@ window.WD_DATA = {
       "id": "sweet_rush",
       "name_en": "Sweet Rush",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/90/Wblunt-sweetrush.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -5763,6 +5811,7 @@ window.WD_DATA = {
       "id": "ruthless_hammer",
       "name_en": "Ruthless Hammer",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/6f/Wblunt-ruthlesshammer.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -5787,6 +5836,7 @@ window.WD_DATA = {
       "id": "wrath_hammer",
       "name_en": "Wrath Hammer",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/87/Wblunt-wrathhammer.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -5811,6 +5861,7 @@ window.WD_DATA = {
       "id": "skeleton_crusher",
       "name_en": "Skeleton Crusher",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/ef/Wblunt-skeletoncrusher.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -5835,6 +5886,7 @@ window.WD_DATA = {
       "id": "wrath_of_god",
       "name_en": "Wrath of God",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/92/Wblunt-wrathofgod.jpg",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -5859,6 +5911,7 @@ window.WD_DATA = {
       "id": "dwarf_masters_hammer",
       "name_en": "Dwarf Master's Hammer",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/63/Wblunt-dwarfmasterhammer.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -5883,6 +5936,7 @@ window.WD_DATA = {
       "id": "wooden_spear",
       "name_en": "Wooden Spear",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c6/W2sword-woodenspear.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -5915,6 +5969,7 @@ window.WD_DATA = {
       "id": "greatsword",
       "name_en": "Greatsword",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/23/W2sword-greatsword.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -5939,6 +5994,7 @@ window.WD_DATA = {
       "id": "forgotten_soldiers_sword",
       "name_en": "Forgotten Soldier's Sword",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e5/W2sword-forgottensoldier.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -5963,6 +6019,7 @@ window.WD_DATA = {
       "id": "plunderer_sword",
       "name_en": "Plunderer Sword",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/52/W2sword-plunderer.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -5987,6 +6044,7 @@ window.WD_DATA = {
       "id": "claymore",
       "name_en": "Claymore",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/9e/W2sword-claymore.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -6011,6 +6069,7 @@ window.WD_DATA = {
       "id": "silver_greatsword",
       "name_en": "Silver Greatsword",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/30/W2sword-silvergreatsword.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -6035,6 +6094,7 @@ window.WD_DATA = {
       "id": "bloodthirst",
       "name_en": "Bloodthirst",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/9c/W2sword-bloodthirst.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -6059,6 +6119,7 @@ window.WD_DATA = {
       "id": "specters_scythe",
       "name_en": "Specter's Scythe",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/f7/W2sword-specterscythe.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -6083,6 +6144,7 @@ window.WD_DATA = {
       "id": "heavy_sword",
       "name_en": "Heavy Sword",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/8f/W2sword-heavy.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -6107,6 +6169,7 @@ window.WD_DATA = {
       "id": "great_katana",
       "name_en": "Great Katana",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/87/W2sword-katana.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -6131,6 +6194,7 @@ window.WD_DATA = {
       "id": "divine_guardian",
       "name_en": "Divine Guardian",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/62/W2sword-divineguardian.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -6155,6 +6219,7 @@ window.WD_DATA = {
       "id": "moonlight_greatsword",
       "name_en": "Moonlight Greatsword",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/f5/W2sword-moonlightgreatsword.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -6179,6 +6244,7 @@ window.WD_DATA = {
       "id": "master_of_battles",
       "name_en": "Master of Battles",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e7/W2sword-masterofbattles.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -6203,6 +6269,7 @@ window.WD_DATA = {
       "id": "monster_hunter",
       "name_en": "Monster Hunter",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/df/W2sword-monsterhunter.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -6227,6 +6294,7 @@ window.WD_DATA = {
       "id": "beast_of_armageddon",
       "name_en": "Beast of Armageddon",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/49/W2sword-beastofarmageddon.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -6251,6 +6319,7 @@ window.WD_DATA = {
       "id": "sword_of_virtuous_protection",
       "name_en": "Sword of Virtuous Protection",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e5/W2sword-virtuousprotection.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -6275,6 +6344,7 @@ window.WD_DATA = {
       "id": "stone_axe",
       "name_en": "Stone Axe",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/10/T2blunt-stoneaxe.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -6299,6 +6369,7 @@ window.WD_DATA = {
       "id": "stone_pickaxe",
       "name_en": "Stone Pickaxe",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/97/T2blunt-stonepickaxe.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -6323,6 +6394,7 @@ window.WD_DATA = {
       "id": "shovel",
       "name_en": "Shovel",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d8/T2blunt-shovel.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -6347,6 +6419,7 @@ window.WD_DATA = {
       "id": "lumberjack_axe",
       "name_en": "Lumberjack Axe",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/3b/T2blunt-lumberjackaxe.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -6378,6 +6451,7 @@ window.WD_DATA = {
       "id": "pickaxe",
       "name_en": "Pickaxe",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/99/T2blunt-pickaxe.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -6402,6 +6476,7 @@ window.WD_DATA = {
       "id": "wooden_hammer",
       "name_en": "Wooden Hammer",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/61/W2blunt-woodenhammer.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -6426,6 +6501,7 @@ window.WD_DATA = {
       "id": "crude_hammer",
       "name_en": "Crude Hammer",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/3b/W2blunt-crudehammer.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -6450,6 +6526,7 @@ window.WD_DATA = {
       "id": "black_iron_pickaxe",
       "name_en": "Black Iron Pickaxe",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b9/T2blunt-blackironpickaxe.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -6474,6 +6551,7 @@ window.WD_DATA = {
       "id": "bone_hammer",
       "name_en": "Bone Hammer",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/2e/W2blunt-bonehammer.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -6498,6 +6576,7 @@ window.WD_DATA = {
       "id": "giants_axe",
       "name_en": "Giant's Axe",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/37/W2blunt-giantaxe.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -6522,6 +6601,7 @@ window.WD_DATA = {
       "id": "forest_hammer",
       "name_en": "Forest Hammer",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d2/W2blunt-foresthammer.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -6546,6 +6626,7 @@ window.WD_DATA = {
       "id": "earthquake_hammer",
       "name_en": "Earthquake Hammer",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/bd/W2blunt-earthquakehammer.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -6570,6 +6651,7 @@ window.WD_DATA = {
       "id": "living_hammer",
       "name_en": "Living Hammer",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/98/W2blunt-livinghammer.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -6594,6 +6676,7 @@ window.WD_DATA = {
       "id": "troll_hammer",
       "name_en": "Troll Hammer",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/93/W2blunt-trollhammer.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -6618,6 +6701,7 @@ window.WD_DATA = {
       "id": "giant_mace",
       "name_en": "Giant Mace",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e0/W2blunt-giantmace.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -6642,6 +6726,7 @@ window.WD_DATA = {
       "id": "kingdom_destroyer",
       "name_en": "Kingdom Destroyer",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/9a/W2blunt-kingdomdestroyer.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -6666,6 +6751,7 @@ window.WD_DATA = {
       "id": "hellfire",
       "name_en": "Hellfire",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/ba/W2blunt-hellfire.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -6690,6 +6776,7 @@ window.WD_DATA = {
       "id": "wrath_mace",
       "name_en": "Wrath Mace",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/56/W2blunt-wrathmace.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -6714,6 +6801,7 @@ window.WD_DATA = {
       "id": "dragon_bone_hammer",
       "name_en": "Dragon Bone Hammer",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/84/W2blunt-dragonbonehammer.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -6738,6 +6826,7 @@ window.WD_DATA = {
       "id": "mjolnir",
       "name_en": "Mjolnir",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/5e/W2blunt-mjolnir.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -6762,6 +6851,7 @@ window.WD_DATA = {
       "id": "magma_blunt_weapon",
       "name_en": "Magma Blunt Weapon",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/bb/W2blunt-magmablunt.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -6786,6 +6876,7 @@ window.WD_DATA = {
       "id": "fist_of_the_wild",
       "name_en": "Fist of the wild",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e1/Wcombat-fistofthewild.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -6810,6 +6901,7 @@ window.WD_DATA = {
       "id": "brass_knuckles",
       "name_en": "Brass Knuckles",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/ff/Wcombat-brassknuckles.png",
       "description": null,
       "version": "1.4.00",
       "source": [
@@ -6841,6 +6933,7 @@ window.WD_DATA = {
       "id": "claw",
       "name_en": "Claw",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/66/Wcombat-claw.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -6865,6 +6958,7 @@ window.WD_DATA = {
       "id": "iron_fist",
       "name_en": "Iron Fist",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/fa/Wcombat-ironfist.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -6889,6 +6983,7 @@ window.WD_DATA = {
       "id": "shadow_claws",
       "name_en": "Shadow Claws",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/3f/Wcombat-shadowclaws.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -6913,6 +7008,7 @@ window.WD_DATA = {
       "id": "tigers_claws",
       "name_en": "Tiger's Claws",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/07/Wcombat-tigerclaws.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -6937,6 +7033,7 @@ window.WD_DATA = {
       "id": "street_fighter",
       "name_en": "Street Fighter",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a8/Wcombat-streetfighter.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -6961,6 +7058,7 @@ window.WD_DATA = {
       "id": "war_fist",
       "name_en": "War Fist",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/25/Wcombat-warfist.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -6985,6 +7083,7 @@ window.WD_DATA = {
       "id": "grasp_of_hell",
       "name_en": "Grasp of Hell",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d7/Wcombat-graspofhell.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -7009,6 +7108,7 @@ window.WD_DATA = {
       "id": "fist_of_god",
       "name_en": "Fist of God",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/4d/Wcombat-fistofgod.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -7033,6 +7133,7 @@ window.WD_DATA = {
       "id": "one_punch",
       "name_en": "One Punch",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/27/Wcombat-onepunch.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -7057,6 +7158,7 @@ window.WD_DATA = {
       "id": "crude_staff",
       "name_en": "Crude Staff",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/18/Wstaff-crude.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -7087,6 +7189,7 @@ window.WD_DATA = {
       "id": "apple_staff",
       "name_en": "Apple Staff",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e8/Wstaff-apple.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -7111,6 +7214,7 @@ window.WD_DATA = {
       "id": "skeleton_staff",
       "name_en": "Skeleton Staff",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c6/Wstaff-skeleton.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -7135,6 +7239,7 @@ window.WD_DATA = {
       "id": "oak_staff",
       "name_en": "Oak Staff",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b8/Wstaff-oak.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -7159,6 +7264,7 @@ window.WD_DATA = {
       "id": "shaman_staff",
       "name_en": "Shaman Staff",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/ef/Wstaff-shaman.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -7183,6 +7289,7 @@ window.WD_DATA = {
       "id": "old_staff",
       "name_en": "Old Staff",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/53/Wstaff-old.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -7207,6 +7314,7 @@ window.WD_DATA = {
       "id": "shepherd_staff",
       "name_en": "Shepherd Staff",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b4/Wstaff-shepherd.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -7231,6 +7339,7 @@ window.WD_DATA = {
       "id": "ceremonial_staff",
       "name_en": "Ceremonial Staff",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/4b/Wstaff-ceremonial.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -7255,6 +7364,7 @@ window.WD_DATA = {
       "id": "wanderers_staff",
       "name_en": "Wanderer's Staff",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/fc/Wstaff-wandererstaff.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -7279,6 +7389,7 @@ window.WD_DATA = {
       "id": "ancient_shaman_staff",
       "name_en": "Ancient Shaman Staff",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/61/Wstaff-ancientshaman.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -7303,6 +7414,7 @@ window.WD_DATA = {
       "id": "space_time_key",
       "name_en": "Space-Time Key",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/92/Wstaff-spacetimekey.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -7327,6 +7439,7 @@ window.WD_DATA = {
       "id": "abbeys_treasure",
       "name_en": "Abbey's Treasure",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/8f/Wstaff-abbeytreasure.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -7351,6 +7464,7 @@ window.WD_DATA = {
       "id": "dried_maple_tree_cane",
       "name_en": "Dried Maple Tree Cane",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d5/Wstaff-driedmapletreecane.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -7375,6 +7489,7 @@ window.WD_DATA = {
       "id": "virtuous_wisdom_staff",
       "name_en": "Virtuous Wisdom Staff",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e0/Wstaff-virtuouswisdom.jpg",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -7399,6 +7514,7 @@ window.WD_DATA = {
       "id": "hunting_bow",
       "name_en": "Hunting Bow",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/2e/Wbow-hunting.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -7430,6 +7546,7 @@ window.WD_DATA = {
       "id": "short_bow",
       "name_en": "Short Bow",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/4a/Wbow-short.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -7454,6 +7571,7 @@ window.WD_DATA = {
       "id": "long_bow",
       "name_en": "Long Bow",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/f4/Wbow-long.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -7478,6 +7596,7 @@ window.WD_DATA = {
       "id": "sentinel_bow",
       "name_en": "Sentinel Bow",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/54/Wbow-sentinel.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -7502,6 +7621,7 @@ window.WD_DATA = {
       "id": "composite_bow",
       "name_en": "Composite Bow",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/9c/Wbow-composite.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -7526,6 +7646,7 @@ window.WD_DATA = {
       "id": "scout_bow",
       "name_en": "Scout Bow",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/57/Wbow-scout.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -7550,6 +7671,7 @@ window.WD_DATA = {
       "id": "elven_bow",
       "name_en": "Elven Bow",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b8/Wbow-elven.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -7574,6 +7696,7 @@ window.WD_DATA = {
       "id": "tribal_bow",
       "name_en": "Tribal Bow",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/90/Wbow-tribal.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -7598,6 +7721,7 @@ window.WD_DATA = {
       "id": "death_stalker_bow",
       "name_en": "Death Stalker Bow",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/3b/Wbow-deathstalker.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -7622,6 +7746,7 @@ window.WD_DATA = {
       "id": "raptors_flapping",
       "name_en": "Raptor's Flapping",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e0/Wbow-raptorflapping.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -7646,6 +7771,7 @@ window.WD_DATA = {
       "id": "breath_of_the_wind",
       "name_en": "Breath of the Wind",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/75/Wbow-breathofthewind.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -7670,6 +7796,7 @@ window.WD_DATA = {
       "id": "vengeance",
       "name_en": "Vengeance",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/77/Wbow-vengeance.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -7694,6 +7821,7 @@ window.WD_DATA = {
       "id": "jungle_hunter",
       "name_en": "Jungle Hunter",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/ea/Wbow-junglehunter.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -7718,6 +7846,7 @@ window.WD_DATA = {
       "id": "forest_frenzy",
       "name_en": "Forest Frenzy",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/ff/Wbow-forestfrenzy.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -7742,6 +7871,7 @@ window.WD_DATA = {
       "id": "wandering_elfs_longbow",
       "name_en": "Wandering Elf's Longbow",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/ea/Wbow-wanderingelf.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -7766,6 +7896,7 @@ window.WD_DATA = {
       "id": "wooden_arrow",
       "name_en": "Wooden Arrow",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b4/Warrow-wooden.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -7796,6 +7927,7 @@ window.WD_DATA = {
       "id": "stone_arrow",
       "name_en": "Stone Arrow",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/45/Warrow-stone.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -7820,6 +7952,7 @@ window.WD_DATA = {
       "id": "steel_arrow",
       "name_en": "Steel Arrow",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/cd/Warrow-steel.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -7844,6 +7977,7 @@ window.WD_DATA = {
       "id": "mythril_arrow",
       "name_en": "Mythril Arrow",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/70/Warrow-mythril.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -7870,6 +8004,7 @@ window.WD_DATA = {
       "id": "wooden_shield",
       "name_en": "Wooden Shield",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c7/Ashield-wooden.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -7899,6 +8034,7 @@ window.WD_DATA = {
       "id": "buckler",
       "name_en": "Buckler",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/78/Ashield-buckler.jpg",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -7924,6 +8060,7 @@ window.WD_DATA = {
       "id": "round_shield",
       "name_en": "Round Shield",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/7f/Ashield-round.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -7949,6 +8086,7 @@ window.WD_DATA = {
       "id": "bone_shield",
       "name_en": "Bone Shield",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/51/Ashield-bone.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -7974,6 +8112,7 @@ window.WD_DATA = {
       "id": "knights_shield",
       "name_en": "Knight's Shield",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/ed/Ashield-knight.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -7999,6 +8138,7 @@ window.WD_DATA = {
       "id": "mythril_shield",
       "name_en": "Mythril Shield",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d8/Ashield-mythril.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -8024,6 +8164,7 @@ window.WD_DATA = {
       "id": "corrupted_knights_shield",
       "name_en": "Corrupted Knight's Shield",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/44/Ashield-corruptedknight.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -8049,6 +8190,7 @@ window.WD_DATA = {
       "id": "light_shield",
       "name_en": "Light Shield",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e1/Ashield-light.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -8074,6 +8216,7 @@ window.WD_DATA = {
       "id": "hoplon",
       "name_en": "Hoplon",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/57/Ashield-hoplon-rare.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -8099,6 +8242,7 @@ window.WD_DATA = {
       "id": "dark_lords_shield",
       "name_en": "Dark Lord's Shield",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/4e/Ashield-darklord.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -8124,6 +8268,7 @@ window.WD_DATA = {
       "id": "emperors_crest",
       "name_en": "Emperor's Crest",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/ef/Ashield-emperorcrest.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -8149,6 +8294,7 @@ window.WD_DATA = {
       "id": "victorious_guardian",
       "name_en": "Victorious Guardian",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/9a/Ashield-victoriousguardian.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -8174,6 +8320,7 @@ window.WD_DATA = {
       "id": "shield_of_salvation",
       "name_en": "Shield of Salvation",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/76/Ashield-shieldofsalvation.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -8199,6 +8346,7 @@ window.WD_DATA = {
       "id": "northern_barrier",
       "name_en": "Northern Barrier",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/76/Ashield-northernbarrier.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -8224,6 +8372,7 @@ window.WD_DATA = {
       "id": "cannibal_tribes_shield",
       "name_en": "Cannibal Tribe's Shield",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/3f/Ashield-cannibaltribe.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -8249,6 +8398,7 @@ window.WD_DATA = {
       "id": "dwarf_machine_shield",
       "name_en": "Dwarf Machine Shield",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/34/Ashield-dwarfmachine.jpg",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -8274,6 +8424,7 @@ window.WD_DATA = {
       "id": "shabby_clothes",
       "name_en": "Shabby Clothes",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/03/Aclothes-shabby.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -8305,6 +8456,7 @@ window.WD_DATA = {
       "id": "coveralls",
       "name_en": "Coveralls",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/2c/Aclothes-coveralls.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -8330,6 +8482,7 @@ window.WD_DATA = {
       "id": "linen_robe",
       "name_en": "Linen Robe",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/61/Aclothes-linenrobe.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -8355,6 +8508,7 @@ window.WD_DATA = {
       "id": "wool_clothes",
       "name_en": "Wool Clothes",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/6f/Aclothes-wool.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -8380,6 +8534,7 @@ window.WD_DATA = {
       "id": "breezy_clothes",
       "name_en": "Breezy Clothes",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/fc/Aclothes-breezy.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -8405,6 +8560,7 @@ window.WD_DATA = {
       "id": "warlocks_robe",
       "name_en": "Warlock's Robe",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/81/Aclothes-warlockrobe.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -8430,6 +8586,7 @@ window.WD_DATA = {
       "id": "simple_clothes",
       "name_en": "Simple Clothes",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/94/Aclothes-simple.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -8455,6 +8612,7 @@ window.WD_DATA = {
       "id": "winter_grandpas_outfit",
       "name_en": "Winter Grandpa's Outfit",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/07/Aclothes-wintergrandpaoutfit.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -8480,6 +8638,7 @@ window.WD_DATA = {
       "id": "rags",
       "name_en": "Rags",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/9b/Aclothes-rags.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -8505,6 +8664,7 @@ window.WD_DATA = {
       "id": "prophets_garments",
       "name_en": "Prophet's Garments",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/dc/Aclothes-prophetgarments.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -8530,6 +8690,7 @@ window.WD_DATA = {
       "id": "shaman_glyph_robe",
       "name_en": "Shaman Glyph Robe",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/ab/Aclothes-shamanglyphrobe.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -8555,6 +8716,7 @@ window.WD_DATA = {
       "id": "vindicators_robe",
       "name_en": "Vindicator's Robe",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/2e/Aclothes-vindicatorrobe.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -8580,6 +8742,7 @@ window.WD_DATA = {
       "id": "mysterious_robe",
       "name_en": "Mysterious Robe",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a6/Aclothes-mysteriousrobe.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -8605,6 +8768,7 @@ window.WD_DATA = {
       "id": "virtuous_mans_outfit",
       "name_en": "Virtuous Man's Outfit",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/bb/Aclothes-virtuousmanoutfit.jpg",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -8630,6 +8794,7 @@ window.WD_DATA = {
       "id": "rugged_leather_vest",
       "name_en": "Rugged Leather Vest",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/be/Alight-ruggedleathervest.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -8658,6 +8823,7 @@ window.WD_DATA = {
       "id": "cloth_armor",
       "name_en": "Cloth Armor",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/93/Alight-clotharmor.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -8683,6 +8849,7 @@ window.WD_DATA = {
       "id": "leather_armor",
       "name_en": "Leather Armor",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/24/Alight-leatherarmor.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -8708,6 +8875,7 @@ window.WD_DATA = {
       "id": "aboriginal_armor",
       "name_en": "Aboriginal Armor",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/91/Alight-aboriginalarmor.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -8733,6 +8901,7 @@ window.WD_DATA = {
       "id": "snake_leather_clothes",
       "name_en": "Snake Leather Clothes",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/64/Alight-snakeleatherclothes.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -8758,6 +8927,7 @@ window.WD_DATA = {
       "id": "studded_leather_armor",
       "name_en": "Studded Leather Armor",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/69/Alight-studdedleatherarmor.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -8783,6 +8953,7 @@ window.WD_DATA = {
       "id": "fur_clothes",
       "name_en": "Fur Clothes",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/f2/Alight-furclothes.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -8808,6 +8979,7 @@ window.WD_DATA = {
       "id": "brigandine",
       "name_en": "Brigandine",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a2/Alight-brigandine.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -8833,6 +9005,7 @@ window.WD_DATA = {
       "id": "basilisk_armor",
       "name_en": "Basilisk Armor",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/2c/Alight-basiliskarmor.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -8858,6 +9031,7 @@ window.WD_DATA = {
       "id": "hunters_armor",
       "name_en": "Hunter's Armor",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d8/Alight-hunterarmor.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -8883,6 +9057,7 @@ window.WD_DATA = {
       "id": "soldiers_armor",
       "name_en": "Soldier's Armor",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/4d/Alight-soldierarmor.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -8908,6 +9083,7 @@ window.WD_DATA = {
       "id": "dark_sentry",
       "name_en": "Dark Sentry",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/7f/Alightarmor-darksentry.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -8933,6 +9109,7 @@ window.WD_DATA = {
       "id": "robes_of_faith",
       "name_en": "Robes of Faith",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/75/Alightarmor-robesoffaith.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -8958,6 +9135,7 @@ window.WD_DATA = {
       "id": "armor_of_wilderness",
       "name_en": "Armor of Wilderness",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/06/Alightarmor-armorofwilderness.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -8983,6 +9161,7 @@ window.WD_DATA = {
       "id": "dead_mans_armor",
       "name_en": "Dead Man's Armor",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/8b/Alightarmor-deadmanarmor.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -9008,6 +9187,7 @@ window.WD_DATA = {
       "id": "robe_of_darkness",
       "name_en": "Robe of Darkness",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/89/Alightarmor-robeofdarkness.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -9033,6 +9213,7 @@ window.WD_DATA = {
       "id": "conceited_garments",
       "name_en": "Conceited Garments",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a2/Alightarmor-conceitedgarments.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -9058,6 +9239,7 @@ window.WD_DATA = {
       "id": "wandering_elfs_rag",
       "name_en": "Wandering Elf's Rag",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d8/Alightarmor-wanderingelfrag.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -9083,6 +9265,7 @@ window.WD_DATA = {
       "id": "chain_mail",
       "name_en": "Chain Mail",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/52/Aheavy-chainmail.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -9111,6 +9294,7 @@ window.WD_DATA = {
       "id": "bone_armor",
       "name_en": "Bone Armor",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/83/Aheavy-bonearmor.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -9136,6 +9320,7 @@ window.WD_DATA = {
       "id": "scale_armor",
       "name_en": "Scale Armor",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/70/Aheavy-scalearmor.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -9161,6 +9346,7 @@ window.WD_DATA = {
       "id": "black_iron_armor",
       "name_en": "Black Iron Armor",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/1e/Aheavy-blackironarmor.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -9186,6 +9372,7 @@ window.WD_DATA = {
       "id": "mechanical_armor",
       "name_en": "Mechanical Armor",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c6/Aheavy-mechanicalarmor.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -9211,6 +9398,7 @@ window.WD_DATA = {
       "id": "mythril_armor",
       "name_en": "Mythril Armor",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/93/Aheavy-mythrilarmor.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -9236,6 +9424,7 @@ window.WD_DATA = {
       "id": "berserkers_armor",
       "name_en": "Berserker's Armor",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/bf/Aheavy-berserkerarmor.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -9261,6 +9450,7 @@ window.WD_DATA = {
       "id": "war_clan_armor",
       "name_en": "War Clan Armor",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e1/Aheavy-warclanarmor.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -9286,6 +9476,7 @@ window.WD_DATA = {
       "id": "knights_armor",
       "name_en": "Knight's Armor",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/db/Aheavy-knightarmor.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -9311,6 +9502,7 @@ window.WD_DATA = {
       "id": "dark_lords_armor",
       "name_en": "Dark Lord's Armor",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d1/Aheavy-darklord.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -9336,6 +9528,7 @@ window.WD_DATA = {
       "id": "captains_armor",
       "name_en": "Captain's Armor",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/ac/Aheavyarmor-captainarmor.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -9361,6 +9554,7 @@ window.WD_DATA = {
       "id": "earth_guardian",
       "name_en": "Earth Guardian",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/94/Aheavyarmor-earthguardian.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -9386,6 +9580,7 @@ window.WD_DATA = {
       "id": "ancient_guardian",
       "name_en": "Ancient Guardian",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/f8/Aheavyarmor-ancientguardian.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -9411,6 +9606,7 @@ window.WD_DATA = {
       "id": "elven_chain_mail",
       "name_en": "Elven Chain Mail",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/94/Aheavyarmor-elvenchainmail.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -9436,6 +9632,7 @@ window.WD_DATA = {
       "id": "kings_guard",
       "name_en": "King's Guard",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/2d/Aheavyarmor-kingguard.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -9461,6 +9658,7 @@ window.WD_DATA = {
       "id": "dwarfs_machine_armor",
       "name_en": "Dwarf's Machine Armor",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d3/Aheavyarmor-dwarfmachine.jpg",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -9486,6 +9684,7 @@ window.WD_DATA = {
       "id": "cloth_hat",
       "name_en": "Cloth Hat",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a4/Ahat-cloth.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -9516,6 +9715,7 @@ window.WD_DATA = {
       "id": "fur_hat",
       "name_en": "Fur Hat",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/6f/Ahat-fur.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -9541,6 +9741,7 @@ window.WD_DATA = {
       "id": "winter_grandpas_hat",
       "name_en": "Winter Grandpa's Hat",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/2e/Ahat-wintergrandpa.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -9566,6 +9767,7 @@ window.WD_DATA = {
       "id": "camouflage_mask",
       "name_en": "Camouflage Mask",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/71/Ahat-camouflagemask.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -9591,6 +9793,7 @@ window.WD_DATA = {
       "id": "cone_hat",
       "name_en": "Cone Hat",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/04/Ahat-cone.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -9616,6 +9819,7 @@ window.WD_DATA = {
       "id": "headband",
       "name_en": "Headband",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/6e/Ahat-headband.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -9641,6 +9845,7 @@ window.WD_DATA = {
       "id": "adventurers_hood",
       "name_en": "Adventurer's Hood",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/7f/Ahat-adventurerhood.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -9666,6 +9871,7 @@ window.WD_DATA = {
       "id": "optical_sights",
       "name_en": "Optical Sights",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b0/Ahat-opticalsights.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -9691,6 +9897,7 @@ window.WD_DATA = {
       "id": "mysterious_mask",
       "name_en": "Mysterious Mask",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/46/Ahat-mysteriousmask.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -9716,6 +9923,7 @@ window.WD_DATA = {
       "id": "great_bandits_mask",
       "name_en": "Great Bandit's Mask",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a4/Ahat-greatbanditmask.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -9741,6 +9949,7 @@ window.WD_DATA = {
       "id": "astrologers_turban",
       "name_en": "Astrologer's Turban",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/1f/Ahat-astrologerturban.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -9766,6 +9975,7 @@ window.WD_DATA = {
       "id": "drunks_hat",
       "name_en": "Drunk's Hat",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/4b/Ahat-drunkhat.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -9791,6 +10001,7 @@ window.WD_DATA = {
       "id": "leather_helmet",
       "name_en": "Leather Helmet",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/2e/Ahelmet-leather.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -9822,6 +10033,7 @@ window.WD_DATA = {
       "id": "chain_helmet",
       "name_en": "Chain Helmet",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/14/Ahelmet-chain.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -9847,6 +10059,7 @@ window.WD_DATA = {
       "id": "bear_helmet",
       "name_en": "Bear Helmet",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d7/Ahelmet-bear.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -9872,6 +10085,7 @@ window.WD_DATA = {
       "id": "alloy_helmet",
       "name_en": "Alloy Helmet",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d7/Ahelmet-alloy.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -9897,6 +10111,7 @@ window.WD_DATA = {
       "id": "barbarian_helm",
       "name_en": "Barbarian Helm",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/76/Ahelmet-barbarian.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -9922,6 +10137,7 @@ window.WD_DATA = {
       "id": "black_knights_helmet",
       "name_en": "Black Knight's Helmet",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/91/Ahelmet-blackknight.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -9947,6 +10163,7 @@ window.WD_DATA = {
       "id": "robot_helmet",
       "name_en": "Robot Helmet",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/67/Ahelmet-robot.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -9972,6 +10189,7 @@ window.WD_DATA = {
       "id": "paladins_helmet",
       "name_en": "Paladin's Helmet",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/fe/Ahelmet-paladin.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -9997,6 +10215,7 @@ window.WD_DATA = {
       "id": "berserkers_helmet",
       "name_en": "Berserker's Helmet",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/4b/Ahelmet-berserker.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -10022,6 +10241,7 @@ window.WD_DATA = {
       "id": "horned_helmet",
       "name_en": "Horned Helmet",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/dd/Ahelmet-horned.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -10047,6 +10267,7 @@ window.WD_DATA = {
       "id": "iron_mask",
       "name_en": "Iron Mask",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/53/Ahelmet-ironmask.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -10072,6 +10293,7 @@ window.WD_DATA = {
       "id": "deer_antler_helmet",
       "name_en": "Deer Antler Helmet",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b5/Ahelmet-antlerhelmet.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -10097,6 +10319,7 @@ window.WD_DATA = {
       "id": "manslayers_mask",
       "name_en": "Manslayer's Mask",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/66/Ahelmet-manslayermask.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -10122,6 +10345,7 @@ window.WD_DATA = {
       "id": "conquerors_helmet",
       "name_en": "Conqueror's Helmet",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b3/Ahelmet-conqueror.jpg",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -10147,6 +10371,7 @@ window.WD_DATA = {
       "id": "elven_helmet",
       "name_en": "Elven Helmet",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/90/Ahelmet-elvenhelmet.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -10172,6 +10397,7 @@ window.WD_DATA = {
       "id": "crown_of_dawn",
       "name_en": "Crown of Dawn",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/af/Ahelmet-crownofdawn.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -10197,6 +10423,7 @@ window.WD_DATA = {
       "id": "crown_of_power",
       "name_en": "Crown of Power",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/9e/Ahelmet-crownofpower.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -10222,6 +10449,7 @@ window.WD_DATA = {
       "id": "adventure_kings_circlet",
       "name_en": "Adventure King's Circlet",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/eb/Ahelmet-adventurekingcirclet.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -10247,6 +10475,7 @@ window.WD_DATA = {
       "id": "dwarf_kings_helm",
       "name_en": "Dwarf King's Helm",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/bd/Ahelmet-dwarfking.jpg",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -10272,6 +10501,7 @@ window.WD_DATA = {
       "id": "travelers_cloak",
       "name_en": "Traveler's Cloak",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/1a/Acloak-traveler.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -10303,6 +10533,7 @@ window.WD_DATA = {
       "id": "conservative_cloak",
       "name_en": "Conservative Cloak",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/47/Acloak-conservative.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -10328,6 +10559,7 @@ window.WD_DATA = {
       "id": "shabby_cloak",
       "name_en": "Shabby Cloak",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/f0/Acloak-shabby.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -10353,6 +10585,7 @@ window.WD_DATA = {
       "id": "stylish_cloak",
       "name_en": "Stylish Cloak",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/ad/Acloak-stylish.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -10378,6 +10611,7 @@ window.WD_DATA = {
       "id": "fur_cloak",
       "name_en": "Fur Cloak",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/15/Acloak-fur.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -10403,6 +10637,7 @@ window.WD_DATA = {
       "id": "lab_coat",
       "name_en": "Lab Coat",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/0d/Acloak-labcoat.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -10428,6 +10663,7 @@ window.WD_DATA = {
       "id": "cloak_of_silence",
       "name_en": "Cloak of Silence",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/ca/Acloak-silence.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -10453,6 +10689,7 @@ window.WD_DATA = {
       "id": "wild_cloak",
       "name_en": "Wild Cloak",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/f7/Acloak-wild.jpg",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -10478,6 +10715,7 @@ window.WD_DATA = {
       "id": "dark_cloak",
       "name_en": "Dark Cloak",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/fd/Acloak-dark.jpg",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -10503,6 +10741,7 @@ window.WD_DATA = {
       "id": "nobilitys_cloak",
       "name_en": "Nobility's Cloak",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e8/Acloak-nobility.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -10530,6 +10769,7 @@ window.WD_DATA = {
       "id": "bone_necklace",
       "name_en": "Bone Necklace",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/29/Aaccessory-bonenecklace.png",
       "description": null,
       "version": "1.4.00",
       "source": [
@@ -10561,6 +10801,7 @@ window.WD_DATA = {
       "id": "chain_necklace",
       "name_en": "Chain Necklace",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/5f/Aaccessory-chainnecklace.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -10586,6 +10827,7 @@ window.WD_DATA = {
       "id": "silver_ring",
       "name_en": "Silver Ring",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/14/Aaccessory-silverring.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -10611,6 +10853,7 @@ window.WD_DATA = {
       "id": "gold_ring",
       "name_en": "Gold Ring",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a9/Aaccessory-goldring.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -10636,6 +10879,7 @@ window.WD_DATA = {
       "id": "talisman_of_ascension",
       "name_en": "Talisman of Ascension",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/6a/Aaccessory-talismanofascension.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -10661,6 +10905,7 @@ window.WD_DATA = {
       "id": "bloodstained_voodoo_doll",
       "name_en": "Bloodstained Voodoo Doll",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/72/Aaccessory-bloodstainedvoodoodoll.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -10686,6 +10931,7 @@ window.WD_DATA = {
       "id": "dark_commandment",
       "name_en": "Dark Commandment",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/89/Aaccessory-darkcommandment.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -10711,6 +10957,7 @@ window.WD_DATA = {
       "id": "ice_queens_mirror",
       "name_en": "Ice Queen's Mirror",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a1/Aaccessory-icequeenmirror.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -10736,6 +10983,7 @@ window.WD_DATA = {
       "id": "pearl_of_abyss",
       "name_en": "Pearl of Abyss",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/f3/Aaccessory-pearlofabyss.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -10761,6 +11009,7 @@ window.WD_DATA = {
       "id": "comfortable_gloves",
       "name_en": "Comfortable Gloves",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/64/Agloves-comfortable.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -10786,6 +11035,7 @@ window.WD_DATA = {
       "id": "work_gloves",
       "name_en": "Work Gloves",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b6/Agloves-work.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -10814,6 +11064,7 @@ window.WD_DATA = {
       "id": "leather_gloves",
       "name_en": "Leather Gloves",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b1/Agloves-leather.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -10839,6 +11090,7 @@ window.WD_DATA = {
       "id": "fur_gloves",
       "name_en": "Fur Gloves",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/9b/Agloves-fur.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -10864,6 +11116,7 @@ window.WD_DATA = {
       "id": "mittens",
       "name_en": "Mittens",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/3c/Agloves-mittens.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -10889,6 +11142,7 @@ window.WD_DATA = {
       "id": "craftmans_gloves",
       "name_en": "Craftman's Gloves",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b1/Agloves-craftsmangloves.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -10914,6 +11168,7 @@ window.WD_DATA = {
       "id": "priests_gloves",
       "name_en": "Priest's Gloves",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/55/Agloves-priestgloves.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -10939,6 +11194,7 @@ window.WD_DATA = {
       "id": "tiger_gloves",
       "name_en": "Tiger Gloves",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/25/Agloves-tigergloves.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -10964,6 +11220,7 @@ window.WD_DATA = {
       "id": "thiefs_gloves",
       "name_en": "Thief's Gloves",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/55/Agloves-thiefgloves.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -10989,6 +11246,7 @@ window.WD_DATA = {
       "id": "demons_grasp",
       "name_en": "Demon's Grasp",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/96/Agloves-demongrasp.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -11014,6 +11272,7 @@ window.WD_DATA = {
       "id": "elfs_gauntlet",
       "name_en": "Elf's Gauntlet",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a2/Agloves-elfgauntlet.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -11039,6 +11298,7 @@ window.WD_DATA = {
       "id": "light_shoes",
       "name_en": "Light Shoes",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/fb/Ashoes-lightshoes.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -11070,6 +11330,7 @@ window.WD_DATA = {
       "id": "sturdy_boots",
       "name_en": "Sturdy Boots",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/04/Ashoes-sturdyboots.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -11095,6 +11356,7 @@ window.WD_DATA = {
       "id": "fur_boots",
       "name_en": "Fur Boots",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e9/Ashoes-furboots.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -11120,6 +11382,7 @@ window.WD_DATA = {
       "id": "goblins_boots",
       "name_en": "Goblin's Boots",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/34/Ashoes-goblinboots.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -11145,6 +11408,7 @@ window.WD_DATA = {
       "id": "night_rainboots",
       "name_en": "Night Rainboots",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/7a/Ashoes-nightrainboots.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -11170,6 +11434,7 @@ window.WD_DATA = {
       "id": "pilgrims_rainboots",
       "name_en": "Pilgrim's Rainboots",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/5c/Ashoes-pilgrimrainboots.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -11195,6 +11460,7 @@ window.WD_DATA = {
       "id": "wanderers_rainboots",
       "name_en": "Wanderer's Rainboots",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/59/Ashoes-wandererrainboots.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -11220,6 +11486,7 @@ window.WD_DATA = {
       "id": "lords_rainboots",
       "name_en": "Lord's Rainboots",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/7b/Ashoes-lordrainboots.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -11245,6 +11512,7 @@ window.WD_DATA = {
       "id": "political_enemys_shoes",
       "name_en": "Political Enemy's Shoes",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/93/Ashoes-politicalenemy.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -11270,6 +11538,7 @@ window.WD_DATA = {
       "id": "dwarf_miners_boots",
       "name_en": "Dwarf Miner's Boots",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/7c/Ashoes-dwarfminer.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -12499,6 +12768,7 @@ window.WD_DATA = {
       "id": "forest_wolf",
       "name_en": "Forest Wolf",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": "1.3.58",
       "source": [
@@ -12529,6 +12799,7 @@ window.WD_DATA = {
       "id": "grey_wolf",
       "name_en": "Grey Wolf",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": "1.3.58",
       "source": [
@@ -12559,6 +12830,7 @@ window.WD_DATA = {
       "id": "white_wolf",
       "name_en": "White Wolf",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/13/White_wolf.jpg",
       "description": null,
       "version": "1.3.58",
       "source": [
@@ -12591,6 +12863,7 @@ window.WD_DATA = {
       "id": "black_wolf",
       "name_en": "Black Wolf",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": "1.3.58",
       "source": [
@@ -12620,6 +12893,7 @@ window.WD_DATA = {
       "id": "hell_hound",
       "name_en": "Hell Hound",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": "1.3.58",
       "source": [
@@ -12649,6 +12923,7 @@ window.WD_DATA = {
       "id": "hungry_wild_dog",
       "name_en": "Hungry Wild Dog",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": "1.3.58",
       "source": [
@@ -12677,6 +12952,7 @@ window.WD_DATA = {
       "id": "rancid_wild_dog",
       "name_en": "Rancid Wild Dog",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": "1.3.58",
       "source": [
@@ -12705,6 +12981,7 @@ window.WD_DATA = {
       "id": "rotten_corpse_dog",
       "name_en": "Rotten Corpse Dog",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": "1.3.58",
       "source": [
@@ -12733,6 +13010,7 @@ window.WD_DATA = {
       "id": "ferocious_hunting_dog",
       "name_en": "Ferocious Hunting Dog",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": "1.3.58",
       "source": [
@@ -12762,6 +13040,7 @@ window.WD_DATA = {
       "id": "forest_wolf_pup",
       "name_en": "Forest Wolf Pup",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -12782,6 +13061,7 @@ window.WD_DATA = {
       "id": "gray_wolf_pup",
       "name_en": "Gray Wolf Pup",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -12802,6 +13082,7 @@ window.WD_DATA = {
       "id": "white_wolf_pup",
       "name_en": "White Wolf Pup",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -12822,6 +13103,7 @@ window.WD_DATA = {
       "id": "brown_wolf_pup",
       "name_en": "Brown Wolf Pup",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -12842,6 +13124,7 @@ window.WD_DATA = {
       "id": "black_wolf_pup",
       "name_en": "Black Wolf Pup",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -12862,6 +13145,7 @@ window.WD_DATA = {
       "id": "red_wolf_pup",
       "name_en": "Red Wolf Pup",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -12882,6 +13166,7 @@ window.WD_DATA = {
       "id": "black_bear",
       "name_en": "Black Bear",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -12902,6 +13187,7 @@ window.WD_DATA = {
       "id": "brown_bear",
       "name_en": "Brown Bear",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -12922,6 +13208,7 @@ window.WD_DATA = {
       "id": "white_bear",
       "name_en": "White Bear",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/34/White_bear.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -12942,6 +13229,7 @@ window.WD_DATA = {
       "id": "black_bear_cub",
       "name_en": "Black Bear Cub",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -12962,6 +13250,7 @@ window.WD_DATA = {
       "id": "brown_bear_cub",
       "name_en": "Brown Bear Cub",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -12982,6 +13271,7 @@ window.WD_DATA = {
       "id": "polar_bear_cub",
       "name_en": "Polar Bear Cub",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13002,6 +13292,7 @@ window.WD_DATA = {
       "id": "forest_leopard_cat",
       "name_en": "Forest Leopard Cat",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13022,6 +13313,7 @@ window.WD_DATA = {
       "id": "meadow_leopard_cat",
       "name_en": "Meadow Leopard Cat",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13042,6 +13334,7 @@ window.WD_DATA = {
       "id": "lynx",
       "name_en": "Lynx",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13062,6 +13355,7 @@ window.WD_DATA = {
       "id": "serval",
       "name_en": "Serval",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13082,6 +13376,7 @@ window.WD_DATA = {
       "id": "grey_serval",
       "name_en": "Grey Serval",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13102,6 +13397,7 @@ window.WD_DATA = {
       "id": "badger",
       "name_en": "Badger",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13122,6 +13418,7 @@ window.WD_DATA = {
       "id": "rabbit",
       "name_en": "Rabbit",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13142,6 +13439,7 @@ window.WD_DATA = {
       "id": "bat",
       "name_en": "Bat",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13162,6 +13460,7 @@ window.WD_DATA = {
       "id": "rat",
       "name_en": "Rat",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13182,6 +13481,7 @@ window.WD_DATA = {
       "id": "boar",
       "name_en": "Boar",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13202,6 +13502,7 @@ window.WD_DATA = {
       "id": "mountain_goat",
       "name_en": "Mountain Goat",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13222,6 +13523,7 @@ window.WD_DATA = {
       "id": "snow_fox",
       "name_en": "Snow Fox",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/dd/Snow_fox.png",
       "description": null,
       "version": null,
       "source": [
@@ -13242,6 +13544,7 @@ window.WD_DATA = {
       "id": "fire_spirit",
       "name_en": "Fire Spirit",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13262,6 +13565,7 @@ window.WD_DATA = {
       "id": "king_lizard",
       "name_en": "King Lizard",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13282,6 +13586,7 @@ window.WD_DATA = {
       "id": "basilisk",
       "name_en": "Basilisk",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13302,6 +13607,7 @@ window.WD_DATA = {
       "id": "dimensional_lizard",
       "name_en": "Dimensional Lizard",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13322,6 +13628,7 @@ window.WD_DATA = {
       "id": "snake",
       "name_en": "Snake",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/36/Snake.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -13342,6 +13649,7 @@ window.WD_DATA = {
       "id": "raptor",
       "name_en": "Raptor",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13362,6 +13670,7 @@ window.WD_DATA = {
       "id": "bee",
       "name_en": "Bee",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13382,6 +13691,7 @@ window.WD_DATA = {
       "id": "maggot",
       "name_en": "Maggot",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13402,6 +13712,7 @@ window.WD_DATA = {
       "id": "spider",
       "name_en": "Spider",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/14/Mine_giant_spider.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -13422,6 +13733,7 @@ window.WD_DATA = {
       "id": "silk_spider",
       "name_en": "Silk Spider",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13442,6 +13754,7 @@ window.WD_DATA = {
       "id": "giant_tomb_bug",
       "name_en": "Giant Tomb Bug",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13462,6 +13775,7 @@ window.WD_DATA = {
       "id": "grub",
       "name_en": "Grub",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13482,6 +13796,7 @@ window.WD_DATA = {
       "id": "piranha",
       "name_en": "Piranha",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13502,6 +13817,7 @@ window.WD_DATA = {
       "id": "poisonous_toad",
       "name_en": "Poisonous Toad",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13522,6 +13838,7 @@ window.WD_DATA = {
       "id": "monster_bird",
       "name_en": "Monster Bird",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13542,6 +13859,7 @@ window.WD_DATA = {
       "id": "dungeon_worker",
       "name_en": "Dungeon Worker",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13562,6 +13880,7 @@ window.WD_DATA = {
       "id": "captured_slave",
       "name_en": "Captured Slave",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13582,6 +13901,7 @@ window.WD_DATA = {
       "id": "bladed_executioner_the_invincible",
       "name_en": "Bladed Executioner / The Invincible",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13602,6 +13922,7 @@ window.WD_DATA = {
       "id": "mole_person",
       "name_en": "Mole Person",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13622,6 +13943,7 @@ window.WD_DATA = {
       "id": "crazy_mole_person",
       "name_en": "Crazy Mole Person",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13642,6 +13964,7 @@ window.WD_DATA = {
       "id": "religious_fanatic",
       "name_en": "Religious Fanatic",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13662,6 +13985,7 @@ window.WD_DATA = {
       "id": "fallen_race",
       "name_en": "Fallen Race",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13682,6 +14006,7 @@ window.WD_DATA = {
       "id": "guard_gatekeeper",
       "name_en": "Guard / Gatekeeper",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13702,6 +14027,7 @@ window.WD_DATA = {
       "id": "dark_remnants",
       "name_en": "Dark Remnants",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13722,6 +14048,7 @@ window.WD_DATA = {
       "id": "dark_army",
       "name_en": "Dark Army",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13742,6 +14069,7 @@ window.WD_DATA = {
       "id": "grave_mummy",
       "name_en": "Grave Mummy",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13762,6 +14090,7 @@ window.WD_DATA = {
       "id": "skeleton",
       "name_en": "Skeleton",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13782,6 +14111,7 @@ window.WD_DATA = {
       "id": "soldiers_spirit",
       "name_en": "Soldier's Spirit",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/76/Soldier%27s_Spirit.png",
       "description": null,
       "version": null,
       "source": [
@@ -13802,6 +14132,7 @@ window.WD_DATA = {
       "id": "champions_spirit",
       "name_en": "Champion's Spirit",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13822,6 +14153,7 @@ window.WD_DATA = {
       "id": "golem",
       "name_en": "Golem",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13842,6 +14174,7 @@ window.WD_DATA = {
       "id": "moving_statue",
       "name_en": "Moving Statue",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13862,6 +14195,7 @@ window.WD_DATA = {
       "id": "living_machine",
       "name_en": "Living Machine",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13882,6 +14216,7 @@ window.WD_DATA = {
       "id": "ogre_bandit_clan",
       "name_en": "Ogre Bandit Clan",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13902,6 +14237,7 @@ window.WD_DATA = {
       "id": "crazy_fairy",
       "name_en": "Crazy Fairy",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13922,6 +14258,7 @@ window.WD_DATA = {
       "id": "brainwashed_fairy",
       "name_en": "Brainwashed Fairy",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13942,6 +14279,7 @@ window.WD_DATA = {
       "id": "earth_spirit_sentinal_sentry_guardian",
       "name_en": "Earth Spirit (Sentinal/Sentry/Guardian)",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13962,6 +14300,7 @@ window.WD_DATA = {
       "id": "goblin_treasure_hunter",
       "name_en": "Goblin (Treasure Hunter)",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -13982,6 +14321,7 @@ window.WD_DATA = {
       "id": "cow_head_monster",
       "name_en": "Cow Head Monster",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -14002,6 +14342,7 @@ window.WD_DATA = {
       "id": "water_rascal",
       "name_en": "Water Rascal",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d4/Water_Rascal.png",
       "description": null,
       "version": null,
       "source": [
@@ -14022,6 +14363,7 @@ window.WD_DATA = {
       "id": "mimic",
       "name_en": "Mimic",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -14042,6 +14384,7 @@ window.WD_DATA = {
       "id": "mineral_predator",
       "name_en": "Mineral Predator",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -14062,6 +14405,7 @@ window.WD_DATA = {
       "id": "gargoyle_ruins_dark",
       "name_en": "Gargoyle (Ruins, Dark)",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -14082,6 +14426,7 @@ window.WD_DATA = {
       "id": "minion_of_death_death_jr_spirit_manager",
       "name_en": "Minion of Death / Death Jr. / Spirit Manager",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -14102,6 +14447,7 @@ window.WD_DATA = {
       "id": "netherworld_rabbit",
       "name_en": "Netherworld Rabbit",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -14122,6 +14468,7 @@ window.WD_DATA = {
       "id": "netherworld_petty_thief",
       "name_en": "Netherworld Petty Thief",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -14142,6 +14489,7 @@ window.WD_DATA = {
       "id": "netherworld_gatekeeper",
       "name_en": "Netherworld Gatekeeper",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -14162,6 +14510,7 @@ window.WD_DATA = {
       "id": "demon",
       "name_en": "Demon",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -14182,6 +14531,7 @@ window.WD_DATA = {
       "id": "shadow_summoned",
       "name_en": "Shadow (summoned)",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -14202,6 +14552,7 @@ window.WD_DATA = {
       "id": "ominous_shadow",
       "name_en": "Ominous Shadow",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -14222,6 +14573,7 @@ window.WD_DATA = {
       "id": "abyssal_shadow",
       "name_en": "Abyssal Shadow",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -14242,6 +14594,7 @@ window.WD_DATA = {
       "id": "cursed_shadow",
       "name_en": "Cursed Shadow",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -14262,6 +14615,7 @@ window.WD_DATA = {
       "id": "dark_spirit_furious_corrupted",
       "name_en": "Dark Spirit (Furious, Corrupted...)",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -14282,6 +14636,7 @@ window.WD_DATA = {
       "id": "rock_monster",
       "name_en": "Rock Monster",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -14302,6 +14657,7 @@ window.WD_DATA = {
       "id": "contaminated_monster",
       "name_en": "Contaminated Monster",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -14322,6 +14678,7 @@ window.WD_DATA = {
       "id": "lightning_spear",
       "name_en": "Lightning Spear",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -14342,6 +14699,7 @@ window.WD_DATA = {
       "id": "minion_of_fire",
       "name_en": "Minion of Fire",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -14362,6 +14720,7 @@ window.WD_DATA = {
       "id": "ghost",
       "name_en": "Ghost",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -14382,6 +14741,7 @@ window.WD_DATA = {
       "id": "ghost_soldier",
       "name_en": "Ghost Soldier",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -14404,6 +14764,7 @@ window.WD_DATA = {
       "id": "forgotten_guardian",
       "name_en": "Forgotten Guardian",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/51/Forgotten_Guardian.png",
       "description": null,
       "version": null,
       "source": [
@@ -14426,6 +14787,7 @@ window.WD_DATA = {
       "id": "protector_of_relics_1",
       "name_en": "Protector of Relics",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/45/Protector_of_relics.png",
       "description": null,
       "version": null,
       "source": [
@@ -14448,6 +14810,7 @@ window.WD_DATA = {
       "id": "woken_machine",
       "name_en": "Woken Machine",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c1/Woken_Machine.png",
       "description": null,
       "version": null,
       "source": [
@@ -14470,6 +14833,7 @@ window.WD_DATA = {
       "id": "ruins_golem_1",
       "name_en": "Ruins Golem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/aa/Ruins_Golem_-_Unknown_Ruins_-_Desolate_Meadow.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -14492,6 +14856,7 @@ window.WD_DATA = {
       "id": "protector_of_relics_2",
       "name_en": "Protector of Relics",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/45/Protector_of_relics.png",
       "description": null,
       "version": null,
       "source": [
@@ -14514,6 +14879,7 @@ window.WD_DATA = {
       "id": "death",
       "name_en": "Death",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/46/Death_-_Boss.png",
       "description": null,
       "version": null,
       "source": [
@@ -14536,6 +14902,7 @@ window.WD_DATA = {
       "id": "ruins_golem_2",
       "name_en": "Ruins Golem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/aa/Ruins_Golem_-_Unknown_Ruins_-_Desolate_Meadow.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -14558,6 +14925,7 @@ window.WD_DATA = {
       "id": "protector_of_relics_3",
       "name_en": "Protector of Relics",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/45/Protector_of_relics.png",
       "description": null,
       "version": null,
       "source": [
@@ -14580,6 +14948,7 @@ window.WD_DATA = {
       "id": "cursed_tree",
       "name_en": "Cursed Tree",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/45/Cursed_Tree.png",
       "description": null,
       "version": null,
       "source": [
@@ -14602,6 +14971,7 @@ window.WD_DATA = {
       "id": "strong_ruins_golem",
       "name_en": "Strong Ruins Golem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c9/Strong_Ruins_Golem_-_Unknown_Ruins_-_Frozen_Hill.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -14624,6 +14994,7 @@ window.WD_DATA = {
       "id": "rotten_mine_supervisor",
       "name_en": "Rotten Mine Supervisor",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d5/Rotten_mine_supervisor.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -14646,6 +15017,7 @@ window.WD_DATA = {
       "id": "dark_knight",
       "name_en": "Dark Knight",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/90/Dark_Knight_-_Ancient_Mine_11.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -14668,6 +15040,7 @@ window.WD_DATA = {
       "id": "minotaur_leader",
       "name_en": "Minotaur Leader",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/22/Minotaur_Leader_%28label%29.png",
       "description": null,
       "version": null,
       "source": [
@@ -14690,6 +15063,7 @@ window.WD_DATA = {
       "id": "light_gatekeeper",
       "name_en": "Light Gatekeeper",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/78/Light_Gatekeeper.png",
       "description": null,
       "version": null,
       "source": [
@@ -14712,6 +15086,7 @@ window.WD_DATA = {
       "id": "demon_of_pain",
       "name_en": "Demon of Pain",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/54/Demon_of_Pain.png",
       "description": null,
       "version": null,
       "source": [
@@ -14734,6 +15109,7 @@ window.WD_DATA = {
       "id": "ancient_ruins_golem",
       "name_en": "Ancient Ruins Golem",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b8/Ancient_Ruins_Golem_-_Unknown_Ruins_-_Dwarf_Ruins_-_Burning_Canyon.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -14756,6 +15132,7 @@ window.WD_DATA = {
       "id": "corrupted_goblin",
       "name_en": "Corrupted Goblin",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/1d/Corrupted_Goblin.png",
       "description": null,
       "version": null,
       "source": [
@@ -14776,6 +15153,7 @@ window.WD_DATA = {
       "id": "dwarf_robot",
       "name_en": "Dwarf Robot",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/04/Dwarf_Robot.png",
       "description": null,
       "version": null,
       "source": [
@@ -14798,6 +15176,7 @@ window.WD_DATA = {
       "id": "forgotten_guardians",
       "name_en": "Forgotten Guardians",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/32/Forgotten_Guardians_of_Ruins_of_Light_VI.png",
       "description": null,
       "version": null,
       "source": [
@@ -14820,6 +15199,7 @@ window.WD_DATA = {
       "id": "forgotten_guardian_forgotten_statues",
       "name_en": "Forgotten Guardian (Forgotten Statues)",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/9b/Forgotten_Guardian_-_Sealed_Land_%28difficult%29.png",
       "description": null,
       "version": null,
       "source": [
@@ -14842,6 +15222,7 @@ window.WD_DATA = {
       "id": "forgotten_guardian_spirits",
       "name_en": "Forgotten Guardian Spirits",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/19/Forgotten_Guardian_Spirits_-_Ruins_of_Light_VI.png",
       "description": null,
       "version": null,
       "source": [
@@ -14862,6 +15243,7 @@ window.WD_DATA = {
       "id": "ancient_protector_of_ruins",
       "name_en": "Ancient Protector of Ruins",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/f8/Ancient_Protector_of_Ruins.png",
       "description": null,
       "version": null,
       "source": [
@@ -14884,6 +15266,7 @@ window.WD_DATA = {
       "id": "dimensional_gatekeeper",
       "name_en": "Dimensional Gatekeeper",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/83/Dimensional_Gatekeeper_-_Label.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -14906,6 +15289,7 @@ window.WD_DATA = {
       "id": "confused_wizard",
       "name_en": "Confused Wizard",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/3e/Confused_Wizard_-_Ending_3.png",
       "description": null,
       "version": "1.3.58",
       "source": [
@@ -14932,6 +15316,7 @@ window.WD_DATA = {
       "id": "summoned_demon",
       "name_en": "Summoned Demon",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/4a/Summoned_Demon.png",
       "description": null,
       "version": null,
       "source": [
@@ -14952,6 +15337,7 @@ window.WD_DATA = {
       "id": "dark_lord",
       "name_en": "Dark Lord",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a1/Dark_Lord_-_Ending_3.png",
       "description": null,
       "version": "1.3.58",
       "source": [
@@ -14976,6 +15362,7 @@ window.WD_DATA = {
       "id": "forest_sentry",
       "name_en": "Forest Sentry",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/ec/Forest_Sentry_-_Spirit_King%27s_World.png",
       "description": null,
       "version": null,
       "source": [
@@ -14998,6 +15385,7 @@ window.WD_DATA = {
       "id": "earth_spirit_king",
       "name_en": "Earth Spirit King",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/5d/Earth_Spirit_King.png",
       "description": null,
       "version": null,
       "source": [
@@ -15020,6 +15408,7 @@ window.WD_DATA = {
       "id": "furious_demon",
       "name_en": "Furious Demon",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/09/Furious_Demon_-_Corrupted_Spirit_King%27s_World.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -15042,6 +15431,7 @@ window.WD_DATA = {
       "id": "dark_lord_of_terror",
       "name_en": "Dark Lord of Terror",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/9f/Dark_Lord_of_Terror.png",
       "description": null,
       "version": null,
       "source": [
@@ -15064,6 +15454,7 @@ window.WD_DATA = {
       "id": "fallen_angel",
       "name_en": "Fallen Angel",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/1d/Fallen_Angel.png",
       "description": null,
       "version": null,
       "source": [
@@ -15086,6 +15477,7 @@ window.WD_DATA = {
       "id": "qilin",
       "name_en": "Qilin",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/6f/Qilin.jpg",
       "description": null,
       "version": "1.3.58",
       "source": [
@@ -15109,6 +15501,7 @@ window.WD_DATA = {
       "id": "seized_spirit",
       "name_en": "Seized Spirit",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/16/Seized_Spirit_-_First_Dungeon_of_Adversity.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -15131,6 +15524,7 @@ window.WD_DATA = {
       "id": "restrained_spirit",
       "name_en": "Restrained Spirit",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e5/Restrained_Spirit_-_Second_Dungeon_of_Adversity.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -15153,6 +15547,7 @@ window.WD_DATA = {
       "id": "eternally_shackled_spirit",
       "name_en": "Eternally Shackled Spirit",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/84/Eternally_Shackled_Spirit_-_Third_Dungeon_of_Adversity.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -15175,6 +15570,7 @@ window.WD_DATA = {
       "id": "netherworld_judge_and_executioner",
       "name_en": "Netherworld Judge and Executioner",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b0/Netherworld_Judge_-_Destiny_Dungeon.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -15197,6 +15593,7 @@ window.WD_DATA = {
       "id": "merciless_cook",
       "name_en": "Merciless Cook",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e5/Merciless_Cook_%28label%29.png",
       "description": null,
       "version": null,
       "source": [
@@ -15219,6 +15616,7 @@ window.WD_DATA = {
       "id": "fallen_gang_leader",
       "name_en": "Fallen Gang Leader",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/74/Fallen_Gang_Leader.png",
       "description": null,
       "version": null,
       "source": [
@@ -15241,6 +15639,7 @@ window.WD_DATA = {
       "id": "guardian_of_light",
       "name_en": "Guardian of Light",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/55/Guardian_of_Light_-_Ruins_where_the_Devil_Sleeps_F23.png",
       "description": null,
       "version": null,
       "source": [
@@ -15261,6 +15660,7 @@ window.WD_DATA = {
       "id": "old_mage",
       "name_en": "Old Mage",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c0/Old_Mage_-_Ruins_where_the_Devil_Sleeps.png",
       "description": null,
       "version": null,
       "source": [
@@ -15281,6 +15681,7 @@ window.WD_DATA = {
       "id": "wrath_of_the_forest",
       "name_en": "Wrath of the Forest",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/6b/Wrath_of_the_Forest_-_IndividualMango.png",
       "description": null,
       "version": null,
       "source": [
@@ -15301,6 +15702,7 @@ window.WD_DATA = {
       "id": "soul_harvester",
       "name_en": "Soul Harvester",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e1/Soul_Harvester_-_Ruins_where_the_Devil_Sleeps_F24.png",
       "description": null,
       "version": null,
       "source": [
@@ -15321,6 +15723,7 @@ window.WD_DATA = {
       "id": "reckless_machine",
       "name_en": "Reckless Machine",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/3f/Reckless_Machine_-_Slylverine00.png",
       "description": null,
       "version": null,
       "source": [
@@ -15341,6 +15744,7 @@ window.WD_DATA = {
       "id": "werebeast_leader",
       "name_en": "Werebeast Leader",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b9/Werebeast_Leader_-_IndividualMango.png",
       "description": null,
       "version": null,
       "source": [
@@ -15361,6 +15765,7 @@ window.WD_DATA = {
       "id": "android_dwarf",
       "name_en": "Android Dwarf",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/cd/Android_Dwarf_-_Slylverine00.png",
       "description": null,
       "version": null,
       "source": [
@@ -15381,6 +15786,7 @@ window.WD_DATA = {
       "id": "dreadful_devil",
       "name_en": "Dreadful Devil",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/1d/Dreadful_Devil_-_IndividualMango.png",
       "description": null,
       "version": null,
       "source": [
@@ -15401,6 +15807,7 @@ window.WD_DATA = {
       "id": "monarch_of_destruction",
       "name_en": "Monarch of Destruction",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c5/Monarch_of_Destruction_-_Slylverine00.png",
       "description": null,
       "version": null,
       "source": [
@@ -15421,6 +15828,7 @@ window.WD_DATA = {
       "id": "ogre_leader_of_retaliation",
       "name_en": "Ogre Leader of Retaliation",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/ae/Ogre_Leader_of_Retaliation.png",
       "description": null,
       "version": null,
       "source": [
@@ -15443,6 +15851,7 @@ window.WD_DATA = {
       "id": "abundant_treasure_chest",
       "name_en": "Abundant Treasure Chest",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/25/Abundant_Treasure_Chest.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -15461,6 +15870,7 @@ window.WD_DATA = {
       "id": "abyss_of_dreams_machine",
       "name_en": "Abyss of Dreams' machine",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/cd/Abyss_of_Dreams%27_machine.png",
       "description": null,
       "version": null,
       "source": [
@@ -15479,6 +15889,7 @@ window.WD_DATA = {
       "id": "alarm_trap",
       "name_en": "Alarm Trap",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/94/Alarm_Trap_-_Ready.png",
       "description": null,
       "version": null,
       "source": [
@@ -15497,6 +15908,7 @@ window.WD_DATA = {
       "id": "alchemists_pot",
       "name_en": "Alchemist's Pot",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c5/Alchemists_Pot.png",
       "description": null,
       "version": null,
       "source": [
@@ -15515,6 +15927,7 @@ window.WD_DATA = {
       "id": "alchemy_eqpt",
       "name_en": "Alchemy EQPT",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b7/Alchemy_EQPT.png",
       "description": null,
       "version": null,
       "source": [
@@ -15533,6 +15946,7 @@ window.WD_DATA = {
       "id": "altar_of_god",
       "name_en": "Altar of God",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/ab/Altar_of_God.png",
       "description": null,
       "version": null,
       "source": [
@@ -15551,6 +15965,7 @@ window.WD_DATA = {
       "id": "ancient_gate",
       "name_en": "Ancient Gate",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/57/Ancient_Gate.png",
       "description": null,
       "version": null,
       "source": [
@@ -15569,6 +15984,7 @@ window.WD_DATA = {
       "id": "ancient_mythril_forge",
       "name_en": "Ancient Mythril Forge",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/9c/Ancient_Mythril_Forge.png",
       "description": null,
       "version": null,
       "source": [
@@ -15587,6 +16003,7 @@ window.WD_DATA = {
       "id": "apple_tree",
       "name_en": "Apple Tree",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/4e/Apple_tree.png",
       "description": null,
       "version": null,
       "source": [
@@ -15605,6 +16022,7 @@ window.WD_DATA = {
       "id": "apprentices_desk",
       "name_en": "Apprentice's Desk",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/78/Apprentices_Desk.png",
       "description": null,
       "version": null,
       "source": [
@@ -15623,6 +16041,7 @@ window.WD_DATA = {
       "id": "archwizards_desk",
       "name_en": "Archwizard's Desk",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/78/Apprentices_Desk.png",
       "description": null,
       "version": null,
       "source": [
@@ -15641,6 +16060,7 @@ window.WD_DATA = {
       "id": "armor_bench_lv1",
       "name_en": "Armor Bench LV1",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/0e/Armor_Bench.png",
       "description": null,
       "version": null,
       "source": [
@@ -15659,6 +16079,7 @@ window.WD_DATA = {
       "id": "armor_bench_lv2",
       "name_en": "Armor Bench LV2",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/0e/Armor_Bench.png",
       "description": null,
       "version": null,
       "source": [
@@ -15677,6 +16098,7 @@ window.WD_DATA = {
       "id": "armor_bench_lv3",
       "name_en": "Armor Bench LV3",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/0e/Armor_Bench.png",
       "description": null,
       "version": null,
       "source": [
@@ -15695,6 +16117,7 @@ window.WD_DATA = {
       "id": "armor_bench_lv4",
       "name_en": "Armor Bench LV4",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/0e/Armor_Bench.png",
       "description": null,
       "version": null,
       "source": [
@@ -15713,6 +16136,7 @@ window.WD_DATA = {
       "id": "armor_bench_lv5",
       "name_en": "Armor Bench LV5",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/0e/Armor_Bench.png",
       "description": null,
       "version": null,
       "source": [
@@ -15731,6 +16155,7 @@ window.WD_DATA = {
       "id": "artisans_forge",
       "name_en": "Artisan's Forge",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d6/Artisan%27s_Forge.png",
       "description": null,
       "version": null,
       "source": [
@@ -15749,6 +16174,7 @@ window.WD_DATA = {
       "id": "artisans_workshop",
       "name_en": "Artisan's Workshop",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/47/Artisan%27s_Workshop.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -15767,6 +16193,7 @@ window.WD_DATA = {
       "id": "auto_repair_exhibit",
       "name_en": "Auto Repair Exhibit",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/df/Auto_Repair_Exhibit.png",
       "description": null,
       "version": null,
       "source": [
@@ -15785,6 +16212,7 @@ window.WD_DATA = {
       "id": "barrel",
       "name_en": "Barrel",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a1/Barrel.png",
       "description": null,
       "version": null,
       "source": [
@@ -15803,6 +16231,7 @@ window.WD_DATA = {
       "id": "barricade",
       "name_en": "Barricade",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/12/Barricade.png",
       "description": null,
       "version": null,
       "source": [
@@ -15821,6 +16250,7 @@ window.WD_DATA = {
       "id": "basket",
       "name_en": "Basket",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e4/Basket.png",
       "description": null,
       "version": null,
       "source": [
@@ -15839,6 +16269,7 @@ window.WD_DATA = {
       "id": "bathroom",
       "name_en": "Bathroom",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/ab/Bathroom.png",
       "description": null,
       "version": null,
       "source": [
@@ -15857,6 +16288,7 @@ window.WD_DATA = {
       "id": "battle_scarecrow",
       "name_en": "Battle Scarecrow",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e8/Battle_Scarecrow.png",
       "description": null,
       "version": null,
       "source": [
@@ -15875,6 +16307,7 @@ window.WD_DATA = {
       "id": "bear_trap",
       "name_en": "Bear Trap",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/5a/Bear_Trap_%28blueprint%29.png",
       "description": null,
       "version": null,
       "source": [
@@ -15893,6 +16326,7 @@ window.WD_DATA = {
       "id": "beehive",
       "name_en": "Beehive",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/82/Bee_Hive.png",
       "description": null,
       "version": null,
       "source": [
@@ -15911,6 +16345,7 @@ window.WD_DATA = {
       "id": "beehive_structure",
       "name_en": "Beehive (Structure)",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/24/Beehive_%28blueprint_cropped%29.png",
       "description": null,
       "version": null,
       "source": [
@@ -15929,6 +16364,7 @@ window.WD_DATA = {
       "id": "big_grave",
       "name_en": "Big Grave",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/39/Big_Grave.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -15947,6 +16383,7 @@ window.WD_DATA = {
       "id": "black_boulder",
       "name_en": "Black Boulder",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/52/Black_Boulder.png",
       "description": null,
       "version": null,
       "source": [
@@ -15965,6 +16402,7 @@ window.WD_DATA = {
       "id": "black_magical_anvil",
       "name_en": "Black Magical Anvil",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/bd/Black_Magical_Anvil.png",
       "description": null,
       "version": null,
       "source": [
@@ -15983,6 +16421,7 @@ window.WD_DATA = {
       "id": "boulder",
       "name_en": "Boulder",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/21/Boulder.png",
       "description": null,
       "version": null,
       "source": [
@@ -16001,6 +16440,7 @@ window.WD_DATA = {
       "id": "boulder_blocking_a_passage",
       "name_en": "Boulder blocking a passage",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/45/Boulder_blocking_a_passage_%28Forest_Entrance_to_Strange_Forest%29.png",
       "description": null,
       "version": null,
       "source": [
@@ -16019,6 +16459,7 @@ window.WD_DATA = {
       "id": "broken_ancient_mythril_forge",
       "name_en": "Broken Ancient Mythril Forge",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/4d/Broken_Ancient_Mythril_Forge.png",
       "description": null,
       "version": null,
       "source": [
@@ -16037,6 +16478,7 @@ window.WD_DATA = {
       "id": "broken_machine",
       "name_en": "Broken Machine",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/67/Broken_machine.png",
       "description": null,
       "version": null,
       "source": [
@@ -16055,6 +16497,7 @@ window.WD_DATA = {
       "id": "burnt_tree",
       "name_en": "Burnt Tree",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/8f/Burnt_Tree.png",
       "description": null,
       "version": null,
       "source": [
@@ -16073,6 +16516,7 @@ window.WD_DATA = {
       "id": "bush_plant",
       "name_en": "Bush (plant)",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/5f/Bush_Plant.png",
       "description": null,
       "version": null,
       "source": [
@@ -16091,6 +16535,7 @@ window.WD_DATA = {
       "id": "campfire",
       "name_en": "Campfire",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/01/Campfire.png",
       "description": null,
       "version": null,
       "source": [
@@ -16109,6 +16554,7 @@ window.WD_DATA = {
       "id": "canopy",
       "name_en": "Canopy",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/80/Canopy.png",
       "description": null,
       "version": null,
       "source": [
@@ -16127,6 +16573,7 @@ window.WD_DATA = {
       "id": "champions_spirit_statue",
       "name_en": "Champion's Spirit Statue",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b3/Champion%27s_Spirit_Statue.png",
       "description": null,
       "version": null,
       "source": [
@@ -16145,6 +16592,7 @@ window.WD_DATA = {
       "id": "cheese_ripener",
       "name_en": "Cheese Ripener",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/fd/Cheese_Ripener.png",
       "description": null,
       "version": null,
       "source": [
@@ -16163,6 +16611,7 @@ window.WD_DATA = {
       "id": "chest",
       "name_en": "Chest",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a7/Chest_-_Interact.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -16181,6 +16630,7 @@ window.WD_DATA = {
       "id": "clay_pile",
       "name_en": "Clay Pile",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/5b/Clay_Pile.png",
       "description": null,
       "version": null,
       "source": [
@@ -16199,6 +16649,7 @@ window.WD_DATA = {
       "id": "cleansing_fountain",
       "name_en": "Cleansing Fountain",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/8b/Cleansing_Fountain_%28label%29.png",
       "description": null,
       "version": null,
       "source": [
@@ -16217,6 +16668,7 @@ window.WD_DATA = {
       "id": "cliff",
       "name_en": "Cliff",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a0/Cliff.png",
       "description": null,
       "version": null,
       "source": [
@@ -16235,6 +16687,7 @@ window.WD_DATA = {
       "id": "coffin",
       "name_en": "Coffin",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/97/Coffin.png",
       "description": null,
       "version": null,
       "source": [
@@ -16253,6 +16706,7 @@ window.WD_DATA = {
       "id": "cooking_oven",
       "name_en": "Cooking Oven",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/18/Cooking_Oven.png",
       "description": "You can cook various food using vegetables, meat and others. Once lit (1 Log), cook 9 food items at a time and create cuisine recipes.",
       "version": "1.2.94",
       "source": [
@@ -16289,6 +16743,7 @@ window.WD_DATA = {
       "id": "cooking_pot_instl",
       "name_en": "Cooking Pot (Instl)",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -16307,6 +16762,7 @@ window.WD_DATA = {
       "id": "cot",
       "name_en": "Cot",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/39/Cot.png",
       "description": null,
       "version": null,
       "source": [
@@ -16325,6 +16781,7 @@ window.WD_DATA = {
       "id": "crafting",
       "name_en": "Crafting",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/03/Crafting_Tabs.png",
       "description": null,
       "version": null,
       "source": [
@@ -16343,6 +16800,7 @@ window.WD_DATA = {
       "id": "critter_hole",
       "name_en": "Critter Hole",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/47/Critter_Hole.png",
       "description": null,
       "version": null,
       "source": [
@@ -16361,6 +16819,7 @@ window.WD_DATA = {
       "id": "crumbled_stones",
       "name_en": "Crumbled Stones",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a3/Crumbled_Stones_-_Forest_Entrance.png",
       "description": null,
       "version": null,
       "source": [
@@ -16379,6 +16838,7 @@ window.WD_DATA = {
       "id": "cursed_tree_roots",
       "name_en": "Cursed Tree Roots",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e6/Cursed_Tree_Roots.png",
       "description": null,
       "version": null,
       "source": [
@@ -16397,6 +16857,7 @@ window.WD_DATA = {
       "id": "deep_well",
       "name_en": "Deep Well",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/0b/Deep_Well.png",
       "description": null,
       "version": null,
       "source": [
@@ -16415,6 +16876,7 @@ window.WD_DATA = {
       "id": "demon_statue",
       "name_en": "Demon Statue",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/9a/Demon_Statue_%28label%29.png",
       "description": null,
       "version": null,
       "source": [
@@ -16433,6 +16895,7 @@ window.WD_DATA = {
       "id": "distorted_space",
       "name_en": "Distorted Space",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/50/Distorted_Space_-_Somewhere_in_a_Strange_Land_%28forest_biome%29.png",
       "description": null,
       "version": null,
       "source": [
@@ -16451,6 +16914,7 @@ window.WD_DATA = {
       "id": "dream_chest",
       "name_en": "Dream Chest",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/21/Dream_Chest_%28label%29.png",
       "description": null,
       "version": null,
       "source": [
@@ -16469,6 +16933,7 @@ window.WD_DATA = {
       "id": "dream_magic",
       "name_en": "Dream Magic",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/7d/Dream_Magic_%28label%29.png",
       "description": null,
       "version": null,
       "source": [
@@ -16487,6 +16952,7 @@ window.WD_DATA = {
       "id": "dream_magic_specialist",
       "name_en": "Dream Magic Specialist",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/f7/Dream_Magic_Specialist_%28label%29.png",
       "description": null,
       "version": null,
       "source": [
@@ -16505,6 +16971,7 @@ window.WD_DATA = {
       "id": "dream_treasure_chest",
       "name_en": "Dream Treasure Chest",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/05/Dream_Treasure_Chest_%28label%29.png",
       "description": null,
       "version": null,
       "source": [
@@ -16523,6 +16990,7 @@ window.WD_DATA = {
       "id": "dreaming_statue",
       "name_en": "Dreaming Statue",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/24/Dreaming_Statue_%28label%29.png",
       "description": null,
       "version": null,
       "source": [
@@ -16541,6 +17009,7 @@ window.WD_DATA = {
       "id": "dried_dirt_pile",
       "name_en": "Dried Dirt Pile",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -16559,6 +17028,7 @@ window.WD_DATA = {
       "id": "egg_incubator",
       "name_en": "Egg Incubator",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/fd/Egg_Incubator_%28craft%29.png",
       "description": null,
       "version": null,
       "source": [
@@ -16577,6 +17047,7 @@ window.WD_DATA = {
       "id": "explosive_trap",
       "name_en": "Explosive Trap",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c3/Explosive_Trap_-_Diffused.png",
       "description": null,
       "version": null,
       "source": [
@@ -16595,6 +17066,7 @@ window.WD_DATA = {
       "id": "fantastic_equipment",
       "name_en": "Fantastic Equipment",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/77/Fantastic_Equipment_%28label%29.png",
       "description": null,
       "version": null,
       "source": [
@@ -16613,6 +17085,7 @@ window.WD_DATA = {
       "id": "fence",
       "name_en": "Fence",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/1f/Fence_%28blueprint%29.png",
       "description": null,
       "version": null,
       "source": [
@@ -16631,6 +17104,7 @@ window.WD_DATA = {
       "id": "fence_door",
       "name_en": "Fence Door",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c3/Fence_Door_%28blueprint%29.png",
       "description": null,
       "version": null,
       "source": [
@@ -16649,6 +17123,7 @@ window.WD_DATA = {
       "id": "fermented_jar",
       "name_en": "Fermented Jar",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/97/Fermented_jar.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -16667,6 +17142,7 @@ window.WD_DATA = {
       "id": "fire_pit",
       "name_en": "Fire Pit",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/8b/Firepit.png",
       "description": null,
       "version": null,
       "source": [
@@ -16685,6 +17161,7 @@ window.WD_DATA = {
       "id": "fish_trap",
       "name_en": "Fish Trap",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/bc/Fish_Trap.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -16703,6 +17180,7 @@ window.WD_DATA = {
       "id": "fishing_trap",
       "name_en": "Fishing Trap",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/1c/Fish_Trap_%28blueprint%29.png",
       "description": null,
       "version": null,
       "source": [
@@ -16721,6 +17199,7 @@ window.WD_DATA = {
       "id": "flame_trap",
       "name_en": "Flame Trap",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/6f/Flame_Trap_-_Ready.png",
       "description": null,
       "version": null,
       "source": [
@@ -16739,6 +17218,7 @@ window.WD_DATA = {
       "id": "foundry",
       "name_en": "Foundry",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/19/Foundry.png",
       "description": "Melt minerals to craft various ingots: 1 Iron Bar (3 Steel Ore + 1 Log, 120 AP), 1 Silver Bar (3 Silver Ore + 1 Log, 120 AP), 1 Gold Bar (3 Gold Ore + 1 Log, 120 AP), 1 Mercury (2 Mercury Ore, 120 AP). Can be upgraded to Wind Foundry.",
       "version": "1.2.94",
       "source": [
@@ -16774,6 +17254,7 @@ window.WD_DATA = {
       "id": "fountain",
       "name_en": "Fountain",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/50/Cleansing_Fountain.png",
       "description": null,
       "version": null,
       "source": [
@@ -16792,6 +17273,7 @@ window.WD_DATA = {
       "id": "fountain_of_health",
       "name_en": "Fountain of Health",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/4b/Fountain_of_Health_-_Healing_Potion.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -16810,6 +17292,7 @@ window.WD_DATA = {
       "id": "garden",
       "name_en": "Garden",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/77/Garden.png",
       "description": null,
       "version": null,
       "source": [
@@ -16828,6 +17311,7 @@ window.WD_DATA = {
       "id": "gold_mine",
       "name_en": "Gold Mine",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/5a/Gold_Mine_-_Partially_Hidden.png",
       "description": null,
       "version": null,
       "source": [
@@ -16846,6 +17330,7 @@ window.WD_DATA = {
       "id": "groundwater_pump",
       "name_en": "Groundwater Pump",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/44/Groundwater_Pump_%28blueprint_cropped%29.png",
       "description": null,
       "version": null,
       "source": [
@@ -16864,6 +17349,7 @@ window.WD_DATA = {
       "id": "grudging_grip",
       "name_en": "Grudging Grip",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/5d/Grudging_Grip_-_Destiny_Dungeon.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -16882,6 +17368,7 @@ window.WD_DATA = {
       "id": "hall_of_battles",
       "name_en": "Hall of Battles",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/4d/Hall_of_Battles.png",
       "description": null,
       "version": null,
       "source": [
@@ -16900,6 +17387,7 @@ window.WD_DATA = {
       "id": "hammock",
       "name_en": "Hammock",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d3/Hammock.png",
       "description": null,
       "version": null,
       "source": [
@@ -16918,6 +17406,7 @@ window.WD_DATA = {
       "id": "heavy_door",
       "name_en": "Heavy Door",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/6c/Heavy_Door_-_Closed.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -16936,6 +17425,7 @@ window.WD_DATA = {
       "id": "human_cannon",
       "name_en": "Human Cannon",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/67/Human_Cannon.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -16954,6 +17444,7 @@ window.WD_DATA = {
       "id": "ice_chunk",
       "name_en": "Ice Chunk",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d4/Ice_Chunk_-_Frozen_Hill.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -16972,6 +17463,7 @@ window.WD_DATA = {
       "id": "indoor_oil_lamp",
       "name_en": "Indoor Oil Lamp",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/09/Indoor_Oil_Lamp_%28blueprint%29.png",
       "description": null,
       "version": null,
       "source": [
@@ -16990,6 +17482,7 @@ window.WD_DATA = {
       "id": "indoor_oven",
       "name_en": "Indoor Oven",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/bc/Indoor_Oven.png",
       "description": null,
       "version": null,
       "source": [
@@ -17008,6 +17501,7 @@ window.WD_DATA = {
       "id": "iron_mine",
       "name_en": "Iron Mine",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c6/Iron_Mine.png",
       "description": null,
       "version": null,
       "source": [
@@ -17026,6 +17520,7 @@ window.WD_DATA = {
       "id": "jerky_dryer",
       "name_en": "Jerky Dryer",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/58/Jerky_Dryer.png",
       "description": null,
       "version": null,
       "source": [
@@ -17044,6 +17539,7 @@ window.WD_DATA = {
       "id": "juicer",
       "name_en": "Juicer",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b1/Juicer.png",
       "description": null,
       "version": null,
       "source": [
@@ -17062,6 +17558,7 @@ window.WD_DATA = {
       "id": "kiln",
       "name_en": "Kiln",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/58/Kiln.png",
       "description": null,
       "version": null,
       "source": [
@@ -17080,6 +17577,7 @@ window.WD_DATA = {
       "id": "leather_hut",
       "name_en": "Leather Hut",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/01/Leather_Hut.png",
       "description": null,
       "version": null,
       "source": [
@@ -17098,6 +17596,7 @@ window.WD_DATA = {
       "id": "light_gatekeeper_statue",
       "name_en": "Light Gatekeeper Statue",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d0/Light_Gatekeeper_Statue_%28ui%29.png",
       "description": null,
       "version": null,
       "source": [
@@ -17116,6 +17615,7 @@ window.WD_DATA = {
       "id": "lighthouse_in_the_firmament",
       "name_en": "Lighthouse in the Firmament",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/9f/Lighthouse_in_the_Firmament_-_Facility.png",
       "description": null,
       "version": null,
       "source": [
@@ -17134,6 +17634,7 @@ window.WD_DATA = {
       "id": "lightning_rod",
       "name_en": "Lightning Rod",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/62/Lightning_Rod.png",
       "description": null,
       "version": null,
       "source": [
@@ -17152,6 +17653,7 @@ window.WD_DATA = {
       "id": "living_magma",
       "name_en": "Living Magma",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/1f/Living_Magma_-_Burning_Canyon.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -17170,6 +17672,7 @@ window.WD_DATA = {
       "id": "locked_door",
       "name_en": "Locked Door",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/3a/Locked_Door_I.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -17188,6 +17691,7 @@ window.WD_DATA = {
       "id": "magic_anvil",
       "name_en": "Magic Anvil",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/8f/Magic_Anvil.png",
       "description": null,
       "version": null,
       "source": [
@@ -17206,6 +17710,7 @@ window.WD_DATA = {
       "id": "magic_eqpt_bench",
       "name_en": "Magic EQPT Bench",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/12/Magic_EQPT_Bench.png",
       "description": null,
       "version": null,
       "source": [
@@ -17224,6 +17729,7 @@ window.WD_DATA = {
       "id": "magic_torch",
       "name_en": "Magic Torch",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/5a/Magic_Torch.png",
       "description": null,
       "version": null,
       "source": [
@@ -17242,6 +17748,7 @@ window.WD_DATA = {
       "id": "magical_sphere",
       "name_en": "Magical Sphere",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/62/Magical_Sphere.png",
       "description": null,
       "version": null,
       "source": [
@@ -17260,6 +17767,7 @@ window.WD_DATA = {
       "id": "mana_lump",
       "name_en": "Mana Lump",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/ae/Mana_Lump.png",
       "description": null,
       "version": null,
       "source": [
@@ -17278,6 +17786,7 @@ window.WD_DATA = {
       "id": "mannequin",
       "name_en": "Mannequin",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c5/Mannequin.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -17296,6 +17805,7 @@ window.WD_DATA = {
       "id": "meditation_chair",
       "name_en": "Meditation Chair",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/89/Meditation_Chair_%28label%29.png",
       "description": null,
       "version": null,
       "source": [
@@ -17314,6 +17824,7 @@ window.WD_DATA = {
       "id": "meditation_study",
       "name_en": "Meditation Study",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/20/Meditation_Study.png",
       "description": null,
       "version": null,
       "source": [
@@ -17332,6 +17843,7 @@ window.WD_DATA = {
       "id": "mine_elevator",
       "name_en": "Mine Elevator",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c0/Mine_Elevator.png",
       "description": null,
       "version": null,
       "source": [
@@ -17350,6 +17862,7 @@ window.WD_DATA = {
       "id": "mirror_of_knowledge",
       "name_en": "Mirror of Knowledge",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/26/Mirror_of_Knowledge.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -17368,6 +17881,7 @@ window.WD_DATA = {
       "id": "mound_of_fertilizer",
       "name_en": "Mound of Fertilizer",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/82/Mound_of_Fertilizer_%28blueprint%29.png",
       "description": null,
       "version": null,
       "source": [
@@ -17386,6 +17900,7 @@ window.WD_DATA = {
       "id": "mountain_goat_pen",
       "name_en": "Mountain Goat Pen",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b2/Mountain_Goat_Pen_%28blueprint%29.png",
       "description": null,
       "version": null,
       "source": [
@@ -17404,6 +17919,7 @@ window.WD_DATA = {
       "id": "mysterious_megalith",
       "name_en": "Mysterious Megalith",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/7c/Mysterious_Megalith_-_Focus.png",
       "description": null,
       "version": null,
       "source": [
@@ -17422,6 +17938,7 @@ window.WD_DATA = {
       "id": "mysterious_old_tree",
       "name_en": "Mysterious Old Tree",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/1b/Mysterious_Old_Tree.png",
       "description": null,
       "version": null,
       "source": [
@@ -17440,6 +17957,7 @@ window.WD_DATA = {
       "id": "mythril_mine",
       "name_en": "Mythril Mine",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/cf/Mythril_Mine_%28Label%29.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -17458,6 +17976,7 @@ window.WD_DATA = {
       "id": "netherworlds_bush",
       "name_en": "Netherworld's Bush",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/69/Netherworld_Bush.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -17476,6 +17995,7 @@ window.WD_DATA = {
       "id": "oak_tree",
       "name_en": "Oak Tree",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/cf/Oak_tree.png",
       "description": null,
       "version": null,
       "source": [
@@ -17494,6 +18014,7 @@ window.WD_DATA = {
       "id": "overload_device",
       "name_en": "Overload Device",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/eb/Reckless_Machine_%28Overload_Device%29_-_IndividualMango.png",
       "description": null,
       "version": null,
       "source": [
@@ -17512,6 +18033,7 @@ window.WD_DATA = {
       "id": "pedestal",
       "name_en": "Pedestal",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/4a/Pedestal_%28wide_empty%29.png",
       "description": null,
       "version": null,
       "source": [
@@ -17530,6 +18052,7 @@ window.WD_DATA = {
       "id": "pet_crate",
       "name_en": "Pet Crate",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/00/Pet_Crate_%28blueprint%29.png",
       "description": null,
       "version": null,
       "source": [
@@ -17548,6 +18071,7 @@ window.WD_DATA = {
       "id": "phantom_chest",
       "name_en": "Phantom Chest",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/38/Phantom_chest.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -17566,6 +18090,7 @@ window.WD_DATA = {
       "id": "pile_of_soil",
       "name_en": "Pile of Soil",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/5c/Pile_of_Soil_%28label%29.png",
       "description": null,
       "version": null,
       "source": [
@@ -17584,6 +18109,7 @@ window.WD_DATA = {
       "id": "place_where_dim_lighthouse_light_shines",
       "name_en": "Place Where Dim Lighthouse Light Shines",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/cc/Place_where_Dim_Lighthouse_Light_Shines.png",
       "description": null,
       "version": null,
       "source": [
@@ -17602,6 +18128,7 @@ window.WD_DATA = {
       "id": "poison_trap",
       "name_en": "Poison Trap",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/45/Poison_Trap_-_Ready.png",
       "description": null,
       "version": null,
       "source": [
@@ -17620,6 +18147,7 @@ window.WD_DATA = {
       "id": "portal_exit",
       "name_en": "Portal Exit",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/49/Portal_Exit.png",
       "description": null,
       "version": null,
       "source": [
@@ -17638,6 +18166,7 @@ window.WD_DATA = {
       "id": "portal_of_adversity",
       "name_en": "Portal of Adversity",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/55/Portal_of_Adversity.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -17656,6 +18185,7 @@ window.WD_DATA = {
       "id": "portal_of_destiny",
       "name_en": "Portal of Destiny",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/86/Portal_of_Destiny_-_Spirit_Land_End.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -17674,6 +18204,7 @@ window.WD_DATA = {
       "id": "power_controller",
       "name_en": "Power Controller",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/2c/Power_Controller.png",
       "description": null,
       "version": null,
       "source": [
@@ -17692,6 +18223,7 @@ window.WD_DATA = {
       "id": "pumpkin_scarecrow",
       "name_en": "Pumpkin Scarecrow",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/66/Pumpkin_Scarecrow_%28blueprint%29.png",
       "description": null,
       "version": null,
       "source": [
@@ -17710,6 +18242,7 @@ window.WD_DATA = {
       "id": "raft",
       "name_en": "Raft",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/f4/Raft_%28blueprint%29.png",
       "description": null,
       "version": null,
       "source": [
@@ -17728,6 +18261,7 @@ window.WD_DATA = {
       "id": "refrigerated_pot",
       "name_en": "Refrigerated Pot",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/2e/Refrigerated_Pot.png",
       "description": null,
       "version": null,
       "source": [
@@ -17746,6 +18280,7 @@ window.WD_DATA = {
       "id": "rock_with_crevice",
       "name_en": "Rock with Crevice",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/3c/Rock_with_Crevice.png",
       "description": null,
       "version": null,
       "source": [
@@ -17764,6 +18299,7 @@ window.WD_DATA = {
       "id": "room_of_battle_knowledge",
       "name_en": "Room of Battle Knowledge",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/11/Room_of_Battle_Knowledge.png",
       "description": null,
       "version": null,
       "source": [
@@ -17782,6 +18318,7 @@ window.WD_DATA = {
       "id": "ruins_of_light",
       "name_en": "Ruins of Light",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/64/Ruins_Of_Light.png",
       "description": null,
       "version": null,
       "source": [
@@ -17800,6 +18337,7 @@ window.WD_DATA = {
       "id": "safe",
       "name_en": "Safe",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/73/Safe.png",
       "description": null,
       "version": null,
       "source": [
@@ -17818,6 +18356,7 @@ window.WD_DATA = {
       "id": "safe_of_magic",
       "name_en": "Safe of Magic",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c8/Safe_of_Magic_%28blueprint%29.png",
       "description": null,
       "version": null,
       "source": [
@@ -17836,6 +18375,7 @@ window.WD_DATA = {
       "id": "salt_chunk",
       "name_en": "Salt Chunk",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/26/Salt_Chunk_-_Endless_Wasteland.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -17854,6 +18394,7 @@ window.WD_DATA = {
       "id": "seal_trap",
       "name_en": "Seal Trap",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/73/Seal_Trap_-_Ready.png",
       "description": null,
       "version": null,
       "source": [
@@ -17872,6 +18413,7 @@ window.WD_DATA = {
       "id": "shack",
       "name_en": "Shack",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/2e/Shack.png",
       "description": null,
       "version": null,
       "source": [
@@ -17890,6 +18432,7 @@ window.WD_DATA = {
       "id": "shattered_statue",
       "name_en": "Shattered Statue",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/2a/Shattered_Statue.png",
       "description": null,
       "version": null,
       "source": [
@@ -17908,6 +18451,7 @@ window.WD_DATA = {
       "id": "silver_boulder",
       "name_en": "Silver Boulder",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/cd/Silver_Boulder.png",
       "description": null,
       "version": null,
       "source": [
@@ -17926,6 +18470,7 @@ window.WD_DATA = {
       "id": "silver_mine",
       "name_en": "Silver Mine",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/30/Silver_Mine.png",
       "description": null,
       "version": null,
       "source": [
@@ -17944,6 +18489,7 @@ window.WD_DATA = {
       "id": "simple_tent_instl",
       "name_en": "Simple Tent (Instl)",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/de/Simple_Tent.png",
       "description": null,
       "version": null,
       "source": [
@@ -17962,6 +18508,7 @@ window.WD_DATA = {
       "id": "skeleton_structure",
       "name_en": "Skeleton (structure)",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/06/Skeleton_%28structure%29.png",
       "description": null,
       "version": null,
       "source": [
@@ -17980,6 +18527,7 @@ window.WD_DATA = {
       "id": "small_fountain_of_health",
       "name_en": "Small Fountain of Health",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/8b/Small_Fountain_of_Health_%28wide%29.png",
       "description": null,
       "version": null,
       "source": [
@@ -17998,6 +18546,7 @@ window.WD_DATA = {
       "id": "small_grave",
       "name_en": "Small Grave",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/46/Small_Grave.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -18016,6 +18565,7 @@ window.WD_DATA = {
       "id": "smoker",
       "name_en": "Smoker",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/ba/Smoker.png",
       "description": null,
       "version": null,
       "source": [
@@ -18034,6 +18584,7 @@ window.WD_DATA = {
       "id": "soldiers_spirit_statue",
       "name_en": "Soldier's Spirit Statue",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a1/Soldier%27s_Spirit_Statue.png",
       "description": null,
       "version": null,
       "source": [
@@ -18052,6 +18603,7 @@ window.WD_DATA = {
       "id": "space_time_sphere",
       "name_en": "Space-Time Sphere",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/2b/Space-Time_Sphere_-_Land_Frozen_in_Time.png",
       "description": null,
       "version": null,
       "source": [
@@ -18070,6 +18622,7 @@ window.WD_DATA = {
       "id": "spacetime_rift",
       "name_en": "Spacetime Rift",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/1d/Spacetime_Rift_-_Blueprint.png",
       "description": null,
       "version": null,
       "source": [
@@ -18088,6 +18641,7 @@ window.WD_DATA = {
       "id": "spider_nest",
       "name_en": "Spider Nest",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/fb/Spider_Nest.png",
       "description": null,
       "version": null,
       "source": [
@@ -18106,6 +18660,7 @@ window.WD_DATA = {
       "id": "spike_trap",
       "name_en": "Spike Trap",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/87/Spike_Trap_-_Diffused.png",
       "description": null,
       "version": null,
       "source": [
@@ -18124,6 +18679,7 @@ window.WD_DATA = {
       "id": "steel_door",
       "name_en": "Steel Door",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/06/Steel_Door_P_-_Closed.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -18142,6 +18698,7 @@ window.WD_DATA = {
       "id": "stone_road",
       "name_en": "Stone Road",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a0/Stone_Road_%28blueprint%29.png",
       "description": null,
       "version": null,
       "source": [
@@ -18160,6 +18717,7 @@ window.WD_DATA = {
       "id": "stone_with_writing",
       "name_en": "Stone with Writing",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/fc/Hint_-_If_you_feel_cold.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -18178,6 +18736,7 @@ window.WD_DATA = {
       "id": "storage",
       "name_en": "Storage",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/48/Storage.png",
       "description": null,
       "version": null,
       "source": [
@@ -18196,6 +18755,7 @@ window.WD_DATA = {
       "id": "storage_pot",
       "name_en": "Storage Pot",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/72/Storage_Pot.png",
       "description": null,
       "version": null,
       "source": [
@@ -18214,6 +18774,7 @@ window.WD_DATA = {
       "id": "strange_dirt",
       "name_en": "Strange Dirt",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/9e/Strange_Dirt_%28label%29.png",
       "description": null,
       "version": null,
       "source": [
@@ -18232,6 +18793,7 @@ window.WD_DATA = {
       "id": "strange_hole",
       "name_en": "Strange Hole",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/f3/Strange_Hole_-_Desolate_Meadow.png",
       "description": null,
       "version": null,
       "source": [
@@ -18250,6 +18812,7 @@ window.WD_DATA = {
       "id": "strange_skull",
       "name_en": "Strange Skull",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c5/Strange_Skull.png",
       "description": null,
       "version": null,
       "source": [
@@ -18268,6 +18831,7 @@ window.WD_DATA = {
       "id": "straw_hut",
       "name_en": "Straw Hut",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e8/Straw_Hut.png",
       "description": null,
       "version": null,
       "source": [
@@ -18286,6 +18850,7 @@ window.WD_DATA = {
       "id": "straw_pile_bed",
       "name_en": "Straw Pile Bed",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/cf/Straw_Pile_Bed.png",
       "description": null,
       "version": null,
       "source": [
@@ -18304,6 +18869,7 @@ window.WD_DATA = {
       "id": "strong_fence",
       "name_en": "Strong Fence",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/0b/Strong_Fence.png",
       "description": null,
       "version": null,
       "source": [
@@ -18322,6 +18888,7 @@ window.WD_DATA = {
       "id": "strong_fence_door",
       "name_en": "Strong Fence Door",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/4e/Strong_Fence_Door.png",
       "description": null,
       "version": null,
       "source": [
@@ -18340,6 +18907,7 @@ window.WD_DATA = {
       "id": "sturdy_box",
       "name_en": "Sturdy Box",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/17/Sturdy_Box.png",
       "description": null,
       "version": null,
       "source": [
@@ -18358,6 +18926,7 @@ window.WD_DATA = {
       "id": "sturdy_rock",
       "name_en": "Sturdy Rock",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/5f/Sturdy_Rock_-_Endless_Wasteland_-_Difficult.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -18376,6 +18945,7 @@ window.WD_DATA = {
       "id": "switch",
       "name_en": "Switch",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c0/Heavy_Door_-_Switch.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -18394,6 +18964,7 @@ window.WD_DATA = {
       "id": "table",
       "name_en": "Table",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -18412,6 +18983,7 @@ window.WD_DATA = {
       "id": "tanning_bench",
       "name_en": "Tanning Bench",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/94/Tanning_Bench.png",
       "description": null,
       "version": null,
       "source": [
@@ -18430,6 +19002,7 @@ window.WD_DATA = {
       "id": "taunting_scarecrow",
       "name_en": "Taunting Scarecrow",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e6/Taunting_Scarecrow.png",
       "description": null,
       "version": null,
       "source": [
@@ -18448,6 +19021,7 @@ window.WD_DATA = {
       "id": "teleport_trap",
       "name_en": "Teleport Trap",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/7f/Teleport_Trap_-_Ready.png",
       "description": null,
       "version": null,
       "source": [
@@ -18466,6 +19040,7 @@ window.WD_DATA = {
       "id": "tombstone",
       "name_en": "Tombstone",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/f2/Tombstone_1.png",
       "description": null,
       "version": null,
       "source": [
@@ -18484,6 +19059,7 @@ window.WD_DATA = {
       "id": "traces_of_oblivion",
       "name_en": "Traces of Oblivion",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/6f/Traces_of_Oblivion_%28repaired%2C_label%29.png",
       "description": null,
       "version": null,
       "source": [
@@ -18502,6 +19078,7 @@ window.WD_DATA = {
       "id": "traces_of_scattered_oblivion",
       "name_en": "Traces of Scattered Oblivion",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d6/Traces_of_Scattered_Oblivion_-_Land_of_Oblivion.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -18520,6 +19097,7 @@ window.WD_DATA = {
       "id": "trap_door",
       "name_en": "Trap Door",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c6/Trap_Door_-_Diffused.png",
       "description": null,
       "version": null,
       "source": [
@@ -18538,6 +19116,7 @@ window.WD_DATA = {
       "id": "treasure_chest",
       "name_en": "Treasure Chest",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/20/Treasure_Chest_-_Boss.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -18556,6 +19135,7 @@ window.WD_DATA = {
       "id": "tree",
       "name_en": "Tree",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/6a/Tree_%28forest_entrance%29.png",
       "description": null,
       "version": null,
       "source": [
@@ -18574,6 +19154,7 @@ window.WD_DATA = {
       "id": "tree_stump",
       "name_en": "Tree Stump",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/aa/Tree_Stump_%28blueprint_cropped%29.png",
       "description": null,
       "version": null,
       "source": [
@@ -18592,6 +19173,7 @@ window.WD_DATA = {
       "id": "vase",
       "name_en": "Vase",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/51/Vase_Unbroken_1.png",
       "description": null,
       "version": null,
       "source": [
@@ -18610,6 +19192,7 @@ window.WD_DATA = {
       "id": "very_sturdy_rock",
       "name_en": "Very Sturdy Rock",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/bf/Very_Sturdy_Rock_-_Jungle_to_Canyon.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -18628,6 +19211,7 @@ window.WD_DATA = {
       "id": "water_purifier",
       "name_en": "Water Purifier",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/41/Water_Purifier_%28blueprint_cropped%29.png",
       "description": null,
       "version": null,
       "source": [
@@ -18646,6 +19230,7 @@ window.WD_DATA = {
       "id": "water_source",
       "name_en": "Water Source",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/3b/Water_Source_1.png",
       "description": null,
       "version": null,
       "source": [
@@ -18664,6 +19249,7 @@ window.WD_DATA = {
       "id": "weapon_bench_lv1",
       "name_en": "Weapon Bench LV1",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b5/Weapon_Bench.png",
       "description": null,
       "version": null,
       "source": [
@@ -18682,6 +19268,7 @@ window.WD_DATA = {
       "id": "weapon_bench_lv2",
       "name_en": "Weapon Bench LV2",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b5/Weapon_Bench.png",
       "description": null,
       "version": null,
       "source": [
@@ -18700,6 +19287,7 @@ window.WD_DATA = {
       "id": "weapon_bench_lv3",
       "name_en": "Weapon Bench LV3",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b5/Weapon_Bench.png",
       "description": null,
       "version": null,
       "source": [
@@ -18718,6 +19306,7 @@ window.WD_DATA = {
       "id": "weapon_bench_lv4",
       "name_en": "Weapon Bench LV4",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b5/Weapon_Bench.png",
       "description": null,
       "version": null,
       "source": [
@@ -18736,6 +19325,7 @@ window.WD_DATA = {
       "id": "weapon_bench_lv5",
       "name_en": "Weapon Bench LV5",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b5/Weapon_Bench.png",
       "description": null,
       "version": null,
       "source": [
@@ -18754,6 +19344,7 @@ window.WD_DATA = {
       "id": "weaver_lv1",
       "name_en": "Weaver LV1",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c3/Weaver.png",
       "description": "Craft Linen (3 Hemp, 60 AP) and Cobweb Thread (2 Spider Cocoon, 60 AP). Stand adjacent to craft woven armor such as hats, clothes and cloaks. Can be upgraded to Weaver LV2.",
       "version": "1.2.94",
       "source": [
@@ -18789,6 +19380,7 @@ window.WD_DATA = {
       "id": "weaver_lv2",
       "name_en": "Weaver LV2",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c3/Weaver.png",
       "description": null,
       "version": null,
       "source": [
@@ -18807,6 +19399,7 @@ window.WD_DATA = {
       "id": "wild_spring_water",
       "name_en": "Wild Spring Water",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/86/Wild_Spring_Water.png",
       "description": null,
       "version": null,
       "source": [
@@ -18825,6 +19418,7 @@ window.WD_DATA = {
       "id": "wind_foundry",
       "name_en": "Wind Foundry",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a8/Wind_Foundry.png",
       "description": null,
       "version": null,
       "source": [
@@ -18843,6 +19437,7 @@ window.WD_DATA = {
       "id": "wooden_box",
       "name_en": "Wooden Box",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/70/Wooden_Box.png",
       "description": null,
       "version": null,
       "source": [
@@ -18861,6 +19456,7 @@ window.WD_DATA = {
       "id": "work_bench_lv1",
       "name_en": "Work Bench LV1",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/91/Work_Bench.png",
       "description": null,
       "version": null,
       "source": [
@@ -18879,6 +19475,7 @@ window.WD_DATA = {
       "id": "work_bench_lv2",
       "name_en": "Work Bench LV2",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/91/Work_Bench.png",
       "description": null,
       "version": null,
       "source": [
@@ -18897,6 +19494,7 @@ window.WD_DATA = {
       "id": "work_bench_lv3",
       "name_en": "Work Bench LV3",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/91/Work_Bench.png",
       "description": null,
       "version": null,
       "source": [
@@ -18915,6 +19513,7 @@ window.WD_DATA = {
       "id": "work_bench_lv4",
       "name_en": "Work Bench LV4",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/91/Work_Bench.png",
       "description": null,
       "version": null,
       "source": [
@@ -18935,6 +19534,7 @@ window.WD_DATA = {
       "id": "abandoned_castle",
       "name_en": "Abandoned Castle",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/25/Abandoned_Castle_Entrance.png",
       "description": null,
       "version": null,
       "source": [
@@ -18955,6 +19555,7 @@ window.WD_DATA = {
       "id": "abandoned_mine",
       "name_en": "Abandoned Mine",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/62/Abandoned_Mine_Entrance.png",
       "description": null,
       "version": null,
       "source": [
@@ -18975,6 +19576,7 @@ window.WD_DATA = {
       "id": "ancient_mine",
       "name_en": "Ancient Mine",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/1c/Mine_skeleton.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -18995,6 +19597,7 @@ window.WD_DATA = {
       "id": "barren_valley",
       "name_en": "Barren Valley",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/28/Barren_Valley_-_2_Nodes.png",
       "description": null,
       "version": null,
       "source": [
@@ -19015,6 +19618,7 @@ window.WD_DATA = {
       "id": "burning_canyon",
       "name_en": "Burning Canyon",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/7f/Burning_Canyon_-_3_Nodes.png",
       "description": null,
       "version": null,
       "source": [
@@ -19035,6 +19639,7 @@ window.WD_DATA = {
       "id": "cold_terrain",
       "name_en": "Cold Terrain",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a5/Cold_Terrain_-_3_Nodes.png",
       "description": null,
       "version": null,
       "source": [
@@ -19055,6 +19660,7 @@ window.WD_DATA = {
       "id": "corrupted_spirit_kings_world",
       "name_en": "Corrupted Spirit King's World",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c3/Corrupted_Spirit_King%27s_World_-_Node.png",
       "description": null,
       "version": null,
       "source": [
@@ -19075,6 +19681,7 @@ window.WD_DATA = {
       "id": "damp_wetland",
       "name_en": "Damp Wetland",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/53/Damp_Wetland_2_Nodes.png",
       "description": null,
       "version": null,
       "source": [
@@ -19095,6 +19702,7 @@ window.WD_DATA = {
       "id": "dark_cave",
       "name_en": "Dark Cave",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e4/Dark_Cave_Entrance.png",
       "description": null,
       "version": null,
       "source": [
@@ -19115,6 +19723,7 @@ window.WD_DATA = {
       "id": "dark_lords_castle",
       "name_en": "Dark Lord's Castle",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/ac/Dark_Lord%27s_Castle_-_1_Node.png",
       "description": null,
       "version": null,
       "source": [
@@ -19135,6 +19744,7 @@ window.WD_DATA = {
       "id": "dark_ruins",
       "name_en": "Dark Ruins",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/fc/Mysterious_wasteland_bird.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -19155,6 +19765,7 @@ window.WD_DATA = {
       "id": "deep_forest_valley",
       "name_en": "Deep Forest Valley",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e8/Deep_Forest_Valley_Node.png",
       "description": null,
       "version": null,
       "source": [
@@ -19175,6 +19786,7 @@ window.WD_DATA = {
       "id": "dense_jungle",
       "name_en": "Dense Jungle",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a4/Dense_jungle.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -19195,6 +19807,7 @@ window.WD_DATA = {
       "id": "desolate_meadow",
       "name_en": "Desolate Meadow",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/34/Desolate_Meadow_-_2_Nodes.png",
       "description": null,
       "version": null,
       "source": [
@@ -19215,6 +19828,7 @@ window.WD_DATA = {
       "id": "destiny_dungeon",
       "name_en": "Destiny Dungeon",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/84/Destiny_Dungeon_Entrance_-_Spirit_Land_End.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -19235,6 +19849,7 @@ window.WD_DATA = {
       "id": "dimensional_ruins",
       "name_en": "Dimensional Ruins",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/11/Dimensional_Ruins_Entrance.png",
       "description": null,
       "version": null,
       "source": [
@@ -19255,6 +19870,7 @@ window.WD_DATA = {
       "id": "dungeon_filled_with_devils",
       "name_en": "Dungeon Filled With Devils",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/1a/Dungeonfilledwithdevils.png",
       "description": null,
       "version": null,
       "source": [
@@ -19275,6 +19891,7 @@ window.WD_DATA = {
       "id": "dungeon_of_adversity",
       "name_en": "Dungeon of Adversity",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/4c/Dungeon_of_Adversity_Entrance_-_Spirit_Land.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -19295,6 +19912,7 @@ window.WD_DATA = {
       "id": "dungeon_owner_map",
       "name_en": "Dungeon Owner Map",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a6/Dungeon_Owner_Map_-_Explored.png",
       "description": null,
       "version": null,
       "source": [
@@ -19315,6 +19933,7 @@ window.WD_DATA = {
       "id": "dungeon_owners_dungeon",
       "name_en": "Dungeon Owner's Dungeon",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/21/Dungeon_Owner%27s_Dungeon_Node.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -19335,6 +19954,7 @@ window.WD_DATA = {
       "id": "dwarf_ruins",
       "name_en": "Dwarf Ruins",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c9/Dwarf_Ruins_Entrance.png",
       "description": null,
       "version": null,
       "source": [
@@ -19355,6 +19975,7 @@ window.WD_DATA = {
       "id": "earth_spirits_cave",
       "name_en": "Earth Spirit's Cave",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/59/Earth_Spirit%27s_Cave_-_Node.png",
       "description": null,
       "version": null,
       "source": [
@@ -19375,6 +19996,7 @@ window.WD_DATA = {
       "id": "elven_sanctuary",
       "name_en": "Elven Sanctuary",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e8/Elven_Sanctuary_-_Node.png",
       "description": null,
       "version": null,
       "source": [
@@ -19395,6 +20017,7 @@ window.WD_DATA = {
       "id": "endless_wasteland",
       "name_en": "Endless Wasteland",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/2e/Endless_wasteland.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -19415,6 +20038,7 @@ window.WD_DATA = {
       "id": "everblue_lake",
       "name_en": "Everblue Lake",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/13/Everblue_Lake_Node.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -19435,6 +20059,7 @@ window.WD_DATA = {
       "id": "forest_entrance",
       "name_en": "Forest Entrance",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/ae/Forest_entrance.jpg",
       "description": "The first region in the game.",
       "version": "1.3.07",
       "source": [
@@ -19483,6 +20108,7 @@ window.WD_DATA = {
       "id": "forsaken_basin",
       "name_en": "Forsaken Basin",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a4/Forsaken_Basin_-_2_Nodes.png",
       "description": null,
       "version": null,
       "source": [
@@ -19503,6 +20129,7 @@ window.WD_DATA = {
       "id": "frozen_hill",
       "name_en": "Frozen Hill",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/92/Frozen_Hill_-_1_Node.png",
       "description": "Home of the deepest dungeon in the game other than Ruins where the Devil Sleeps: Ancient Mine. Contains the Mine Elevator to lower Ancient Mine floors, and the boss chain Rotten Mine Supervisor (-F3) -> Dark Knight (-F11) -> Minotaur Leader / Light Gatekeeper (-F15).",
       "version": "1.3.07",
       "source": [
@@ -19548,6 +20175,7 @@ window.WD_DATA = {
       "id": "golden_oasis",
       "name_en": "Golden Oasis",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d3/Golden_Oasis_Node.png",
       "description": null,
       "version": null,
       "source": [
@@ -19568,6 +20196,7 @@ window.WD_DATA = {
       "id": "hidden_room",
       "name_en": "Hidden Room",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/9c/Stone_with_Writing_%28hidden_room%29.png",
       "description": null,
       "version": null,
       "source": [
@@ -19588,6 +20217,7 @@ window.WD_DATA = {
       "id": "ice_valley",
       "name_en": "Ice Valley",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/aa/Ice_Valley_Node.png",
       "description": null,
       "version": null,
       "source": [
@@ -19608,6 +20238,7 @@ window.WD_DATA = {
       "id": "infinite_abyss_of_dreams",
       "name_en": "Infinite Abyss of Dreams",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/5e/Infinite_Abyss_of_Dreams_%2825F_Stairs%29.png",
       "description": null,
       "version": null,
       "source": [
@@ -19628,6 +20259,7 @@ window.WD_DATA = {
       "id": "land_frozen_in_time",
       "name_en": "Land Frozen in Time",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/08/Land_Frozen_in_Time_-_Node.png",
       "description": null,
       "version": null,
       "source": [
@@ -19648,6 +20280,7 @@ window.WD_DATA = {
       "id": "land_of_oblivion",
       "name_en": "Land of Oblivion",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/5e/Land_of_Oblivion_-_2_Nodes.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -19668,6 +20301,7 @@ window.WD_DATA = {
       "id": "land_of_silence",
       "name_en": "Land of Silence",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/58/Land_of_Silence_-_Map_Example.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -19688,6 +20322,7 @@ window.WD_DATA = {
       "id": "lighthouse_in_the_firmament",
       "name_en": "Lighthouse in the Firmament",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/9f/Lighthouse_in_the_Firmament_-_Facility.png",
       "description": null,
       "version": null,
       "source": [
@@ -19708,6 +20343,7 @@ window.WD_DATA = {
       "id": "mystical_beast_dungeon",
       "name_en": "Mystical Beast Dungeon",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b8/Mystical_Beast_Dungeon_Node.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -19728,6 +20364,7 @@ window.WD_DATA = {
       "id": "ogres_den",
       "name_en": "Ogre's Den",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c9/Captured_Slave.png",
       "description": null,
       "version": null,
       "source": [
@@ -19748,6 +20385,7 @@ window.WD_DATA = {
       "id": "overworld",
       "name_en": "Overworld",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -19768,6 +20406,7 @@ window.WD_DATA = {
       "id": "ruins_where_the_devil_sleeps",
       "name_en": "Ruins where the Devil Sleeps",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/95/Revived_Military_-_Ruins_where_the_Devil_Sleeps.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -19788,6 +20427,7 @@ window.WD_DATA = {
       "id": "sandy_wind_cliff",
       "name_en": "Sandy Wind Cliff",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/62/Sandy_Wind_Cliff_1_Node.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -19808,6 +20448,7 @@ window.WD_DATA = {
       "id": "sealed_land",
       "name_en": "Sealed Land",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/bd/Sealed_Land_-_2_Nodes.png",
       "description": null,
       "version": null,
       "source": [
@@ -19828,6 +20469,7 @@ window.WD_DATA = {
       "id": "snowy_ridge",
       "name_en": "Snowy Ridge",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/ac/Snowy_Ridge_-_1_Node.png",
       "description": null,
       "version": null,
       "source": [
@@ -19848,6 +20490,7 @@ window.WD_DATA = {
       "id": "somewhere_in_a_strange_land",
       "name_en": "Somewhere in a Strange Land",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/48/Forest_Leopard_Cat.png",
       "description": null,
       "version": null,
       "source": [
@@ -19868,6 +20511,7 @@ window.WD_DATA = {
       "id": "spirit_kings_world",
       "name_en": "Spirit King's World",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/48/Spirit_King%27s_World_-_1_Node.png",
       "description": null,
       "version": null,
       "source": [
@@ -19888,6 +20532,7 @@ window.WD_DATA = {
       "id": "spirit_land",
       "name_en": "Spirit Land",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/74/Spirit_Land_-_Nodes.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -19908,6 +20553,7 @@ window.WD_DATA = {
       "id": "spirit_lands_end",
       "name_en": "Spirit Land's End",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/74/Spirit_Land_-_Nodes.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -19928,6 +20574,7 @@ window.WD_DATA = {
       "id": "strange_forest",
       "name_en": "Strange Forest",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b8/Strange_forest.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -19948,6 +20595,7 @@ window.WD_DATA = {
       "id": "strange_lands_underground_site",
       "name_en": "Strange Land's Underground Site",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a4/Contaminated_slime.jpg",
       "description": null,
       "version": null,
       "source": [
@@ -19968,6 +20616,7 @@ window.WD_DATA = {
       "id": "underworld",
       "name_en": "Underworld",
       "name_th": null,
+      "image_url": null,
       "description": null,
       "version": null,
       "source": [
@@ -19988,6 +20637,7 @@ window.WD_DATA = {
       "id": "unknown_ruins",
       "name_en": "Unknown Ruins",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/20/Unknown_Ruins_Entrance.png",
       "description": null,
       "version": null,
       "source": [

@@ -131,5 +131,17 @@
       "Matched icons to totems by normalized name (case/punctuation-insensitive, 'totem' word stripped) rather than exact string match, since wiki alt text varies in capitalization and formatting from the totem names already in the database",
       "One manual override was needed: the wiki's Battle_Totems page spells the Iron Defense Totem's icon file as 'Iron_Defence_Totem.jpg' (British spelling) while both the page text and our data use 'Defense' (American spelling) — confirmed as the same totem before mapping, not guessed"
     ]
+  },
+  {
+    "version": "v1.0.4",
+    "date": "2026-07-20",
+    "changes": [
+      "Added image_url to weapons.json (134/134), armor.json (105/105), accessories.json (30/30), bosses.json (48/48), maps.json (49/51), and buildings.json (188/191): discovered that the Weapons, Armor, Bosses, Regions category, and Structures category index pages all embed a per-item icon (same gallery pattern as Magic/Totems), so these came from a handful of index-page visits rather than one page per item",
+      "maps.json's 2 unmatched entries (Overworld, Underworld) are parent categories with no map of their own, not a matching failure",
+      "buildings.json's 3 unmatched entries (Cooking Pot (Instl), Dried Dirt Pile, Table) genuinely have no icon on the Structures index and were left null rather than guessed",
+      "Added image_url to only 7 of 91 monsters.json entries: unlike the other categories, the Creatures index page mostly lists grouped/tamed/boss variant pages rather than one icon per specific creature name in our data, so only exact name matches actually found in the captured data were used — the remaining 84 are left null rather than approximated with a similar-looking creature's image",
+      "A first draft of the monster-image mapping was caught and discarded before being written to disk: roughly 50 entries had been filled in with plausible-looking but unverified URLs (pattern-guessed from other creatures' filenames) instead of URLs actually observed from a wiki page fetch; rebuilt using only the handful of pairs with a verbatim source in this session's browser output",
+      "materials.json has no images added: the Crafting Materials wiki page is a plain table with no icons, so covering it would require one page visit per material (80 pages) — deferred rather than attempted at this scope"
+    ]
   }
 ]

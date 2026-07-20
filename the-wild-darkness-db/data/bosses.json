@@ -3,6 +3,7 @@
     "id": "forgotten_guardian",
     "name_en": "Forgotten Guardian",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/51/Forgotten_Guardian.png",
     "description": null,
     "version": null,
     "source": [
@@ -25,6 +26,7 @@
     "id": "protector_of_relics_1",
     "name_en": "Protector of Relics",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/45/Protector_of_relics.png",
     "description": null,
     "version": null,
     "source": [
@@ -47,6 +49,7 @@
     "id": "woken_machine",
     "name_en": "Woken Machine",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c1/Woken_Machine.png",
     "description": null,
     "version": null,
     "source": [
@@ -69,6 +72,7 @@
     "id": "ruins_golem_1",
     "name_en": "Ruins Golem",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/aa/Ruins_Golem_-_Unknown_Ruins_-_Desolate_Meadow.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -91,6 +95,7 @@
     "id": "protector_of_relics_2",
     "name_en": "Protector of Relics",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/45/Protector_of_relics.png",
     "description": null,
     "version": null,
     "source": [
@@ -113,6 +118,7 @@
     "id": "death",
     "name_en": "Death",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/46/Death_-_Boss.png",
     "description": null,
     "version": null,
     "source": [
@@ -135,6 +141,7 @@
     "id": "ruins_golem_2",
     "name_en": "Ruins Golem",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/aa/Ruins_Golem_-_Unknown_Ruins_-_Desolate_Meadow.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -157,6 +164,7 @@
     "id": "protector_of_relics_3",
     "name_en": "Protector of Relics",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/45/Protector_of_relics.png",
     "description": null,
     "version": null,
     "source": [
@@ -179,6 +187,7 @@
     "id": "cursed_tree",
     "name_en": "Cursed Tree",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/45/Cursed_Tree.png",
     "description": null,
     "version": null,
     "source": [
@@ -201,6 +210,7 @@
     "id": "strong_ruins_golem",
     "name_en": "Strong Ruins Golem",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c9/Strong_Ruins_Golem_-_Unknown_Ruins_-_Frozen_Hill.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -223,6 +233,7 @@
     "id": "rotten_mine_supervisor",
     "name_en": "Rotten Mine Supervisor",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d5/Rotten_mine_supervisor.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -245,6 +256,7 @@
     "id": "dark_knight",
     "name_en": "Dark Knight",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/90/Dark_Knight_-_Ancient_Mine_11.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -267,6 +279,7 @@
     "id": "minotaur_leader",
     "name_en": "Minotaur Leader",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/22/Minotaur_Leader_%28label%29.png",
     "description": null,
     "version": null,
     "source": [
@@ -289,6 +302,7 @@
     "id": "light_gatekeeper",
     "name_en": "Light Gatekeeper",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/78/Light_Gatekeeper.png",
     "description": null,
     "version": null,
     "source": [
@@ -311,6 +325,7 @@
     "id": "demon_of_pain",
     "name_en": "Demon of Pain",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/54/Demon_of_Pain.png",
     "description": null,
     "version": null,
     "source": [
@@ -333,6 +348,7 @@
     "id": "ancient_ruins_golem",
     "name_en": "Ancient Ruins Golem",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b8/Ancient_Ruins_Golem_-_Unknown_Ruins_-_Dwarf_Ruins_-_Burning_Canyon.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -355,6 +371,7 @@
     "id": "corrupted_goblin",
     "name_en": "Corrupted Goblin",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/1d/Corrupted_Goblin.png",
     "description": null,
     "version": null,
     "source": [
@@ -375,6 +392,7 @@
     "id": "dwarf_robot",
     "name_en": "Dwarf Robot",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/04/Dwarf_Robot.png",
     "description": null,
     "version": null,
     "source": [
@@ -397,6 +415,7 @@
     "id": "forgotten_guardians",
     "name_en": "Forgotten Guardians",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/32/Forgotten_Guardians_of_Ruins_of_Light_VI.png",
     "description": null,
     "version": null,
     "source": [
@@ -419,6 +438,7 @@
     "id": "forgotten_guardian_forgotten_statues",
     "name_en": "Forgotten Guardian (Forgotten Statues)",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/9b/Forgotten_Guardian_-_Sealed_Land_%28difficult%29.png",
     "description": null,
     "version": null,
     "source": [
@@ -441,6 +461,7 @@
     "id": "forgotten_guardian_spirits",
     "name_en": "Forgotten Guardian Spirits",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/19/Forgotten_Guardian_Spirits_-_Ruins_of_Light_VI.png",
     "description": null,
     "version": null,
     "source": [
@@ -461,6 +482,7 @@
     "id": "ancient_protector_of_ruins",
     "name_en": "Ancient Protector of Ruins",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/f8/Ancient_Protector_of_Ruins.png",
     "description": null,
     "version": null,
     "source": [
@@ -483,6 +505,7 @@
     "id": "dimensional_gatekeeper",
     "name_en": "Dimensional Gatekeeper",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/83/Dimensional_Gatekeeper_-_Label.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -505,6 +528,7 @@
     "id": "confused_wizard",
     "name_en": "Confused Wizard",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/3e/Confused_Wizard_-_Ending_3.png",
     "description": null,
     "version": "1.3.58",
     "source": [
@@ -531,6 +555,7 @@
     "id": "summoned_demon",
     "name_en": "Summoned Demon",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/4a/Summoned_Demon.png",
     "description": null,
     "version": null,
     "source": [
@@ -551,6 +576,7 @@
     "id": "dark_lord",
     "name_en": "Dark Lord",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a1/Dark_Lord_-_Ending_3.png",
     "description": null,
     "version": "1.3.58",
     "source": [
@@ -575,6 +601,7 @@
     "id": "forest_sentry",
     "name_en": "Forest Sentry",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/ec/Forest_Sentry_-_Spirit_King%27s_World.png",
     "description": null,
     "version": null,
     "source": [
@@ -597,6 +624,7 @@
     "id": "earth_spirit_king",
     "name_en": "Earth Spirit King",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/5d/Earth_Spirit_King.png",
     "description": null,
     "version": null,
     "source": [
@@ -619,6 +647,7 @@
     "id": "furious_demon",
     "name_en": "Furious Demon",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/09/Furious_Demon_-_Corrupted_Spirit_King%27s_World.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -641,6 +670,7 @@
     "id": "dark_lord_of_terror",
     "name_en": "Dark Lord of Terror",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/9f/Dark_Lord_of_Terror.png",
     "description": null,
     "version": null,
     "source": [
@@ -663,6 +693,7 @@
     "id": "fallen_angel",
     "name_en": "Fallen Angel",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/1d/Fallen_Angel.png",
     "description": null,
     "version": null,
     "source": [
@@ -685,6 +716,7 @@
     "id": "qilin",
     "name_en": "Qilin",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/6f/Qilin.jpg",
     "description": null,
     "version": "1.3.58",
     "source": [
@@ -708,6 +740,7 @@
     "id": "seized_spirit",
     "name_en": "Seized Spirit",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/16/Seized_Spirit_-_First_Dungeon_of_Adversity.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -730,6 +763,7 @@
     "id": "restrained_spirit",
     "name_en": "Restrained Spirit",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e5/Restrained_Spirit_-_Second_Dungeon_of_Adversity.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -752,6 +786,7 @@
     "id": "eternally_shackled_spirit",
     "name_en": "Eternally Shackled Spirit",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/84/Eternally_Shackled_Spirit_-_Third_Dungeon_of_Adversity.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -774,6 +809,7 @@
     "id": "netherworld_judge_and_executioner",
     "name_en": "Netherworld Judge and Executioner",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b0/Netherworld_Judge_-_Destiny_Dungeon.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -796,6 +832,7 @@
     "id": "merciless_cook",
     "name_en": "Merciless Cook",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e5/Merciless_Cook_%28label%29.png",
     "description": null,
     "version": null,
     "source": [
@@ -818,6 +855,7 @@
     "id": "fallen_gang_leader",
     "name_en": "Fallen Gang Leader",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/74/Fallen_Gang_Leader.png",
     "description": null,
     "version": null,
     "source": [
@@ -840,6 +878,7 @@
     "id": "guardian_of_light",
     "name_en": "Guardian of Light",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/55/Guardian_of_Light_-_Ruins_where_the_Devil_Sleeps_F23.png",
     "description": null,
     "version": null,
     "source": [
@@ -860,6 +899,7 @@
     "id": "old_mage",
     "name_en": "Old Mage",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c0/Old_Mage_-_Ruins_where_the_Devil_Sleeps.png",
     "description": null,
     "version": null,
     "source": [
@@ -880,6 +920,7 @@
     "id": "wrath_of_the_forest",
     "name_en": "Wrath of the Forest",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/6b/Wrath_of_the_Forest_-_IndividualMango.png",
     "description": null,
     "version": null,
     "source": [
@@ -900,6 +941,7 @@
     "id": "soul_harvester",
     "name_en": "Soul Harvester",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e1/Soul_Harvester_-_Ruins_where_the_Devil_Sleeps_F24.png",
     "description": null,
     "version": null,
     "source": [
@@ -920,6 +962,7 @@
     "id": "reckless_machine",
     "name_en": "Reckless Machine",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/3f/Reckless_Machine_-_Slylverine00.png",
     "description": null,
     "version": null,
     "source": [
@@ -940,6 +983,7 @@
     "id": "werebeast_leader",
     "name_en": "Werebeast Leader",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b9/Werebeast_Leader_-_IndividualMango.png",
     "description": null,
     "version": null,
     "source": [
@@ -960,6 +1004,7 @@
     "id": "android_dwarf",
     "name_en": "Android Dwarf",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/cd/Android_Dwarf_-_Slylverine00.png",
     "description": null,
     "version": null,
     "source": [
@@ -980,6 +1025,7 @@
     "id": "dreadful_devil",
     "name_en": "Dreadful Devil",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/1d/Dreadful_Devil_-_IndividualMango.png",
     "description": null,
     "version": null,
     "source": [
@@ -1000,6 +1046,7 @@
     "id": "monarch_of_destruction",
     "name_en": "Monarch of Destruction",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c5/Monarch_of_Destruction_-_Slylverine00.png",
     "description": null,
     "version": null,
     "source": [
@@ -1020,6 +1067,7 @@
     "id": "ogre_leader_of_retaliation",
     "name_en": "Ogre Leader of Retaliation",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/ae/Ogre_Leader_of_Retaliation.png",
     "description": null,
     "version": null,
     "source": [

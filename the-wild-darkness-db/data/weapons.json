@@ -3,6 +3,7 @@
     "id": "stone_knife",
     "name_en": "Stone Knife",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/5c/Tdagger-stoneknife.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -34,6 +35,7 @@
     "id": "work_dagger",
     "name_en": "Work Dagger",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/eb/Wdagger-work.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -58,6 +60,7 @@
     "id": "bone_dagger",
     "name_en": "Bone Dagger",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/4e/Wdagger-bone.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -82,6 +85,7 @@
     "id": "short_dagger",
     "name_en": "Short Dagger",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e7/Wdagger-short.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -106,6 +110,7 @@
     "id": "sharp_knife",
     "name_en": "Sharp Knife",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b2/Wdagger-sharpknife.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -130,6 +135,7 @@
     "id": "reptilian_scythe",
     "name_en": "Reptilian Scythe",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/f3/Wdagger-reptilianscythe.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -154,6 +160,7 @@
     "id": "shadow_dagger",
     "name_en": "Shadow Dagger",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d3/Wdagger-shadow.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -178,6 +185,7 @@
     "id": "kukri",
     "name_en": "Kukri",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/81/Wdagger-kukri.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -202,6 +210,7 @@
     "id": "mythril_dagger",
     "name_en": "Mythril Dagger",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/64/Wdagger-mythril.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -226,6 +235,7 @@
     "id": "gargoyle_dagger",
     "name_en": "Gargoyle Dagger",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/64/Wdagger-gargoyle.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -250,6 +260,7 @@
     "id": "crude_dagger",
     "name_en": "Crude Dagger",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/88/Wdagger-crude.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -274,6 +285,7 @@
     "id": "wind_dagger",
     "name_en": "Wind Dagger",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/95/Wdagger-wind.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -298,6 +310,7 @@
     "id": "covert_dagger",
     "name_en": "Covert Dagger",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/88/Wdagger-covertdagger.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -322,6 +335,7 @@
     "id": "demon_dagger",
     "name_en": "Demon Dagger",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/12/Wdagger-demondagger.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -346,6 +360,7 @@
     "id": "stealth_dagger",
     "name_en": "Stealth Dagger",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/ff/Wdagger-stealthdagger.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -370,6 +385,7 @@
     "id": "nameless_assassin",
     "name_en": "Nameless Assassin",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/0b/Wdagger-namelessassassin.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -394,6 +410,7 @@
     "id": "infernal_dagger",
     "name_en": "Infernal Dagger",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/8d/Wdagger-infernaldagger.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -418,6 +435,7 @@
     "id": "scythe_of_vengeance",
     "name_en": "Scythe of Vengeance",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/39/Wdagger-scytheofvengeance.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -442,6 +460,7 @@
     "id": "short_sword",
     "name_en": "Short Sword",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/ba/Wsword-short.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -473,6 +492,7 @@
     "id": "steel_sword",
     "name_en": "Steel Sword",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/1c/Wsword-steel.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -497,6 +517,7 @@
     "id": "jaw_blade",
     "name_en": "Jaw Blade",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/30/Wsword-jawblade.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -521,6 +542,7 @@
     "id": "knights_sword",
     "name_en": "Knight's Sword",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/30/Wsword-knight.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -545,6 +567,7 @@
     "id": "gladius",
     "name_en": "Gladius",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/22/Wsword-gladius.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -569,6 +592,7 @@
     "id": "black_steel_sword",
     "name_en": "Black Steel Sword",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/65/Wsword-blacksteel.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -593,6 +617,7 @@
     "id": "forgotten_champions_sword",
     "name_en": "Forgotten Champion's Sword",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/5a/Wsword-forgottenchampion.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -617,6 +642,7 @@
     "id": "silver_sword",
     "name_en": "Silver Sword",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/76/Wsword-silver.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -641,6 +667,7 @@
     "id": "corrupted_knights_sword",
     "name_en": "Corrupted Knight's Sword",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/32/Wsword-corruptedknight.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -665,6 +692,7 @@
     "id": "viking_sword",
     "name_en": "Viking Sword",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/f6/Wsword-viking.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -689,6 +717,7 @@
     "id": "cutlass",
     "name_en": "Cutlass",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/2d/Wsword-cutlass.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -713,6 +742,7 @@
     "id": "dark_lords_sword",
     "name_en": "Dark Lord's Sword",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/27/Wsword-darklord.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -737,6 +767,7 @@
     "id": "lightsaber",
     "name_en": "Lightsaber",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/30/Wsword-lightsaber.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -761,6 +792,7 @@
     "id": "manslayer_sword",
     "name_en": "Manslayer Sword",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/ed/Wsword-manslayersword.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -785,6 +817,7 @@
     "id": "chilling_blade",
     "name_en": "Chilling Blade",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/5a/Wsword-chillingblade.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -809,6 +842,7 @@
     "id": "power_balancer",
     "name_en": "Power Balancer",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a0/Wsword-powerbalancer.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -833,6 +867,7 @@
     "id": "otherworldly_blade",
     "name_en": "Otherworldly Blade",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/09/Wsword-otherworldlyblade.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -857,6 +892,7 @@
     "id": "sword_of_virtuous_sacrifice",
     "name_en": "Sword of Virtuous Sacrifice",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a9/Wsword-virtuoussacrifice.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -881,6 +917,7 @@
     "id": "hand_axe",
     "name_en": "Hand Axe",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/51/Wblunt-handaxe.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -912,6 +949,7 @@
     "id": "wooden_club",
     "name_en": "Wooden Club",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/34/Wblunt-woodenclub.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -936,6 +974,7 @@
     "id": "steel_mace",
     "name_en": "Steel Mace",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a1/Wblunt-steelmace.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -960,6 +999,7 @@
     "id": "blunt_iron_weapon",
     "name_en": "Blunt Iron Weapon",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d8/Wblunt-bluntironweapon.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -984,6 +1024,7 @@
     "id": "pecker",
     "name_en": "Pecker",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/61/Wblunt-pecker.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1008,6 +1049,7 @@
     "id": "black_iron_hammer",
     "name_en": "Black Iron Hammer",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/7a/Wblunt-blackironhammer.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1032,6 +1074,7 @@
     "id": "exotic_hammer",
     "name_en": "Exotic Hammer",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/10/Wblunt-exotichammer.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1056,6 +1099,7 @@
     "id": "dwarf_hammer",
     "name_en": "Dwarf Hammer",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/6c/Wblunt-dwarfhammer.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1080,6 +1124,7 @@
     "id": "robot_puncher",
     "name_en": "Robot Puncher",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/9b/Wblunt-robotpuncher.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1104,6 +1149,7 @@
     "id": "barbarian_club",
     "name_en": "Barbarian Club",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/9d/Wblunt-barbarianclub.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1128,6 +1174,7 @@
     "id": "war_hammer",
     "name_en": "War Hammer",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/9e/Wblunt-warhammer.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1152,6 +1199,7 @@
     "id": "sweet_rush",
     "name_en": "Sweet Rush",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/90/Wblunt-sweetrush.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1176,6 +1224,7 @@
     "id": "ruthless_hammer",
     "name_en": "Ruthless Hammer",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/6f/Wblunt-ruthlesshammer.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1200,6 +1249,7 @@
     "id": "wrath_hammer",
     "name_en": "Wrath Hammer",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/87/Wblunt-wrathhammer.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1224,6 +1274,7 @@
     "id": "skeleton_crusher",
     "name_en": "Skeleton Crusher",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/ef/Wblunt-skeletoncrusher.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1248,6 +1299,7 @@
     "id": "wrath_of_god",
     "name_en": "Wrath of God",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/92/Wblunt-wrathofgod.jpg",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1272,6 +1324,7 @@
     "id": "dwarf_masters_hammer",
     "name_en": "Dwarf Master's Hammer",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/63/Wblunt-dwarfmasterhammer.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1296,6 +1349,7 @@
     "id": "wooden_spear",
     "name_en": "Wooden Spear",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c6/W2sword-woodenspear.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1328,6 +1382,7 @@
     "id": "greatsword",
     "name_en": "Greatsword",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/23/W2sword-greatsword.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1352,6 +1407,7 @@
     "id": "forgotten_soldiers_sword",
     "name_en": "Forgotten Soldier's Sword",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e5/W2sword-forgottensoldier.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1376,6 +1432,7 @@
     "id": "plunderer_sword",
     "name_en": "Plunderer Sword",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/52/W2sword-plunderer.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1400,6 +1457,7 @@
     "id": "claymore",
     "name_en": "Claymore",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/9e/W2sword-claymore.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1424,6 +1482,7 @@
     "id": "silver_greatsword",
     "name_en": "Silver Greatsword",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/30/W2sword-silvergreatsword.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1448,6 +1507,7 @@
     "id": "bloodthirst",
     "name_en": "Bloodthirst",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/9c/W2sword-bloodthirst.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1472,6 +1532,7 @@
     "id": "specters_scythe",
     "name_en": "Specter's Scythe",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/f7/W2sword-specterscythe.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1496,6 +1557,7 @@
     "id": "heavy_sword",
     "name_en": "Heavy Sword",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/8f/W2sword-heavy.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1520,6 +1582,7 @@
     "id": "great_katana",
     "name_en": "Great Katana",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/87/W2sword-katana.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1544,6 +1607,7 @@
     "id": "divine_guardian",
     "name_en": "Divine Guardian",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/62/W2sword-divineguardian.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1568,6 +1632,7 @@
     "id": "moonlight_greatsword",
     "name_en": "Moonlight Greatsword",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/f5/W2sword-moonlightgreatsword.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1592,6 +1657,7 @@
     "id": "master_of_battles",
     "name_en": "Master of Battles",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e7/W2sword-masterofbattles.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1616,6 +1682,7 @@
     "id": "monster_hunter",
     "name_en": "Monster Hunter",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/df/W2sword-monsterhunter.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1640,6 +1707,7 @@
     "id": "beast_of_armageddon",
     "name_en": "Beast of Armageddon",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/49/W2sword-beastofarmageddon.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1664,6 +1732,7 @@
     "id": "sword_of_virtuous_protection",
     "name_en": "Sword of Virtuous Protection",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e5/W2sword-virtuousprotection.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1688,6 +1757,7 @@
     "id": "stone_axe",
     "name_en": "Stone Axe",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/10/T2blunt-stoneaxe.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1712,6 +1782,7 @@
     "id": "stone_pickaxe",
     "name_en": "Stone Pickaxe",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/97/T2blunt-stonepickaxe.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1736,6 +1807,7 @@
     "id": "shovel",
     "name_en": "Shovel",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d8/T2blunt-shovel.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1760,6 +1832,7 @@
     "id": "lumberjack_axe",
     "name_en": "Lumberjack Axe",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/3b/T2blunt-lumberjackaxe.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1791,6 +1864,7 @@
     "id": "pickaxe",
     "name_en": "Pickaxe",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/99/T2blunt-pickaxe.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1815,6 +1889,7 @@
     "id": "wooden_hammer",
     "name_en": "Wooden Hammer",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/61/W2blunt-woodenhammer.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1839,6 +1914,7 @@
     "id": "crude_hammer",
     "name_en": "Crude Hammer",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/3b/W2blunt-crudehammer.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1863,6 +1939,7 @@
     "id": "black_iron_pickaxe",
     "name_en": "Black Iron Pickaxe",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b9/T2blunt-blackironpickaxe.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1887,6 +1964,7 @@
     "id": "bone_hammer",
     "name_en": "Bone Hammer",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/2e/W2blunt-bonehammer.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1911,6 +1989,7 @@
     "id": "giants_axe",
     "name_en": "Giant's Axe",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/37/W2blunt-giantaxe.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1935,6 +2014,7 @@
     "id": "forest_hammer",
     "name_en": "Forest Hammer",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d2/W2blunt-foresthammer.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1959,6 +2039,7 @@
     "id": "earthquake_hammer",
     "name_en": "Earthquake Hammer",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/bd/W2blunt-earthquakehammer.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1983,6 +2064,7 @@
     "id": "living_hammer",
     "name_en": "Living Hammer",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/98/W2blunt-livinghammer.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2007,6 +2089,7 @@
     "id": "troll_hammer",
     "name_en": "Troll Hammer",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/93/W2blunt-trollhammer.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2031,6 +2114,7 @@
     "id": "giant_mace",
     "name_en": "Giant Mace",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e0/W2blunt-giantmace.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2055,6 +2139,7 @@
     "id": "kingdom_destroyer",
     "name_en": "Kingdom Destroyer",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/9a/W2blunt-kingdomdestroyer.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2079,6 +2164,7 @@
     "id": "hellfire",
     "name_en": "Hellfire",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/ba/W2blunt-hellfire.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2103,6 +2189,7 @@
     "id": "wrath_mace",
     "name_en": "Wrath Mace",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/56/W2blunt-wrathmace.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2127,6 +2214,7 @@
     "id": "dragon_bone_hammer",
     "name_en": "Dragon Bone Hammer",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/84/W2blunt-dragonbonehammer.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2151,6 +2239,7 @@
     "id": "mjolnir",
     "name_en": "Mjolnir",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/5e/W2blunt-mjolnir.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2175,6 +2264,7 @@
     "id": "magma_blunt_weapon",
     "name_en": "Magma Blunt Weapon",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/bb/W2blunt-magmablunt.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2199,6 +2289,7 @@
     "id": "fist_of_the_wild",
     "name_en": "Fist of the wild",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e1/Wcombat-fistofthewild.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2223,6 +2314,7 @@
     "id": "brass_knuckles",
     "name_en": "Brass Knuckles",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/ff/Wcombat-brassknuckles.png",
     "description": null,
     "version": "1.4.00",
     "source": [
@@ -2254,6 +2346,7 @@
     "id": "claw",
     "name_en": "Claw",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/66/Wcombat-claw.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2278,6 +2371,7 @@
     "id": "iron_fist",
     "name_en": "Iron Fist",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/fa/Wcombat-ironfist.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2302,6 +2396,7 @@
     "id": "shadow_claws",
     "name_en": "Shadow Claws",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/3f/Wcombat-shadowclaws.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2326,6 +2421,7 @@
     "id": "tigers_claws",
     "name_en": "Tiger's Claws",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/07/Wcombat-tigerclaws.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2350,6 +2446,7 @@
     "id": "street_fighter",
     "name_en": "Street Fighter",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a8/Wcombat-streetfighter.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2374,6 +2471,7 @@
     "id": "war_fist",
     "name_en": "War Fist",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/25/Wcombat-warfist.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2398,6 +2496,7 @@
     "id": "grasp_of_hell",
     "name_en": "Grasp of Hell",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d7/Wcombat-graspofhell.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2422,6 +2521,7 @@
     "id": "fist_of_god",
     "name_en": "Fist of God",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/4d/Wcombat-fistofgod.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2446,6 +2546,7 @@
     "id": "one_punch",
     "name_en": "One Punch",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/27/Wcombat-onepunch.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2470,6 +2571,7 @@
     "id": "crude_staff",
     "name_en": "Crude Staff",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/18/Wstaff-crude.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2500,6 +2602,7 @@
     "id": "apple_staff",
     "name_en": "Apple Staff",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e8/Wstaff-apple.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2524,6 +2627,7 @@
     "id": "skeleton_staff",
     "name_en": "Skeleton Staff",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c6/Wstaff-skeleton.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2548,6 +2652,7 @@
     "id": "oak_staff",
     "name_en": "Oak Staff",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b8/Wstaff-oak.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2572,6 +2677,7 @@
     "id": "shaman_staff",
     "name_en": "Shaman Staff",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/ef/Wstaff-shaman.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2596,6 +2702,7 @@
     "id": "old_staff",
     "name_en": "Old Staff",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/53/Wstaff-old.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2620,6 +2727,7 @@
     "id": "shepherd_staff",
     "name_en": "Shepherd Staff",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b4/Wstaff-shepherd.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2644,6 +2752,7 @@
     "id": "ceremonial_staff",
     "name_en": "Ceremonial Staff",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/4b/Wstaff-ceremonial.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2668,6 +2777,7 @@
     "id": "wanderers_staff",
     "name_en": "Wanderer's Staff",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/fc/Wstaff-wandererstaff.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2692,6 +2802,7 @@
     "id": "ancient_shaman_staff",
     "name_en": "Ancient Shaman Staff",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/61/Wstaff-ancientshaman.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2716,6 +2827,7 @@
     "id": "space_time_key",
     "name_en": "Space-Time Key",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/92/Wstaff-spacetimekey.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2740,6 +2852,7 @@
     "id": "abbeys_treasure",
     "name_en": "Abbey's Treasure",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/8f/Wstaff-abbeytreasure.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2764,6 +2877,7 @@
     "id": "dried_maple_tree_cane",
     "name_en": "Dried Maple Tree Cane",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d5/Wstaff-driedmapletreecane.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2788,6 +2902,7 @@
     "id": "virtuous_wisdom_staff",
     "name_en": "Virtuous Wisdom Staff",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e0/Wstaff-virtuouswisdom.jpg",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2812,6 +2927,7 @@
     "id": "hunting_bow",
     "name_en": "Hunting Bow",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/2e/Wbow-hunting.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2843,6 +2959,7 @@
     "id": "short_bow",
     "name_en": "Short Bow",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/4a/Wbow-short.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2867,6 +2984,7 @@
     "id": "long_bow",
     "name_en": "Long Bow",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/f4/Wbow-long.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2891,6 +3009,7 @@
     "id": "sentinel_bow",
     "name_en": "Sentinel Bow",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/54/Wbow-sentinel.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2915,6 +3034,7 @@
     "id": "composite_bow",
     "name_en": "Composite Bow",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/9c/Wbow-composite.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2939,6 +3059,7 @@
     "id": "scout_bow",
     "name_en": "Scout Bow",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/57/Wbow-scout.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2963,6 +3084,7 @@
     "id": "elven_bow",
     "name_en": "Elven Bow",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b8/Wbow-elven.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2987,6 +3109,7 @@
     "id": "tribal_bow",
     "name_en": "Tribal Bow",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/90/Wbow-tribal.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -3011,6 +3134,7 @@
     "id": "death_stalker_bow",
     "name_en": "Death Stalker Bow",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/3b/Wbow-deathstalker.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -3035,6 +3159,7 @@
     "id": "raptors_flapping",
     "name_en": "Raptor's Flapping",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e0/Wbow-raptorflapping.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -3059,6 +3184,7 @@
     "id": "breath_of_the_wind",
     "name_en": "Breath of the Wind",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/75/Wbow-breathofthewind.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -3083,6 +3209,7 @@
     "id": "vengeance",
     "name_en": "Vengeance",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/77/Wbow-vengeance.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -3107,6 +3234,7 @@
     "id": "jungle_hunter",
     "name_en": "Jungle Hunter",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/ea/Wbow-junglehunter.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -3131,6 +3259,7 @@
     "id": "forest_frenzy",
     "name_en": "Forest Frenzy",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/ff/Wbow-forestfrenzy.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -3155,6 +3284,7 @@
     "id": "wandering_elfs_longbow",
     "name_en": "Wandering Elf's Longbow",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/ea/Wbow-wanderingelf.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -3179,6 +3309,7 @@
     "id": "wooden_arrow",
     "name_en": "Wooden Arrow",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b4/Warrow-wooden.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -3209,6 +3340,7 @@
     "id": "stone_arrow",
     "name_en": "Stone Arrow",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/45/Warrow-stone.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -3233,6 +3365,7 @@
     "id": "steel_arrow",
     "name_en": "Steel Arrow",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/cd/Warrow-steel.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -3257,6 +3390,7 @@
     "id": "mythril_arrow",
     "name_en": "Mythril Arrow",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/70/Warrow-mythril.png",
     "description": null,
     "version": "1.2.74",
     "source": [

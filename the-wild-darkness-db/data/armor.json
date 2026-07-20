@@ -3,6 +3,7 @@
     "id": "wooden_shield",
     "name_en": "Wooden Shield",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c7/Ashield-wooden.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -32,6 +33,7 @@
     "id": "buckler",
     "name_en": "Buckler",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/78/Ashield-buckler.jpg",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -57,6 +59,7 @@
     "id": "round_shield",
     "name_en": "Round Shield",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/7f/Ashield-round.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -82,6 +85,7 @@
     "id": "bone_shield",
     "name_en": "Bone Shield",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/51/Ashield-bone.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -107,6 +111,7 @@
     "id": "knights_shield",
     "name_en": "Knight's Shield",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/ed/Ashield-knight.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -132,6 +137,7 @@
     "id": "mythril_shield",
     "name_en": "Mythril Shield",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d8/Ashield-mythril.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -157,6 +163,7 @@
     "id": "corrupted_knights_shield",
     "name_en": "Corrupted Knight's Shield",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/44/Ashield-corruptedknight.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -182,6 +189,7 @@
     "id": "light_shield",
     "name_en": "Light Shield",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e1/Ashield-light.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -207,6 +215,7 @@
     "id": "hoplon",
     "name_en": "Hoplon",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/57/Ashield-hoplon-rare.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -232,6 +241,7 @@
     "id": "dark_lords_shield",
     "name_en": "Dark Lord's Shield",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/4e/Ashield-darklord.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -257,6 +267,7 @@
     "id": "emperors_crest",
     "name_en": "Emperor's Crest",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/ef/Ashield-emperorcrest.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -282,6 +293,7 @@
     "id": "victorious_guardian",
     "name_en": "Victorious Guardian",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/9a/Ashield-victoriousguardian.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -307,6 +319,7 @@
     "id": "shield_of_salvation",
     "name_en": "Shield of Salvation",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/76/Ashield-shieldofsalvation.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -332,6 +345,7 @@
     "id": "northern_barrier",
     "name_en": "Northern Barrier",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/76/Ashield-northernbarrier.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -357,6 +371,7 @@
     "id": "cannibal_tribes_shield",
     "name_en": "Cannibal Tribe's Shield",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/3f/Ashield-cannibaltribe.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -382,6 +397,7 @@
     "id": "dwarf_machine_shield",
     "name_en": "Dwarf Machine Shield",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/34/Ashield-dwarfmachine.jpg",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -407,6 +423,7 @@
     "id": "shabby_clothes",
     "name_en": "Shabby Clothes",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/03/Aclothes-shabby.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -438,6 +455,7 @@
     "id": "coveralls",
     "name_en": "Coveralls",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/2c/Aclothes-coveralls.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -463,6 +481,7 @@
     "id": "linen_robe",
     "name_en": "Linen Robe",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/61/Aclothes-linenrobe.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -488,6 +507,7 @@
     "id": "wool_clothes",
     "name_en": "Wool Clothes",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/6f/Aclothes-wool.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -513,6 +533,7 @@
     "id": "breezy_clothes",
     "name_en": "Breezy Clothes",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/fc/Aclothes-breezy.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -538,6 +559,7 @@
     "id": "warlocks_robe",
     "name_en": "Warlock's Robe",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/81/Aclothes-warlockrobe.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -563,6 +585,7 @@
     "id": "simple_clothes",
     "name_en": "Simple Clothes",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/94/Aclothes-simple.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -588,6 +611,7 @@
     "id": "winter_grandpas_outfit",
     "name_en": "Winter Grandpa's Outfit",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/07/Aclothes-wintergrandpaoutfit.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -613,6 +637,7 @@
     "id": "rags",
     "name_en": "Rags",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/9b/Aclothes-rags.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -638,6 +663,7 @@
     "id": "prophets_garments",
     "name_en": "Prophet's Garments",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/dc/Aclothes-prophetgarments.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -663,6 +689,7 @@
     "id": "shaman_glyph_robe",
     "name_en": "Shaman Glyph Robe",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/ab/Aclothes-shamanglyphrobe.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -688,6 +715,7 @@
     "id": "vindicators_robe",
     "name_en": "Vindicator's Robe",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/2e/Aclothes-vindicatorrobe.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -713,6 +741,7 @@
     "id": "mysterious_robe",
     "name_en": "Mysterious Robe",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a6/Aclothes-mysteriousrobe.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -738,6 +767,7 @@
     "id": "virtuous_mans_outfit",
     "name_en": "Virtuous Man's Outfit",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/bb/Aclothes-virtuousmanoutfit.jpg",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -763,6 +793,7 @@
     "id": "rugged_leather_vest",
     "name_en": "Rugged Leather Vest",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/be/Alight-ruggedleathervest.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -791,6 +822,7 @@
     "id": "cloth_armor",
     "name_en": "Cloth Armor",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/93/Alight-clotharmor.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -816,6 +848,7 @@
     "id": "leather_armor",
     "name_en": "Leather Armor",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/24/Alight-leatherarmor.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -841,6 +874,7 @@
     "id": "aboriginal_armor",
     "name_en": "Aboriginal Armor",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/91/Alight-aboriginalarmor.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -866,6 +900,7 @@
     "id": "snake_leather_clothes",
     "name_en": "Snake Leather Clothes",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/64/Alight-snakeleatherclothes.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -891,6 +926,7 @@
     "id": "studded_leather_armor",
     "name_en": "Studded Leather Armor",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/69/Alight-studdedleatherarmor.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -916,6 +952,7 @@
     "id": "fur_clothes",
     "name_en": "Fur Clothes",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/f2/Alight-furclothes.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -941,6 +978,7 @@
     "id": "brigandine",
     "name_en": "Brigandine",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a2/Alight-brigandine.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -966,6 +1004,7 @@
     "id": "basilisk_armor",
     "name_en": "Basilisk Armor",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/2c/Alight-basiliskarmor.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -991,6 +1030,7 @@
     "id": "hunters_armor",
     "name_en": "Hunter's Armor",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d8/Alight-hunterarmor.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1016,6 +1056,7 @@
     "id": "soldiers_armor",
     "name_en": "Soldier's Armor",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/4d/Alight-soldierarmor.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1041,6 +1082,7 @@
     "id": "dark_sentry",
     "name_en": "Dark Sentry",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/7f/Alightarmor-darksentry.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1066,6 +1108,7 @@
     "id": "robes_of_faith",
     "name_en": "Robes of Faith",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/75/Alightarmor-robesoffaith.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1091,6 +1134,7 @@
     "id": "armor_of_wilderness",
     "name_en": "Armor of Wilderness",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/06/Alightarmor-armorofwilderness.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1116,6 +1160,7 @@
     "id": "dead_mans_armor",
     "name_en": "Dead Man's Armor",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/8b/Alightarmor-deadmanarmor.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1141,6 +1186,7 @@
     "id": "robe_of_darkness",
     "name_en": "Robe of Darkness",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/89/Alightarmor-robeofdarkness.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1166,6 +1212,7 @@
     "id": "conceited_garments",
     "name_en": "Conceited Garments",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a2/Alightarmor-conceitedgarments.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1191,6 +1238,7 @@
     "id": "wandering_elfs_rag",
     "name_en": "Wandering Elf's Rag",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d8/Alightarmor-wanderingelfrag.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1216,6 +1264,7 @@
     "id": "chain_mail",
     "name_en": "Chain Mail",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/52/Aheavy-chainmail.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1244,6 +1293,7 @@
     "id": "bone_armor",
     "name_en": "Bone Armor",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/83/Aheavy-bonearmor.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1269,6 +1319,7 @@
     "id": "scale_armor",
     "name_en": "Scale Armor",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/70/Aheavy-scalearmor.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1294,6 +1345,7 @@
     "id": "black_iron_armor",
     "name_en": "Black Iron Armor",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/1e/Aheavy-blackironarmor.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1319,6 +1371,7 @@
     "id": "mechanical_armor",
     "name_en": "Mechanical Armor",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c6/Aheavy-mechanicalarmor.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1344,6 +1397,7 @@
     "id": "mythril_armor",
     "name_en": "Mythril Armor",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/93/Aheavy-mythrilarmor.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1369,6 +1423,7 @@
     "id": "berserkers_armor",
     "name_en": "Berserker's Armor",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/bf/Aheavy-berserkerarmor.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1394,6 +1449,7 @@
     "id": "war_clan_armor",
     "name_en": "War Clan Armor",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e1/Aheavy-warclanarmor.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1419,6 +1475,7 @@
     "id": "knights_armor",
     "name_en": "Knight's Armor",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/db/Aheavy-knightarmor.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1444,6 +1501,7 @@
     "id": "dark_lords_armor",
     "name_en": "Dark Lord's Armor",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d1/Aheavy-darklord.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1469,6 +1527,7 @@
     "id": "captains_armor",
     "name_en": "Captain's Armor",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/ac/Aheavyarmor-captainarmor.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1494,6 +1553,7 @@
     "id": "earth_guardian",
     "name_en": "Earth Guardian",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/94/Aheavyarmor-earthguardian.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1519,6 +1579,7 @@
     "id": "ancient_guardian",
     "name_en": "Ancient Guardian",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/f8/Aheavyarmor-ancientguardian.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1544,6 +1605,7 @@
     "id": "elven_chain_mail",
     "name_en": "Elven Chain Mail",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/94/Aheavyarmor-elvenchainmail.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1569,6 +1631,7 @@
     "id": "kings_guard",
     "name_en": "King's Guard",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/2d/Aheavyarmor-kingguard.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1594,6 +1657,7 @@
     "id": "dwarfs_machine_armor",
     "name_en": "Dwarf's Machine Armor",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d3/Aheavyarmor-dwarfmachine.jpg",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1619,6 +1683,7 @@
     "id": "cloth_hat",
     "name_en": "Cloth Hat",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a4/Ahat-cloth.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1649,6 +1714,7 @@
     "id": "fur_hat",
     "name_en": "Fur Hat",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/6f/Ahat-fur.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1674,6 +1740,7 @@
     "id": "winter_grandpas_hat",
     "name_en": "Winter Grandpa's Hat",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/2e/Ahat-wintergrandpa.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1699,6 +1766,7 @@
     "id": "camouflage_mask",
     "name_en": "Camouflage Mask",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/71/Ahat-camouflagemask.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1724,6 +1792,7 @@
     "id": "cone_hat",
     "name_en": "Cone Hat",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/04/Ahat-cone.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1749,6 +1818,7 @@
     "id": "headband",
     "name_en": "Headband",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/6e/Ahat-headband.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1774,6 +1844,7 @@
     "id": "adventurers_hood",
     "name_en": "Adventurer's Hood",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/7f/Ahat-adventurerhood.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1799,6 +1870,7 @@
     "id": "optical_sights",
     "name_en": "Optical Sights",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b0/Ahat-opticalsights.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1824,6 +1896,7 @@
     "id": "mysterious_mask",
     "name_en": "Mysterious Mask",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/46/Ahat-mysteriousmask.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1849,6 +1922,7 @@
     "id": "great_bandits_mask",
     "name_en": "Great Bandit's Mask",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a4/Ahat-greatbanditmask.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1874,6 +1948,7 @@
     "id": "astrologers_turban",
     "name_en": "Astrologer's Turban",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/1f/Ahat-astrologerturban.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1899,6 +1974,7 @@
     "id": "drunks_hat",
     "name_en": "Drunk's Hat",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/4b/Ahat-drunkhat.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1924,6 +2000,7 @@
     "id": "leather_helmet",
     "name_en": "Leather Helmet",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/2e/Ahelmet-leather.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1955,6 +2032,7 @@
     "id": "chain_helmet",
     "name_en": "Chain Helmet",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/14/Ahelmet-chain.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -1980,6 +2058,7 @@
     "id": "bear_helmet",
     "name_en": "Bear Helmet",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d7/Ahelmet-bear.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2005,6 +2084,7 @@
     "id": "alloy_helmet",
     "name_en": "Alloy Helmet",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d7/Ahelmet-alloy.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2030,6 +2110,7 @@
     "id": "barbarian_helm",
     "name_en": "Barbarian Helm",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/76/Ahelmet-barbarian.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2055,6 +2136,7 @@
     "id": "black_knights_helmet",
     "name_en": "Black Knight's Helmet",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/91/Ahelmet-blackknight.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2080,6 +2162,7 @@
     "id": "robot_helmet",
     "name_en": "Robot Helmet",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/67/Ahelmet-robot.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2105,6 +2188,7 @@
     "id": "paladins_helmet",
     "name_en": "Paladin's Helmet",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/fe/Ahelmet-paladin.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2130,6 +2214,7 @@
     "id": "berserkers_helmet",
     "name_en": "Berserker's Helmet",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/4b/Ahelmet-berserker.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2155,6 +2240,7 @@
     "id": "horned_helmet",
     "name_en": "Horned Helmet",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/dd/Ahelmet-horned.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2180,6 +2266,7 @@
     "id": "iron_mask",
     "name_en": "Iron Mask",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/53/Ahelmet-ironmask.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2205,6 +2292,7 @@
     "id": "deer_antler_helmet",
     "name_en": "Deer Antler Helmet",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b5/Ahelmet-antlerhelmet.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2230,6 +2318,7 @@
     "id": "manslayers_mask",
     "name_en": "Manslayer's Mask",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/66/Ahelmet-manslayermask.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2255,6 +2344,7 @@
     "id": "conquerors_helmet",
     "name_en": "Conqueror's Helmet",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b3/Ahelmet-conqueror.jpg",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2280,6 +2370,7 @@
     "id": "elven_helmet",
     "name_en": "Elven Helmet",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/90/Ahelmet-elvenhelmet.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2305,6 +2396,7 @@
     "id": "crown_of_dawn",
     "name_en": "Crown of Dawn",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/af/Ahelmet-crownofdawn.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2330,6 +2422,7 @@
     "id": "crown_of_power",
     "name_en": "Crown of Power",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/9e/Ahelmet-crownofpower.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2355,6 +2448,7 @@
     "id": "adventure_kings_circlet",
     "name_en": "Adventure King's Circlet",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/eb/Ahelmet-adventurekingcirclet.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2380,6 +2474,7 @@
     "id": "dwarf_kings_helm",
     "name_en": "Dwarf King's Helm",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/bd/Ahelmet-dwarfking.jpg",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2405,6 +2500,7 @@
     "id": "travelers_cloak",
     "name_en": "Traveler's Cloak",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/1a/Acloak-traveler.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2436,6 +2532,7 @@
     "id": "conservative_cloak",
     "name_en": "Conservative Cloak",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/47/Acloak-conservative.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2461,6 +2558,7 @@
     "id": "shabby_cloak",
     "name_en": "Shabby Cloak",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/f0/Acloak-shabby.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2486,6 +2584,7 @@
     "id": "stylish_cloak",
     "name_en": "Stylish Cloak",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/ad/Acloak-stylish.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2511,6 +2610,7 @@
     "id": "fur_cloak",
     "name_en": "Fur Cloak",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/15/Acloak-fur.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2536,6 +2636,7 @@
     "id": "lab_coat",
     "name_en": "Lab Coat",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/0d/Acloak-labcoat.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2561,6 +2662,7 @@
     "id": "cloak_of_silence",
     "name_en": "Cloak of Silence",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/ca/Acloak-silence.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2586,6 +2688,7 @@
     "id": "wild_cloak",
     "name_en": "Wild Cloak",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/f7/Acloak-wild.jpg",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2611,6 +2714,7 @@
     "id": "dark_cloak",
     "name_en": "Dark Cloak",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/fd/Acloak-dark.jpg",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -2636,6 +2740,7 @@
     "id": "nobilitys_cloak",
     "name_en": "Nobility's Cloak",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e8/Acloak-nobility.png",
     "description": null,
     "version": "1.2.74",
     "source": [

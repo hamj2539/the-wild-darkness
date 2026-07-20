@@ -3,6 +3,7 @@
     "id": "abundant_treasure_chest",
     "name_en": "Abundant Treasure Chest",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/25/Abundant_Treasure_Chest.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -21,6 +22,7 @@
     "id": "abyss_of_dreams_machine",
     "name_en": "Abyss of Dreams' machine",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/cd/Abyss_of_Dreams%27_machine.png",
     "description": null,
     "version": null,
     "source": [
@@ -39,6 +41,7 @@
     "id": "alarm_trap",
     "name_en": "Alarm Trap",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/94/Alarm_Trap_-_Ready.png",
     "description": null,
     "version": null,
     "source": [
@@ -57,6 +60,7 @@
     "id": "alchemists_pot",
     "name_en": "Alchemist's Pot",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c5/Alchemists_Pot.png",
     "description": null,
     "version": null,
     "source": [
@@ -75,6 +79,7 @@
     "id": "alchemy_eqpt",
     "name_en": "Alchemy EQPT",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b7/Alchemy_EQPT.png",
     "description": null,
     "version": null,
     "source": [
@@ -93,6 +98,7 @@
     "id": "altar_of_god",
     "name_en": "Altar of God",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/ab/Altar_of_God.png",
     "description": null,
     "version": null,
     "source": [
@@ -111,6 +117,7 @@
     "id": "ancient_gate",
     "name_en": "Ancient Gate",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/57/Ancient_Gate.png",
     "description": null,
     "version": null,
     "source": [
@@ -129,6 +136,7 @@
     "id": "ancient_mythril_forge",
     "name_en": "Ancient Mythril Forge",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/9c/Ancient_Mythril_Forge.png",
     "description": null,
     "version": null,
     "source": [
@@ -147,6 +155,7 @@
     "id": "apple_tree",
     "name_en": "Apple Tree",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/4e/Apple_tree.png",
     "description": null,
     "version": null,
     "source": [
@@ -165,6 +174,7 @@
     "id": "apprentices_desk",
     "name_en": "Apprentice's Desk",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/78/Apprentices_Desk.png",
     "description": null,
     "version": null,
     "source": [
@@ -183,6 +193,7 @@
     "id": "archwizards_desk",
     "name_en": "Archwizard's Desk",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/78/Apprentices_Desk.png",
     "description": null,
     "version": null,
     "source": [
@@ -201,6 +212,7 @@
     "id": "armor_bench_lv1",
     "name_en": "Armor Bench LV1",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/0e/Armor_Bench.png",
     "description": null,
     "version": null,
     "source": [
@@ -219,6 +231,7 @@
     "id": "armor_bench_lv2",
     "name_en": "Armor Bench LV2",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/0e/Armor_Bench.png",
     "description": null,
     "version": null,
     "source": [
@@ -237,6 +250,7 @@
     "id": "armor_bench_lv3",
     "name_en": "Armor Bench LV3",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/0e/Armor_Bench.png",
     "description": null,
     "version": null,
     "source": [
@@ -255,6 +269,7 @@
     "id": "armor_bench_lv4",
     "name_en": "Armor Bench LV4",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/0e/Armor_Bench.png",
     "description": null,
     "version": null,
     "source": [
@@ -273,6 +288,7 @@
     "id": "armor_bench_lv5",
     "name_en": "Armor Bench LV5",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/0e/Armor_Bench.png",
     "description": null,
     "version": null,
     "source": [
@@ -291,6 +307,7 @@
     "id": "artisans_forge",
     "name_en": "Artisan's Forge",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d6/Artisan%27s_Forge.png",
     "description": null,
     "version": null,
     "source": [
@@ -309,6 +326,7 @@
     "id": "artisans_workshop",
     "name_en": "Artisan's Workshop",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/47/Artisan%27s_Workshop.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -327,6 +345,7 @@
     "id": "auto_repair_exhibit",
     "name_en": "Auto Repair Exhibit",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/df/Auto_Repair_Exhibit.png",
     "description": null,
     "version": null,
     "source": [
@@ -345,6 +364,7 @@
     "id": "barrel",
     "name_en": "Barrel",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a1/Barrel.png",
     "description": null,
     "version": null,
     "source": [
@@ -363,6 +383,7 @@
     "id": "barricade",
     "name_en": "Barricade",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/12/Barricade.png",
     "description": null,
     "version": null,
     "source": [
@@ -381,6 +402,7 @@
     "id": "basket",
     "name_en": "Basket",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e4/Basket.png",
     "description": null,
     "version": null,
     "source": [
@@ -399,6 +421,7 @@
     "id": "bathroom",
     "name_en": "Bathroom",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/ab/Bathroom.png",
     "description": null,
     "version": null,
     "source": [
@@ -417,6 +440,7 @@
     "id": "battle_scarecrow",
     "name_en": "Battle Scarecrow",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e8/Battle_Scarecrow.png",
     "description": null,
     "version": null,
     "source": [
@@ -435,6 +459,7 @@
     "id": "bear_trap",
     "name_en": "Bear Trap",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/5a/Bear_Trap_%28blueprint%29.png",
     "description": null,
     "version": null,
     "source": [
@@ -453,6 +478,7 @@
     "id": "beehive",
     "name_en": "Beehive",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/82/Bee_Hive.png",
     "description": null,
     "version": null,
     "source": [
@@ -471,6 +497,7 @@
     "id": "beehive_structure",
     "name_en": "Beehive (Structure)",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/24/Beehive_%28blueprint_cropped%29.png",
     "description": null,
     "version": null,
     "source": [
@@ -489,6 +516,7 @@
     "id": "big_grave",
     "name_en": "Big Grave",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/39/Big_Grave.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -507,6 +535,7 @@
     "id": "black_boulder",
     "name_en": "Black Boulder",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/52/Black_Boulder.png",
     "description": null,
     "version": null,
     "source": [
@@ -525,6 +554,7 @@
     "id": "black_magical_anvil",
     "name_en": "Black Magical Anvil",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/bd/Black_Magical_Anvil.png",
     "description": null,
     "version": null,
     "source": [
@@ -543,6 +573,7 @@
     "id": "boulder",
     "name_en": "Boulder",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/21/Boulder.png",
     "description": null,
     "version": null,
     "source": [
@@ -561,6 +592,7 @@
     "id": "boulder_blocking_a_passage",
     "name_en": "Boulder blocking a passage",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/45/Boulder_blocking_a_passage_%28Forest_Entrance_to_Strange_Forest%29.png",
     "description": null,
     "version": null,
     "source": [
@@ -579,6 +611,7 @@
     "id": "broken_ancient_mythril_forge",
     "name_en": "Broken Ancient Mythril Forge",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/4d/Broken_Ancient_Mythril_Forge.png",
     "description": null,
     "version": null,
     "source": [
@@ -597,6 +630,7 @@
     "id": "broken_machine",
     "name_en": "Broken Machine",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/67/Broken_machine.png",
     "description": null,
     "version": null,
     "source": [
@@ -615,6 +649,7 @@
     "id": "burnt_tree",
     "name_en": "Burnt Tree",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/8f/Burnt_Tree.png",
     "description": null,
     "version": null,
     "source": [
@@ -633,6 +668,7 @@
     "id": "bush_plant",
     "name_en": "Bush (plant)",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/5f/Bush_Plant.png",
     "description": null,
     "version": null,
     "source": [
@@ -651,6 +687,7 @@
     "id": "campfire",
     "name_en": "Campfire",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/01/Campfire.png",
     "description": null,
     "version": null,
     "source": [
@@ -669,6 +706,7 @@
     "id": "canopy",
     "name_en": "Canopy",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/80/Canopy.png",
     "description": null,
     "version": null,
     "source": [
@@ -687,6 +725,7 @@
     "id": "champions_spirit_statue",
     "name_en": "Champion's Spirit Statue",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b3/Champion%27s_Spirit_Statue.png",
     "description": null,
     "version": null,
     "source": [
@@ -705,6 +744,7 @@
     "id": "cheese_ripener",
     "name_en": "Cheese Ripener",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/fd/Cheese_Ripener.png",
     "description": null,
     "version": null,
     "source": [
@@ -723,6 +763,7 @@
     "id": "chest",
     "name_en": "Chest",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a7/Chest_-_Interact.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -741,6 +782,7 @@
     "id": "clay_pile",
     "name_en": "Clay Pile",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/5b/Clay_Pile.png",
     "description": null,
     "version": null,
     "source": [
@@ -759,6 +801,7 @@
     "id": "cleansing_fountain",
     "name_en": "Cleansing Fountain",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/8b/Cleansing_Fountain_%28label%29.png",
     "description": null,
     "version": null,
     "source": [
@@ -777,6 +820,7 @@
     "id": "cliff",
     "name_en": "Cliff",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a0/Cliff.png",
     "description": null,
     "version": null,
     "source": [
@@ -795,6 +839,7 @@
     "id": "coffin",
     "name_en": "Coffin",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/97/Coffin.png",
     "description": null,
     "version": null,
     "source": [
@@ -813,6 +858,7 @@
     "id": "cooking_oven",
     "name_en": "Cooking Oven",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/18/Cooking_Oven.png",
     "description": "You can cook various food using vegetables, meat and others. Once lit (1 Log), cook 9 food items at a time and create cuisine recipes.",
     "version": "1.2.94",
     "source": [
@@ -849,6 +895,7 @@
     "id": "cooking_pot_instl",
     "name_en": "Cooking Pot (Instl)",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -867,6 +914,7 @@
     "id": "cot",
     "name_en": "Cot",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/39/Cot.png",
     "description": null,
     "version": null,
     "source": [
@@ -885,6 +933,7 @@
     "id": "crafting",
     "name_en": "Crafting",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/03/Crafting_Tabs.png",
     "description": null,
     "version": null,
     "source": [
@@ -903,6 +952,7 @@
     "id": "critter_hole",
     "name_en": "Critter Hole",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/47/Critter_Hole.png",
     "description": null,
     "version": null,
     "source": [
@@ -921,6 +971,7 @@
     "id": "crumbled_stones",
     "name_en": "Crumbled Stones",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a3/Crumbled_Stones_-_Forest_Entrance.png",
     "description": null,
     "version": null,
     "source": [
@@ -939,6 +990,7 @@
     "id": "cursed_tree_roots",
     "name_en": "Cursed Tree Roots",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e6/Cursed_Tree_Roots.png",
     "description": null,
     "version": null,
     "source": [
@@ -957,6 +1009,7 @@
     "id": "deep_well",
     "name_en": "Deep Well",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/0b/Deep_Well.png",
     "description": null,
     "version": null,
     "source": [
@@ -975,6 +1028,7 @@
     "id": "demon_statue",
     "name_en": "Demon Statue",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/9a/Demon_Statue_%28label%29.png",
     "description": null,
     "version": null,
     "source": [
@@ -993,6 +1047,7 @@
     "id": "distorted_space",
     "name_en": "Distorted Space",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/50/Distorted_Space_-_Somewhere_in_a_Strange_Land_%28forest_biome%29.png",
     "description": null,
     "version": null,
     "source": [
@@ -1011,6 +1066,7 @@
     "id": "dream_chest",
     "name_en": "Dream Chest",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/21/Dream_Chest_%28label%29.png",
     "description": null,
     "version": null,
     "source": [
@@ -1029,6 +1085,7 @@
     "id": "dream_magic",
     "name_en": "Dream Magic",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/7d/Dream_Magic_%28label%29.png",
     "description": null,
     "version": null,
     "source": [
@@ -1047,6 +1104,7 @@
     "id": "dream_magic_specialist",
     "name_en": "Dream Magic Specialist",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/f7/Dream_Magic_Specialist_%28label%29.png",
     "description": null,
     "version": null,
     "source": [
@@ -1065,6 +1123,7 @@
     "id": "dream_treasure_chest",
     "name_en": "Dream Treasure Chest",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/05/Dream_Treasure_Chest_%28label%29.png",
     "description": null,
     "version": null,
     "source": [
@@ -1083,6 +1142,7 @@
     "id": "dreaming_statue",
     "name_en": "Dreaming Statue",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/24/Dreaming_Statue_%28label%29.png",
     "description": null,
     "version": null,
     "source": [
@@ -1101,6 +1161,7 @@
     "id": "dried_dirt_pile",
     "name_en": "Dried Dirt Pile",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1119,6 +1180,7 @@
     "id": "egg_incubator",
     "name_en": "Egg Incubator",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/fd/Egg_Incubator_%28craft%29.png",
     "description": null,
     "version": null,
     "source": [
@@ -1137,6 +1199,7 @@
     "id": "explosive_trap",
     "name_en": "Explosive Trap",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c3/Explosive_Trap_-_Diffused.png",
     "description": null,
     "version": null,
     "source": [
@@ -1155,6 +1218,7 @@
     "id": "fantastic_equipment",
     "name_en": "Fantastic Equipment",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/77/Fantastic_Equipment_%28label%29.png",
     "description": null,
     "version": null,
     "source": [
@@ -1173,6 +1237,7 @@
     "id": "fence",
     "name_en": "Fence",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/1f/Fence_%28blueprint%29.png",
     "description": null,
     "version": null,
     "source": [
@@ -1191,6 +1256,7 @@
     "id": "fence_door",
     "name_en": "Fence Door",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c3/Fence_Door_%28blueprint%29.png",
     "description": null,
     "version": null,
     "source": [
@@ -1209,6 +1275,7 @@
     "id": "fermented_jar",
     "name_en": "Fermented Jar",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/97/Fermented_jar.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -1227,6 +1294,7 @@
     "id": "fire_pit",
     "name_en": "Fire Pit",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/8b/Firepit.png",
     "description": null,
     "version": null,
     "source": [
@@ -1245,6 +1313,7 @@
     "id": "fish_trap",
     "name_en": "Fish Trap",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/bc/Fish_Trap.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -1263,6 +1332,7 @@
     "id": "fishing_trap",
     "name_en": "Fishing Trap",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/1c/Fish_Trap_%28blueprint%29.png",
     "description": null,
     "version": null,
     "source": [
@@ -1281,6 +1351,7 @@
     "id": "flame_trap",
     "name_en": "Flame Trap",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/6f/Flame_Trap_-_Ready.png",
     "description": null,
     "version": null,
     "source": [
@@ -1299,6 +1370,7 @@
     "id": "foundry",
     "name_en": "Foundry",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/19/Foundry.png",
     "description": "Melt minerals to craft various ingots: 1 Iron Bar (3 Steel Ore + 1 Log, 120 AP), 1 Silver Bar (3 Silver Ore + 1 Log, 120 AP), 1 Gold Bar (3 Gold Ore + 1 Log, 120 AP), 1 Mercury (2 Mercury Ore, 120 AP). Can be upgraded to Wind Foundry.",
     "version": "1.2.94",
     "source": [
@@ -1334,6 +1406,7 @@
     "id": "fountain",
     "name_en": "Fountain",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/50/Cleansing_Fountain.png",
     "description": null,
     "version": null,
     "source": [
@@ -1352,6 +1425,7 @@
     "id": "fountain_of_health",
     "name_en": "Fountain of Health",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/4b/Fountain_of_Health_-_Healing_Potion.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -1370,6 +1444,7 @@
     "id": "garden",
     "name_en": "Garden",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/77/Garden.png",
     "description": null,
     "version": null,
     "source": [
@@ -1388,6 +1463,7 @@
     "id": "gold_mine",
     "name_en": "Gold Mine",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/5a/Gold_Mine_-_Partially_Hidden.png",
     "description": null,
     "version": null,
     "source": [
@@ -1406,6 +1482,7 @@
     "id": "groundwater_pump",
     "name_en": "Groundwater Pump",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/44/Groundwater_Pump_%28blueprint_cropped%29.png",
     "description": null,
     "version": null,
     "source": [
@@ -1424,6 +1501,7 @@
     "id": "grudging_grip",
     "name_en": "Grudging Grip",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/5d/Grudging_Grip_-_Destiny_Dungeon.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -1442,6 +1520,7 @@
     "id": "hall_of_battles",
     "name_en": "Hall of Battles",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/4d/Hall_of_Battles.png",
     "description": null,
     "version": null,
     "source": [
@@ -1460,6 +1539,7 @@
     "id": "hammock",
     "name_en": "Hammock",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d3/Hammock.png",
     "description": null,
     "version": null,
     "source": [
@@ -1478,6 +1558,7 @@
     "id": "heavy_door",
     "name_en": "Heavy Door",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/6c/Heavy_Door_-_Closed.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -1496,6 +1577,7 @@
     "id": "human_cannon",
     "name_en": "Human Cannon",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/67/Human_Cannon.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -1514,6 +1596,7 @@
     "id": "ice_chunk",
     "name_en": "Ice Chunk",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d4/Ice_Chunk_-_Frozen_Hill.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -1532,6 +1615,7 @@
     "id": "indoor_oil_lamp",
     "name_en": "Indoor Oil Lamp",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/09/Indoor_Oil_Lamp_%28blueprint%29.png",
     "description": null,
     "version": null,
     "source": [
@@ -1550,6 +1634,7 @@
     "id": "indoor_oven",
     "name_en": "Indoor Oven",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/bc/Indoor_Oven.png",
     "description": null,
     "version": null,
     "source": [
@@ -1568,6 +1653,7 @@
     "id": "iron_mine",
     "name_en": "Iron Mine",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c6/Iron_Mine.png",
     "description": null,
     "version": null,
     "source": [
@@ -1586,6 +1672,7 @@
     "id": "jerky_dryer",
     "name_en": "Jerky Dryer",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/58/Jerky_Dryer.png",
     "description": null,
     "version": null,
     "source": [
@@ -1604,6 +1691,7 @@
     "id": "juicer",
     "name_en": "Juicer",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b1/Juicer.png",
     "description": null,
     "version": null,
     "source": [
@@ -1622,6 +1710,7 @@
     "id": "kiln",
     "name_en": "Kiln",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/58/Kiln.png",
     "description": null,
     "version": null,
     "source": [
@@ -1640,6 +1729,7 @@
     "id": "leather_hut",
     "name_en": "Leather Hut",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/01/Leather_Hut.png",
     "description": null,
     "version": null,
     "source": [
@@ -1658,6 +1748,7 @@
     "id": "light_gatekeeper_statue",
     "name_en": "Light Gatekeeper Statue",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d0/Light_Gatekeeper_Statue_%28ui%29.png",
     "description": null,
     "version": null,
     "source": [
@@ -1676,6 +1767,7 @@
     "id": "lighthouse_in_the_firmament",
     "name_en": "Lighthouse in the Firmament",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/9f/Lighthouse_in_the_Firmament_-_Facility.png",
     "description": null,
     "version": null,
     "source": [
@@ -1694,6 +1786,7 @@
     "id": "lightning_rod",
     "name_en": "Lightning Rod",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/62/Lightning_Rod.png",
     "description": null,
     "version": null,
     "source": [
@@ -1712,6 +1805,7 @@
     "id": "living_magma",
     "name_en": "Living Magma",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/1f/Living_Magma_-_Burning_Canyon.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -1730,6 +1824,7 @@
     "id": "locked_door",
     "name_en": "Locked Door",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/3a/Locked_Door_I.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -1748,6 +1843,7 @@
     "id": "magic_anvil",
     "name_en": "Magic Anvil",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/8f/Magic_Anvil.png",
     "description": null,
     "version": null,
     "source": [
@@ -1766,6 +1862,7 @@
     "id": "magic_eqpt_bench",
     "name_en": "Magic EQPT Bench",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/12/Magic_EQPT_Bench.png",
     "description": null,
     "version": null,
     "source": [
@@ -1784,6 +1881,7 @@
     "id": "magic_torch",
     "name_en": "Magic Torch",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/5a/Magic_Torch.png",
     "description": null,
     "version": null,
     "source": [
@@ -1802,6 +1900,7 @@
     "id": "magical_sphere",
     "name_en": "Magical Sphere",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/62/Magical_Sphere.png",
     "description": null,
     "version": null,
     "source": [
@@ -1820,6 +1919,7 @@
     "id": "mana_lump",
     "name_en": "Mana Lump",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/ae/Mana_Lump.png",
     "description": null,
     "version": null,
     "source": [
@@ -1838,6 +1938,7 @@
     "id": "mannequin",
     "name_en": "Mannequin",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c5/Mannequin.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -1856,6 +1957,7 @@
     "id": "meditation_chair",
     "name_en": "Meditation Chair",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/89/Meditation_Chair_%28label%29.png",
     "description": null,
     "version": null,
     "source": [
@@ -1874,6 +1976,7 @@
     "id": "meditation_study",
     "name_en": "Meditation Study",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/20/Meditation_Study.png",
     "description": null,
     "version": null,
     "source": [
@@ -1892,6 +1995,7 @@
     "id": "mine_elevator",
     "name_en": "Mine Elevator",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c0/Mine_Elevator.png",
     "description": null,
     "version": null,
     "source": [
@@ -1910,6 +2014,7 @@
     "id": "mirror_of_knowledge",
     "name_en": "Mirror of Knowledge",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/26/Mirror_of_Knowledge.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -1928,6 +2033,7 @@
     "id": "mound_of_fertilizer",
     "name_en": "Mound of Fertilizer",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/82/Mound_of_Fertilizer_%28blueprint%29.png",
     "description": null,
     "version": null,
     "source": [
@@ -1946,6 +2052,7 @@
     "id": "mountain_goat_pen",
     "name_en": "Mountain Goat Pen",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b2/Mountain_Goat_Pen_%28blueprint%29.png",
     "description": null,
     "version": null,
     "source": [
@@ -1964,6 +2071,7 @@
     "id": "mysterious_megalith",
     "name_en": "Mysterious Megalith",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/7c/Mysterious_Megalith_-_Focus.png",
     "description": null,
     "version": null,
     "source": [
@@ -1982,6 +2090,7 @@
     "id": "mysterious_old_tree",
     "name_en": "Mysterious Old Tree",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/1b/Mysterious_Old_Tree.png",
     "description": null,
     "version": null,
     "source": [
@@ -2000,6 +2109,7 @@
     "id": "mythril_mine",
     "name_en": "Mythril Mine",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/cf/Mythril_Mine_%28Label%29.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -2018,6 +2128,7 @@
     "id": "netherworlds_bush",
     "name_en": "Netherworld's Bush",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/69/Netherworld_Bush.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -2036,6 +2147,7 @@
     "id": "oak_tree",
     "name_en": "Oak Tree",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/cf/Oak_tree.png",
     "description": null,
     "version": null,
     "source": [
@@ -2054,6 +2166,7 @@
     "id": "overload_device",
     "name_en": "Overload Device",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/eb/Reckless_Machine_%28Overload_Device%29_-_IndividualMango.png",
     "description": null,
     "version": null,
     "source": [
@@ -2072,6 +2185,7 @@
     "id": "pedestal",
     "name_en": "Pedestal",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/4a/Pedestal_%28wide_empty%29.png",
     "description": null,
     "version": null,
     "source": [
@@ -2090,6 +2204,7 @@
     "id": "pet_crate",
     "name_en": "Pet Crate",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/00/Pet_Crate_%28blueprint%29.png",
     "description": null,
     "version": null,
     "source": [
@@ -2108,6 +2223,7 @@
     "id": "phantom_chest",
     "name_en": "Phantom Chest",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/38/Phantom_chest.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -2126,6 +2242,7 @@
     "id": "pile_of_soil",
     "name_en": "Pile of Soil",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/5c/Pile_of_Soil_%28label%29.png",
     "description": null,
     "version": null,
     "source": [
@@ -2144,6 +2261,7 @@
     "id": "place_where_dim_lighthouse_light_shines",
     "name_en": "Place Where Dim Lighthouse Light Shines",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/cc/Place_where_Dim_Lighthouse_Light_Shines.png",
     "description": null,
     "version": null,
     "source": [
@@ -2162,6 +2280,7 @@
     "id": "poison_trap",
     "name_en": "Poison Trap",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/45/Poison_Trap_-_Ready.png",
     "description": null,
     "version": null,
     "source": [
@@ -2180,6 +2299,7 @@
     "id": "portal_exit",
     "name_en": "Portal Exit",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/49/Portal_Exit.png",
     "description": null,
     "version": null,
     "source": [
@@ -2198,6 +2318,7 @@
     "id": "portal_of_adversity",
     "name_en": "Portal of Adversity",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/55/Portal_of_Adversity.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -2216,6 +2337,7 @@
     "id": "portal_of_destiny",
     "name_en": "Portal of Destiny",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/86/Portal_of_Destiny_-_Spirit_Land_End.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -2234,6 +2356,7 @@
     "id": "power_controller",
     "name_en": "Power Controller",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/2c/Power_Controller.png",
     "description": null,
     "version": null,
     "source": [
@@ -2252,6 +2375,7 @@
     "id": "pumpkin_scarecrow",
     "name_en": "Pumpkin Scarecrow",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/66/Pumpkin_Scarecrow_%28blueprint%29.png",
     "description": null,
     "version": null,
     "source": [
@@ -2270,6 +2394,7 @@
     "id": "raft",
     "name_en": "Raft",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/f4/Raft_%28blueprint%29.png",
     "description": null,
     "version": null,
     "source": [
@@ -2288,6 +2413,7 @@
     "id": "refrigerated_pot",
     "name_en": "Refrigerated Pot",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/2e/Refrigerated_Pot.png",
     "description": null,
     "version": null,
     "source": [
@@ -2306,6 +2432,7 @@
     "id": "rock_with_crevice",
     "name_en": "Rock with Crevice",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/3c/Rock_with_Crevice.png",
     "description": null,
     "version": null,
     "source": [
@@ -2324,6 +2451,7 @@
     "id": "room_of_battle_knowledge",
     "name_en": "Room of Battle Knowledge",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/11/Room_of_Battle_Knowledge.png",
     "description": null,
     "version": null,
     "source": [
@@ -2342,6 +2470,7 @@
     "id": "ruins_of_light",
     "name_en": "Ruins of Light",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/64/Ruins_Of_Light.png",
     "description": null,
     "version": null,
     "source": [
@@ -2360,6 +2489,7 @@
     "id": "safe",
     "name_en": "Safe",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/73/Safe.png",
     "description": null,
     "version": null,
     "source": [
@@ -2378,6 +2508,7 @@
     "id": "safe_of_magic",
     "name_en": "Safe of Magic",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c8/Safe_of_Magic_%28blueprint%29.png",
     "description": null,
     "version": null,
     "source": [
@@ -2396,6 +2527,7 @@
     "id": "salt_chunk",
     "name_en": "Salt Chunk",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/26/Salt_Chunk_-_Endless_Wasteland.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -2414,6 +2546,7 @@
     "id": "seal_trap",
     "name_en": "Seal Trap",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/73/Seal_Trap_-_Ready.png",
     "description": null,
     "version": null,
     "source": [
@@ -2432,6 +2565,7 @@
     "id": "shack",
     "name_en": "Shack",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/2e/Shack.png",
     "description": null,
     "version": null,
     "source": [
@@ -2450,6 +2584,7 @@
     "id": "shattered_statue",
     "name_en": "Shattered Statue",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/2a/Shattered_Statue.png",
     "description": null,
     "version": null,
     "source": [
@@ -2468,6 +2603,7 @@
     "id": "silver_boulder",
     "name_en": "Silver Boulder",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/cd/Silver_Boulder.png",
     "description": null,
     "version": null,
     "source": [
@@ -2486,6 +2622,7 @@
     "id": "silver_mine",
     "name_en": "Silver Mine",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/30/Silver_Mine.png",
     "description": null,
     "version": null,
     "source": [
@@ -2504,6 +2641,7 @@
     "id": "simple_tent_instl",
     "name_en": "Simple Tent (Instl)",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/de/Simple_Tent.png",
     "description": null,
     "version": null,
     "source": [
@@ -2522,6 +2660,7 @@
     "id": "skeleton_structure",
     "name_en": "Skeleton (structure)",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/06/Skeleton_%28structure%29.png",
     "description": null,
     "version": null,
     "source": [
@@ -2540,6 +2679,7 @@
     "id": "small_fountain_of_health",
     "name_en": "Small Fountain of Health",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/8b/Small_Fountain_of_Health_%28wide%29.png",
     "description": null,
     "version": null,
     "source": [
@@ -2558,6 +2698,7 @@
     "id": "small_grave",
     "name_en": "Small Grave",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/46/Small_Grave.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -2576,6 +2717,7 @@
     "id": "smoker",
     "name_en": "Smoker",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/ba/Smoker.png",
     "description": null,
     "version": null,
     "source": [
@@ -2594,6 +2736,7 @@
     "id": "soldiers_spirit_statue",
     "name_en": "Soldier's Spirit Statue",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a1/Soldier%27s_Spirit_Statue.png",
     "description": null,
     "version": null,
     "source": [
@@ -2612,6 +2755,7 @@
     "id": "space_time_sphere",
     "name_en": "Space-Time Sphere",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/2b/Space-Time_Sphere_-_Land_Frozen_in_Time.png",
     "description": null,
     "version": null,
     "source": [
@@ -2630,6 +2774,7 @@
     "id": "spacetime_rift",
     "name_en": "Spacetime Rift",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/1d/Spacetime_Rift_-_Blueprint.png",
     "description": null,
     "version": null,
     "source": [
@@ -2648,6 +2793,7 @@
     "id": "spider_nest",
     "name_en": "Spider Nest",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/fb/Spider_Nest.png",
     "description": null,
     "version": null,
     "source": [
@@ -2666,6 +2812,7 @@
     "id": "spike_trap",
     "name_en": "Spike Trap",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/87/Spike_Trap_-_Diffused.png",
     "description": null,
     "version": null,
     "source": [
@@ -2684,6 +2831,7 @@
     "id": "steel_door",
     "name_en": "Steel Door",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/06/Steel_Door_P_-_Closed.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -2702,6 +2850,7 @@
     "id": "stone_road",
     "name_en": "Stone Road",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a0/Stone_Road_%28blueprint%29.png",
     "description": null,
     "version": null,
     "source": [
@@ -2720,6 +2869,7 @@
     "id": "stone_with_writing",
     "name_en": "Stone with Writing",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/fc/Hint_-_If_you_feel_cold.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -2738,6 +2888,7 @@
     "id": "storage",
     "name_en": "Storage",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/48/Storage.png",
     "description": null,
     "version": null,
     "source": [
@@ -2756,6 +2907,7 @@
     "id": "storage_pot",
     "name_en": "Storage Pot",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/72/Storage_Pot.png",
     "description": null,
     "version": null,
     "source": [
@@ -2774,6 +2926,7 @@
     "id": "strange_dirt",
     "name_en": "Strange Dirt",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/9e/Strange_Dirt_%28label%29.png",
     "description": null,
     "version": null,
     "source": [
@@ -2792,6 +2945,7 @@
     "id": "strange_hole",
     "name_en": "Strange Hole",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/f3/Strange_Hole_-_Desolate_Meadow.png",
     "description": null,
     "version": null,
     "source": [
@@ -2810,6 +2964,7 @@
     "id": "strange_skull",
     "name_en": "Strange Skull",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c5/Strange_Skull.png",
     "description": null,
     "version": null,
     "source": [
@@ -2828,6 +2983,7 @@
     "id": "straw_hut",
     "name_en": "Straw Hut",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e8/Straw_Hut.png",
     "description": null,
     "version": null,
     "source": [
@@ -2846,6 +3002,7 @@
     "id": "straw_pile_bed",
     "name_en": "Straw Pile Bed",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/cf/Straw_Pile_Bed.png",
     "description": null,
     "version": null,
     "source": [
@@ -2864,6 +3021,7 @@
     "id": "strong_fence",
     "name_en": "Strong Fence",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/0b/Strong_Fence.png",
     "description": null,
     "version": null,
     "source": [
@@ -2882,6 +3040,7 @@
     "id": "strong_fence_door",
     "name_en": "Strong Fence Door",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/4e/Strong_Fence_Door.png",
     "description": null,
     "version": null,
     "source": [
@@ -2900,6 +3059,7 @@
     "id": "sturdy_box",
     "name_en": "Sturdy Box",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/17/Sturdy_Box.png",
     "description": null,
     "version": null,
     "source": [
@@ -2918,6 +3078,7 @@
     "id": "sturdy_rock",
     "name_en": "Sturdy Rock",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/5f/Sturdy_Rock_-_Endless_Wasteland_-_Difficult.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -2936,6 +3097,7 @@
     "id": "switch",
     "name_en": "Switch",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c0/Heavy_Door_-_Switch.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -2954,6 +3116,7 @@
     "id": "table",
     "name_en": "Table",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -2972,6 +3135,7 @@
     "id": "tanning_bench",
     "name_en": "Tanning Bench",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/94/Tanning_Bench.png",
     "description": null,
     "version": null,
     "source": [
@@ -2990,6 +3154,7 @@
     "id": "taunting_scarecrow",
     "name_en": "Taunting Scarecrow",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e6/Taunting_Scarecrow.png",
     "description": null,
     "version": null,
     "source": [
@@ -3008,6 +3173,7 @@
     "id": "teleport_trap",
     "name_en": "Teleport Trap",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/7f/Teleport_Trap_-_Ready.png",
     "description": null,
     "version": null,
     "source": [
@@ -3026,6 +3192,7 @@
     "id": "tombstone",
     "name_en": "Tombstone",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/f2/Tombstone_1.png",
     "description": null,
     "version": null,
     "source": [
@@ -3044,6 +3211,7 @@
     "id": "traces_of_oblivion",
     "name_en": "Traces of Oblivion",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/6f/Traces_of_Oblivion_%28repaired%2C_label%29.png",
     "description": null,
     "version": null,
     "source": [
@@ -3062,6 +3230,7 @@
     "id": "traces_of_scattered_oblivion",
     "name_en": "Traces of Scattered Oblivion",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d6/Traces_of_Scattered_Oblivion_-_Land_of_Oblivion.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -3080,6 +3249,7 @@
     "id": "trap_door",
     "name_en": "Trap Door",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c6/Trap_Door_-_Diffused.png",
     "description": null,
     "version": null,
     "source": [
@@ -3098,6 +3268,7 @@
     "id": "treasure_chest",
     "name_en": "Treasure Chest",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/20/Treasure_Chest_-_Boss.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -3116,6 +3287,7 @@
     "id": "tree",
     "name_en": "Tree",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/6a/Tree_%28forest_entrance%29.png",
     "description": null,
     "version": null,
     "source": [
@@ -3134,6 +3306,7 @@
     "id": "tree_stump",
     "name_en": "Tree Stump",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/aa/Tree_Stump_%28blueprint_cropped%29.png",
     "description": null,
     "version": null,
     "source": [
@@ -3152,6 +3325,7 @@
     "id": "vase",
     "name_en": "Vase",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/51/Vase_Unbroken_1.png",
     "description": null,
     "version": null,
     "source": [
@@ -3170,6 +3344,7 @@
     "id": "very_sturdy_rock",
     "name_en": "Very Sturdy Rock",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/bf/Very_Sturdy_Rock_-_Jungle_to_Canyon.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -3188,6 +3363,7 @@
     "id": "water_purifier",
     "name_en": "Water Purifier",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/41/Water_Purifier_%28blueprint_cropped%29.png",
     "description": null,
     "version": null,
     "source": [
@@ -3206,6 +3382,7 @@
     "id": "water_source",
     "name_en": "Water Source",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/3b/Water_Source_1.png",
     "description": null,
     "version": null,
     "source": [
@@ -3224,6 +3401,7 @@
     "id": "weapon_bench_lv1",
     "name_en": "Weapon Bench LV1",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b5/Weapon_Bench.png",
     "description": null,
     "version": null,
     "source": [
@@ -3242,6 +3420,7 @@
     "id": "weapon_bench_lv2",
     "name_en": "Weapon Bench LV2",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b5/Weapon_Bench.png",
     "description": null,
     "version": null,
     "source": [
@@ -3260,6 +3439,7 @@
     "id": "weapon_bench_lv3",
     "name_en": "Weapon Bench LV3",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b5/Weapon_Bench.png",
     "description": null,
     "version": null,
     "source": [
@@ -3278,6 +3458,7 @@
     "id": "weapon_bench_lv4",
     "name_en": "Weapon Bench LV4",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b5/Weapon_Bench.png",
     "description": null,
     "version": null,
     "source": [
@@ -3296,6 +3477,7 @@
     "id": "weapon_bench_lv5",
     "name_en": "Weapon Bench LV5",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b5/Weapon_Bench.png",
     "description": null,
     "version": null,
     "source": [
@@ -3314,6 +3496,7 @@
     "id": "weaver_lv1",
     "name_en": "Weaver LV1",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c3/Weaver.png",
     "description": "Craft Linen (3 Hemp, 60 AP) and Cobweb Thread (2 Spider Cocoon, 60 AP). Stand adjacent to craft woven armor such as hats, clothes and cloaks. Can be upgraded to Weaver LV2.",
     "version": "1.2.94",
     "source": [
@@ -3349,6 +3532,7 @@
     "id": "weaver_lv2",
     "name_en": "Weaver LV2",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c3/Weaver.png",
     "description": null,
     "version": null,
     "source": [
@@ -3367,6 +3551,7 @@
     "id": "wild_spring_water",
     "name_en": "Wild Spring Water",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/86/Wild_Spring_Water.png",
     "description": null,
     "version": null,
     "source": [
@@ -3385,6 +3570,7 @@
     "id": "wind_foundry",
     "name_en": "Wind Foundry",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a8/Wind_Foundry.png",
     "description": null,
     "version": null,
     "source": [
@@ -3403,6 +3589,7 @@
     "id": "wooden_box",
     "name_en": "Wooden Box",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/70/Wooden_Box.png",
     "description": null,
     "version": null,
     "source": [
@@ -3421,6 +3608,7 @@
     "id": "work_bench_lv1",
     "name_en": "Work Bench LV1",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/91/Work_Bench.png",
     "description": null,
     "version": null,
     "source": [
@@ -3439,6 +3627,7 @@
     "id": "work_bench_lv2",
     "name_en": "Work Bench LV2",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/91/Work_Bench.png",
     "description": null,
     "version": null,
     "source": [
@@ -3457,6 +3646,7 @@
     "id": "work_bench_lv3",
     "name_en": "Work Bench LV3",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/91/Work_Bench.png",
     "description": null,
     "version": null,
     "source": [
@@ -3475,6 +3665,7 @@
     "id": "work_bench_lv4",
     "name_en": "Work Bench LV4",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/91/Work_Bench.png",
     "description": null,
     "version": null,
     "source": [

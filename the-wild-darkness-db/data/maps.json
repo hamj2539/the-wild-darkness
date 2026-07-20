@@ -3,6 +3,7 @@
     "id": "abandoned_castle",
     "name_en": "Abandoned Castle",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/25/Abandoned_Castle_Entrance.png",
     "description": null,
     "version": null,
     "source": [
@@ -23,6 +24,7 @@
     "id": "abandoned_mine",
     "name_en": "Abandoned Mine",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/62/Abandoned_Mine_Entrance.png",
     "description": null,
     "version": null,
     "source": [
@@ -43,6 +45,7 @@
     "id": "ancient_mine",
     "name_en": "Ancient Mine",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/1c/Mine_skeleton.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -63,6 +66,7 @@
     "id": "barren_valley",
     "name_en": "Barren Valley",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/28/Barren_Valley_-_2_Nodes.png",
     "description": null,
     "version": null,
     "source": [
@@ -83,6 +87,7 @@
     "id": "burning_canyon",
     "name_en": "Burning Canyon",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/7f/Burning_Canyon_-_3_Nodes.png",
     "description": null,
     "version": null,
     "source": [
@@ -103,6 +108,7 @@
     "id": "cold_terrain",
     "name_en": "Cold Terrain",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a5/Cold_Terrain_-_3_Nodes.png",
     "description": null,
     "version": null,
     "source": [
@@ -123,6 +129,7 @@
     "id": "corrupted_spirit_kings_world",
     "name_en": "Corrupted Spirit King's World",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c3/Corrupted_Spirit_King%27s_World_-_Node.png",
     "description": null,
     "version": null,
     "source": [
@@ -143,6 +150,7 @@
     "id": "damp_wetland",
     "name_en": "Damp Wetland",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/53/Damp_Wetland_2_Nodes.png",
     "description": null,
     "version": null,
     "source": [
@@ -163,6 +171,7 @@
     "id": "dark_cave",
     "name_en": "Dark Cave",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e4/Dark_Cave_Entrance.png",
     "description": null,
     "version": null,
     "source": [
@@ -183,6 +192,7 @@
     "id": "dark_lords_castle",
     "name_en": "Dark Lord's Castle",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/ac/Dark_Lord%27s_Castle_-_1_Node.png",
     "description": null,
     "version": null,
     "source": [
@@ -203,6 +213,7 @@
     "id": "dark_ruins",
     "name_en": "Dark Ruins",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/fc/Mysterious_wasteland_bird.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -223,6 +234,7 @@
     "id": "deep_forest_valley",
     "name_en": "Deep Forest Valley",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e8/Deep_Forest_Valley_Node.png",
     "description": null,
     "version": null,
     "source": [
@@ -243,6 +255,7 @@
     "id": "dense_jungle",
     "name_en": "Dense Jungle",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a4/Dense_jungle.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -263,6 +276,7 @@
     "id": "desolate_meadow",
     "name_en": "Desolate Meadow",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/34/Desolate_Meadow_-_2_Nodes.png",
     "description": null,
     "version": null,
     "source": [
@@ -283,6 +297,7 @@
     "id": "destiny_dungeon",
     "name_en": "Destiny Dungeon",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/84/Destiny_Dungeon_Entrance_-_Spirit_Land_End.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -303,6 +318,7 @@
     "id": "dimensional_ruins",
     "name_en": "Dimensional Ruins",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/11/Dimensional_Ruins_Entrance.png",
     "description": null,
     "version": null,
     "source": [
@@ -323,6 +339,7 @@
     "id": "dungeon_filled_with_devils",
     "name_en": "Dungeon Filled With Devils",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/1a/Dungeonfilledwithdevils.png",
     "description": null,
     "version": null,
     "source": [
@@ -343,6 +360,7 @@
     "id": "dungeon_of_adversity",
     "name_en": "Dungeon of Adversity",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/4c/Dungeon_of_Adversity_Entrance_-_Spirit_Land.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -363,6 +381,7 @@
     "id": "dungeon_owner_map",
     "name_en": "Dungeon Owner Map",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a6/Dungeon_Owner_Map_-_Explored.png",
     "description": null,
     "version": null,
     "source": [
@@ -383,6 +402,7 @@
     "id": "dungeon_owners_dungeon",
     "name_en": "Dungeon Owner's Dungeon",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/21/Dungeon_Owner%27s_Dungeon_Node.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -403,6 +423,7 @@
     "id": "dwarf_ruins",
     "name_en": "Dwarf Ruins",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c9/Dwarf_Ruins_Entrance.png",
     "description": null,
     "version": null,
     "source": [
@@ -423,6 +444,7 @@
     "id": "earth_spirits_cave",
     "name_en": "Earth Spirit's Cave",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/59/Earth_Spirit%27s_Cave_-_Node.png",
     "description": null,
     "version": null,
     "source": [
@@ -443,6 +465,7 @@
     "id": "elven_sanctuary",
     "name_en": "Elven Sanctuary",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e8/Elven_Sanctuary_-_Node.png",
     "description": null,
     "version": null,
     "source": [
@@ -463,6 +486,7 @@
     "id": "endless_wasteland",
     "name_en": "Endless Wasteland",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/2e/Endless_wasteland.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -483,6 +507,7 @@
     "id": "everblue_lake",
     "name_en": "Everblue Lake",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/13/Everblue_Lake_Node.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -503,6 +528,7 @@
     "id": "forest_entrance",
     "name_en": "Forest Entrance",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/ae/Forest_entrance.jpg",
     "description": "The first region in the game.",
     "version": "1.3.07",
     "source": [
@@ -551,6 +577,7 @@
     "id": "forsaken_basin",
     "name_en": "Forsaken Basin",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a4/Forsaken_Basin_-_2_Nodes.png",
     "description": null,
     "version": null,
     "source": [
@@ -571,6 +598,7 @@
     "id": "frozen_hill",
     "name_en": "Frozen Hill",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/92/Frozen_Hill_-_1_Node.png",
     "description": "Home of the deepest dungeon in the game other than Ruins where the Devil Sleeps: Ancient Mine. Contains the Mine Elevator to lower Ancient Mine floors, and the boss chain Rotten Mine Supervisor (-F3) -> Dark Knight (-F11) -> Minotaur Leader / Light Gatekeeper (-F15).",
     "version": "1.3.07",
     "source": [
@@ -616,6 +644,7 @@
     "id": "golden_oasis",
     "name_en": "Golden Oasis",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d3/Golden_Oasis_Node.png",
     "description": null,
     "version": null,
     "source": [
@@ -636,6 +665,7 @@
     "id": "hidden_room",
     "name_en": "Hidden Room",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/9c/Stone_with_Writing_%28hidden_room%29.png",
     "description": null,
     "version": null,
     "source": [
@@ -656,6 +686,7 @@
     "id": "ice_valley",
     "name_en": "Ice Valley",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/aa/Ice_Valley_Node.png",
     "description": null,
     "version": null,
     "source": [
@@ -676,6 +707,7 @@
     "id": "infinite_abyss_of_dreams",
     "name_en": "Infinite Abyss of Dreams",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/5e/Infinite_Abyss_of_Dreams_%2825F_Stairs%29.png",
     "description": null,
     "version": null,
     "source": [
@@ -696,6 +728,7 @@
     "id": "land_frozen_in_time",
     "name_en": "Land Frozen in Time",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/08/Land_Frozen_in_Time_-_Node.png",
     "description": null,
     "version": null,
     "source": [
@@ -716,6 +749,7 @@
     "id": "land_of_oblivion",
     "name_en": "Land of Oblivion",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/5e/Land_of_Oblivion_-_2_Nodes.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -736,6 +770,7 @@
     "id": "land_of_silence",
     "name_en": "Land of Silence",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/58/Land_of_Silence_-_Map_Example.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -756,6 +791,7 @@
     "id": "lighthouse_in_the_firmament",
     "name_en": "Lighthouse in the Firmament",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/9f/Lighthouse_in_the_Firmament_-_Facility.png",
     "description": null,
     "version": null,
     "source": [
@@ -776,6 +812,7 @@
     "id": "mystical_beast_dungeon",
     "name_en": "Mystical Beast Dungeon",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b8/Mystical_Beast_Dungeon_Node.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -796,6 +833,7 @@
     "id": "ogres_den",
     "name_en": "Ogre's Den",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c9/Captured_Slave.png",
     "description": null,
     "version": null,
     "source": [
@@ -816,6 +854,7 @@
     "id": "overworld",
     "name_en": "Overworld",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -836,6 +875,7 @@
     "id": "ruins_where_the_devil_sleeps",
     "name_en": "Ruins where the Devil Sleeps",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/95/Revived_Military_-_Ruins_where_the_Devil_Sleeps.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -856,6 +896,7 @@
     "id": "sandy_wind_cliff",
     "name_en": "Sandy Wind Cliff",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/62/Sandy_Wind_Cliff_1_Node.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -876,6 +917,7 @@
     "id": "sealed_land",
     "name_en": "Sealed Land",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/bd/Sealed_Land_-_2_Nodes.png",
     "description": null,
     "version": null,
     "source": [
@@ -896,6 +938,7 @@
     "id": "snowy_ridge",
     "name_en": "Snowy Ridge",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/ac/Snowy_Ridge_-_1_Node.png",
     "description": null,
     "version": null,
     "source": [
@@ -916,6 +959,7 @@
     "id": "somewhere_in_a_strange_land",
     "name_en": "Somewhere in a Strange Land",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/48/Forest_Leopard_Cat.png",
     "description": null,
     "version": null,
     "source": [
@@ -936,6 +980,7 @@
     "id": "spirit_kings_world",
     "name_en": "Spirit King's World",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/48/Spirit_King%27s_World_-_1_Node.png",
     "description": null,
     "version": null,
     "source": [
@@ -956,6 +1001,7 @@
     "id": "spirit_land",
     "name_en": "Spirit Land",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/74/Spirit_Land_-_Nodes.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -976,6 +1022,7 @@
     "id": "spirit_lands_end",
     "name_en": "Spirit Land's End",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/74/Spirit_Land_-_Nodes.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -996,6 +1043,7 @@
     "id": "strange_forest",
     "name_en": "Strange Forest",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b8/Strange_forest.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -1016,6 +1064,7 @@
     "id": "strange_lands_underground_site",
     "name_en": "Strange Land's Underground Site",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a4/Contaminated_slime.jpg",
     "description": null,
     "version": null,
     "source": [
@@ -1036,6 +1085,7 @@
     "id": "underworld",
     "name_en": "Underworld",
     "name_th": null,
+    "image_url": null,
     "description": null,
     "version": null,
     "source": [
@@ -1056,6 +1106,7 @@
     "id": "unknown_ruins",
     "name_en": "Unknown Ruins",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/20/Unknown_Ruins_Entrance.png",
     "description": null,
     "version": null,
     "source": [

@@ -3,6 +3,7 @@
     "id": "bone_necklace",
     "name_en": "Bone Necklace",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/29/Aaccessory-bonenecklace.png",
     "description": null,
     "version": "1.4.00",
     "source": [
@@ -34,6 +35,7 @@
     "id": "chain_necklace",
     "name_en": "Chain Necklace",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/5f/Aaccessory-chainnecklace.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -59,6 +61,7 @@
     "id": "silver_ring",
     "name_en": "Silver Ring",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/14/Aaccessory-silverring.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -84,6 +87,7 @@
     "id": "gold_ring",
     "name_en": "Gold Ring",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a9/Aaccessory-goldring.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -109,6 +113,7 @@
     "id": "talisman_of_ascension",
     "name_en": "Talisman of Ascension",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/6a/Aaccessory-talismanofascension.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -134,6 +139,7 @@
     "id": "bloodstained_voodoo_doll",
     "name_en": "Bloodstained Voodoo Doll",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/72/Aaccessory-bloodstainedvoodoodoll.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -159,6 +165,7 @@
     "id": "dark_commandment",
     "name_en": "Dark Commandment",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/89/Aaccessory-darkcommandment.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -184,6 +191,7 @@
     "id": "ice_queens_mirror",
     "name_en": "Ice Queen's Mirror",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a1/Aaccessory-icequeenmirror.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -209,6 +217,7 @@
     "id": "pearl_of_abyss",
     "name_en": "Pearl of Abyss",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/f3/Aaccessory-pearlofabyss.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -234,6 +243,7 @@
     "id": "comfortable_gloves",
     "name_en": "Comfortable Gloves",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/64/Agloves-comfortable.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -259,6 +269,7 @@
     "id": "work_gloves",
     "name_en": "Work Gloves",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b6/Agloves-work.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -287,6 +298,7 @@
     "id": "leather_gloves",
     "name_en": "Leather Gloves",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b1/Agloves-leather.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -312,6 +324,7 @@
     "id": "fur_gloves",
     "name_en": "Fur Gloves",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/9b/Agloves-fur.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -337,6 +350,7 @@
     "id": "mittens",
     "name_en": "Mittens",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/3c/Agloves-mittens.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -362,6 +376,7 @@
     "id": "craftmans_gloves",
     "name_en": "Craftman's Gloves",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b1/Agloves-craftsmangloves.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -387,6 +402,7 @@
     "id": "priests_gloves",
     "name_en": "Priest's Gloves",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/55/Agloves-priestgloves.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -412,6 +428,7 @@
     "id": "tiger_gloves",
     "name_en": "Tiger Gloves",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/25/Agloves-tigergloves.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -437,6 +454,7 @@
     "id": "thiefs_gloves",
     "name_en": "Thief's Gloves",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/55/Agloves-thiefgloves.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -462,6 +480,7 @@
     "id": "demons_grasp",
     "name_en": "Demon's Grasp",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/96/Agloves-demongrasp.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -487,6 +506,7 @@
     "id": "elfs_gauntlet",
     "name_en": "Elf's Gauntlet",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a2/Agloves-elfgauntlet.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -512,6 +532,7 @@
     "id": "light_shoes",
     "name_en": "Light Shoes",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/fb/Ashoes-lightshoes.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -543,6 +564,7 @@
     "id": "sturdy_boots",
     "name_en": "Sturdy Boots",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/04/Ashoes-sturdyboots.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -568,6 +590,7 @@
     "id": "fur_boots",
     "name_en": "Fur Boots",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e9/Ashoes-furboots.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -593,6 +616,7 @@
     "id": "goblins_boots",
     "name_en": "Goblin's Boots",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/3/34/Ashoes-goblinboots.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -618,6 +642,7 @@
     "id": "night_rainboots",
     "name_en": "Night Rainboots",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/7a/Ashoes-nightrainboots.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -643,6 +668,7 @@
     "id": "pilgrims_rainboots",
     "name_en": "Pilgrim's Rainboots",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/5c/Ashoes-pilgrimrainboots.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -668,6 +694,7 @@
     "id": "wanderers_rainboots",
     "name_en": "Wanderer's Rainboots",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/59/Ashoes-wandererrainboots.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -693,6 +720,7 @@
     "id": "lords_rainboots",
     "name_en": "Lord's Rainboots",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/7b/Ashoes-lordrainboots.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -718,6 +746,7 @@
     "id": "political_enemys_shoes",
     "name_en": "Political Enemy's Shoes",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/93/Ashoes-politicalenemy.png",
     "description": null,
     "version": "1.2.74",
     "source": [
@@ -743,6 +772,7 @@
     "id": "dwarf_miners_boots",
     "name_en": "Dwarf Miner's Boots",
     "name_th": null,
+    "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/7c/Ashoes-dwarfminer.png",
     "description": null,
     "version": "1.2.74",
     "source": [
