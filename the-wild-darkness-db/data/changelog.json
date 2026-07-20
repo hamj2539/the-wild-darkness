@@ -46,5 +46,16 @@
       "The remaining ~125 items have only the index-page catalog data confirmed; their individual ATK/HIT/ATK SPD/recipe values require visiting each item's own wiki page and are left null pending that follow-up work (flagged per-item in notes)",
       "durability is null for all weapons: the wiki's item pages do not expose a durability stat in the data model observed so far"
     ]
+  },
+  {
+    "version": "v0.6",
+    "date": "2026-07-20",
+    "changes": [
+      "Populated data/armor.json with 105 items across 7 armor slots (Shield, Clothes, Light Armor, Heavy Armor, Hat, Helmet, Cloak) and data/accessories.json with 30 items across 3 accessory slots (Accessory, Gloves, Shoes), sourced from the official Fandom wiki (Armor index page)",
+      "Slot split follows the wiki's own equip-slot text, not just its section headings: Gloves and Shoes state 'Equip in an Accessory slot' on their item pages, so they were placed in accessories.json rather than armor.json",
+      "Attached fully verified stats (HP% bonus, DEF, ACTIVE penalty, required strength, craft recipe, required structure) for 10 sample items, one per sub-category, cross-checked against each item's own wiki page",
+      "Flagged a data discrepancy on Bone Necklace: the Armor index page labels it 'uncraftable' but its own wiki page shows an actual craft recipe and Epic Blueprint variation — left as-is with a notes flag rather than silently resolved",
+      "The remaining items in both files have only index-page catalog data (name/tier/craft category) confirmed; per-item stats require visiting each item's own wiki page and are flagged in notes pending that follow-up"
+    ]
   }
 ]
