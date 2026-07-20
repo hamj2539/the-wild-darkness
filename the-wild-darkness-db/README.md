@@ -5,9 +5,10 @@ built for reuse across a website, app, Excel, PDF, and wiki.
 
 ## Status
 
-Currently at **v0.2** — `characters.json` (16 classes) and `totems.json`
-(61 totems) are populated from the official Fandom wiki. All other
-`data/*.json` files are still empty arrays (see [Data Rules](#data-rules)).
+Currently at **v0.3** — `characters.json` (16 classes), `totems.json`
+(61 totems), and `magic.json` (21 spells) are populated from the official
+Fandom wiki. All other `data/*.json` files are still empty arrays (see
+[Data Rules](#data-rules)).
 
 ## Structure
 

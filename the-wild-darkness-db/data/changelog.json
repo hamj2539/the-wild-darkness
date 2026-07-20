@@ -17,5 +17,15 @@
       "Per-level numeric scaling and max_level were not extractable from the wiki (image/table data) and are left as null pending a verifiable source",
       "Thai display names (name_th) left as null pending verified translation"
     ]
+  },
+  {
+    "version": "v0.3",
+    "date": "2026-07-20",
+    "changes": [
+      "Populated data/magic.json with all 21 spells across 7 elements (Fire, Frost, Electric, Nature, Dark, Light, Substance), sourced from the official Fandom wiki (Spells page)",
+      "Each spell includes effect text, targeting/mechanics notes, and its 4 potential Meditation Study enhancements",
+      "mana_cost and cooldown left as null: the wiki's 'Spell Specifications' table gives Energy/damage figures per element but does not map unambiguously to individual spells in extracted text, so values were not guessed",
+      "craft_source set to Spellbook / Magical Sphere per the wiki's stated acquisition methods"
+    ]
   }
 ]

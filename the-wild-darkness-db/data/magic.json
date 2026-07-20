@@ -1,1 +1,401 @@
-[]
+[
+  {
+    "id": "throw_fire",
+    "name_en": "Throw Fire",
+    "name_th": null,
+    "description": "Shoots fire ahead, inflicting fire damage.",
+    "version": "1.2.94",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Spells"
+    ],
+    "updated_at": "2026-07-20",
+    "element": "fire",
+    "mana_cost": null,
+    "cooldown": null,
+    "effect": "Shoots fire ahead, inflicting fire damage.",
+    "scaling": "Potential Enhancements (unlocked at spell Lv.1/3/5/7, one of four applied at random each time): Range +1; Energy consumption -10%; Flaming target damage +15%; Times fired +2, damage -55%.",
+    "craft_source": "Spellbook (drop from Bosses, Chests, Pedestals, or purchasable from the Metal Exchange Merchant) or Magical Sphere (found in dungeons)",
+    "mechanics": "AOE 3x3 (creatures and structures); targets a tile; may apply On Fire",
+    "notes": "Can light trees and other items on fire."
+  },
+  {
+    "id": "summon_fire_servant",
+    "name_en": "Summon Fire Servant",
+    "name_th": null,
+    "description": "Summons a fire minion to assist in battle at the selected location.",
+    "version": "1.2.94",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Spells"
+    ],
+    "updated_at": "2026-07-20",
+    "element": "fire",
+    "mana_cost": null,
+    "cooldown": null,
+    "effect": "Summons a fire minion to assist in battle at the selected location.",
+    "scaling": "Potential Enhancements (unlocked at spell Lv.1/3/5/7, one of four applied at random each time): 12% Taunt chance during attacks; 20% Flame damage Counter chance; Increases Ally Fire resistance by 20; 60% chance, summon to Taunt enemies within 2 tile(s).",
+    "craft_source": "Spellbook (drop from Bosses, Chests, Pedestals, or purchasable from the Metal Exchange Merchant) or Magical Sphere (found in dungeons)",
+    "mechanics": "May apply On Fire; may taunt; targets a tile",
+    "notes": null
+  },
+  {
+    "id": "fire_ball",
+    "name_en": "Fire Ball",
+    "name_th": null,
+    "description": "Inflicts fire damage to enemies nearby the selected location.",
+    "version": "1.2.94",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Spells"
+    ],
+    "updated_at": "2026-07-20",
+    "element": "fire",
+    "mana_cost": null,
+    "cooldown": null,
+    "effect": "Inflicts fire damage to enemies nearby the selected location.",
+    "scaling": "Potential Enhancements (unlocked at spell Lv.1/3/5/7, one of four applied at random each time): Damage +15%; Range +1; Chance to light on fire +30%, Lv. increase +25%; Stun chance +7%.",
+    "craft_source": "Spellbook (drop from Bosses, Chests, Pedestals, or purchasable from the Metal Exchange Merchant) or Magical Sphere (found in dungeons)",
+    "mechanics": "AOE 5x5 (creatures and structures); targets a tile; may apply On Fire",
+    "notes": "Can light trees and other items on fire."
+  },
+  {
+    "id": "frost_blow",
+    "name_en": "Frost Blow",
+    "name_th": null,
+    "description": "Hits the target enemy, inflicting frost damage.",
+    "version": "1.2.94",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Spells"
+    ],
+    "updated_at": "2026-07-20",
+    "element": "frost",
+    "mana_cost": null,
+    "cooldown": null,
+    "effect": "Hits the target enemy, inflicting frost damage.",
+    "scaling": "Potential Enhancements (unlocked at spell Lv.1/3/5/7, one of four applied at random each time): Energy consumption -7%; Slow-down +7%; Frost Magic damage +15% for 50AP; Melee Freeze up to +45%.",
+    "craft_source": "Spellbook (drop from Bosses, Chests, Pedestals, or purchasable from the Metal Exchange Merchant) or Magical Sphere (found in dungeons)",
+    "mechanics": "Single target; may apply Slowed or Frozen; targets creature",
+    "notes": null
+  },
+  {
+    "id": "ice_spear",
+    "name_en": "Ice Spear",
+    "name_th": null,
+    "description": "Penetrates the enemy ahead, inflicting frost damage.",
+    "version": "1.2.94",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Spells"
+    ],
+    "updated_at": "2026-07-20",
+    "element": "frost",
+    "mana_cost": null,
+    "cooldown": null,
+    "effect": "Penetrates the enemy ahead, inflicting frost damage.",
+    "scaling": "Potential Enhancements (unlocked at spell Lv.1/3/5/7, one of four applied at random each time): Damage +10%; 30% damage nearby hit enemy; Knock-back chance +10%; Freeze chance +7%.",
+    "craft_source": "Spellbook (drop from Bosses, Chests, Pedestals, or purchasable from the Metal Exchange Merchant) or Magical Sphere (found in dungeons)",
+    "mechanics": "Multi-target in one direction; may apply Slowed or Frozen; targets creature",
+    "notes": null
+  },
+  {
+    "id": "frost_cyclone",
+    "name_en": "Frost Cyclone",
+    "name_th": null,
+    "description": "Inflicts frost damage to nearby enemies and freezes them.",
+    "version": "1.2.94",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Spells"
+    ],
+    "updated_at": "2026-07-20",
+    "element": "frost",
+    "mana_cost": null,
+    "cooldown": null,
+    "effect": "Inflicts frost damage to nearby enemies and freezes them.",
+    "scaling": "Potential Enhancements (unlocked at spell Lv.1/3/5/7, one of four applied at random each time): Range +1; 30% Freeze duration increase occurrence +10AP; 100% Slow-down chance; Energy consumption -10%.",
+    "craft_source": "Spellbook (drop from Bosses, Chests, Pedestals, or purchasable from the Metal Exchange Merchant) or Magical Sphere (found in dungeons)",
+    "mechanics": "AOE 5x5 (creatures); may apply Slowed or Frozen; no target",
+    "notes": null
+  },
+  {
+    "id": "electroshock",
+    "name_en": "Electroshock",
+    "name_th": null,
+    "description": "Hits the target enemy, inflicting electric damage.",
+    "version": "1.2.94",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Spells"
+    ],
+    "updated_at": "2026-07-20",
+    "element": "electric",
+    "mana_cost": null,
+    "cooldown": null,
+    "effect": "Hits the target enemy, inflicting electric damage.",
+    "scaling": "Potential Enhancements (unlocked at spell Lv.1/3/5/7, one of four applied at random each time): Energy consumption -7%; 5% deflection of electric attacks for 50AP; Chance of firing extra 15%; Stun chance +3%.",
+    "craft_source": "Spellbook (drop from Bosses, Chests, Pedestals, or purchasable from the Metal Exchange Merchant) or Magical Sphere (found in dungeons)",
+    "mechanics": "Single target except if enemies are in water; may apply Stun; targets creature",
+    "notes": null
+  },
+  {
+    "id": "summon_lightning_spear",
+    "name_en": "Summon Lightning Spear",
+    "name_th": null,
+    "description": "A lightning spear is summoned, hitting enemies nearby at random for some time.",
+    "version": "1.2.94",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Spells"
+    ],
+    "updated_at": "2026-07-20",
+    "element": "electric",
+    "mana_cost": null,
+    "cooldown": null,
+    "effect": "A lightning spear is summoned, hitting enemies nearby at random for some time.",
+    "scaling": "Potential Enhancements (unlocked at spell Lv.1/3/5/7, one of four applied at random each time): Summon duration +40AP; Damage +10%; 25% Chain Lightning chance; Summon to attack 2 enemies.",
+    "craft_source": "Spellbook (drop from Bosses, Chests, Pedestals, or purchasable from the Metal Exchange Merchant) or Magical Sphere (found in dungeons)",
+    "mechanics": "Taunt; may apply Stun; targets tile",
+    "notes": null
+  },
+  {
+    "id": "chain_lightning",
+    "name_en": "Chain Lightning",
+    "name_th": null,
+    "description": "Attacks the target enemy and one other nearby with lightning damage.",
+    "version": "1.2.94",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Spells"
+    ],
+    "updated_at": "2026-07-20",
+    "element": "electric",
+    "mana_cost": null,
+    "cooldown": null,
+    "effect": "Attacks the target enemy and one other nearby with lightning damage.",
+    "scaling": "Potential Enhancements (unlocked at spell Lv.1/3/5/7, one of four applied at random each time): Damage +12%; Electric Magic Crit damage +10 for 10AP; Stun chance +3%; 10% additional chain effect.",
+    "craft_source": "Spellbook (drop from Bosses, Chests, Pedestals, or purchasable from the Metal Exchange Merchant) or Magical Sphere (found in dungeons)",
+    "mechanics": "Multi-Target with longer range in water; may apply Stun; targets creature",
+    "notes": null
+  },
+  {
+    "id": "summon_poison_thorn",
+    "name_en": "Summon Poison Thorn",
+    "name_th": null,
+    "description": "Summons poison thorn, immobilizing and inflicting Poison damage on the target enemy.",
+    "version": "1.2.94",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Spells"
+    ],
+    "updated_at": "2026-07-20",
+    "element": "nature",
+    "mana_cost": null,
+    "cooldown": null,
+    "effect": "Summons poison thorn, immobilizing and inflicting Poison damage on the target enemy.",
+    "scaling": "Potential Enhancements (unlocked at spell Lv.1/3/5/7, one of four applied at random each time): Range +1; 10% extra Poison attack after Poisoning effect ends; Energy consumption -7%; Rebinding chance 5%.",
+    "craft_source": "Spellbook (drop from Bosses, Chests, Pedestals, or purchasable from the Metal Exchange Merchant) or Magical Sphere (found in dungeons)",
+    "mechanics": "Single target; will Immobilize (can still attack, but won't move); will apply Poisoned; targets creature",
+    "notes": "MVP spell for the Wizard class due to its higher energy/mana regeneration and lower chance of magic instability."
+  },
+  {
+    "id": "poisonous_weapon",
+    "name_en": "Poisonous Weapon",
+    "name_th": null,
+    "description": "Applies poison to all weapons, inflicts Poison damage with every hit, causing a poisoning effect.",
+    "version": "1.2.94",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Spells"
+    ],
+    "updated_at": "2026-07-20",
+    "element": "nature",
+    "mana_cost": null,
+    "cooldown": null,
+    "effect": "Applies poison to all weapons, inflicts Poison damage with every hit, causing a poisoning effect.",
+    "scaling": "Potential Enhancements (unlocked at spell Lv.1/3/5/7, one of four applied at random each time): Poison damage +10%; Poison chance +20; 15% Poison Cloud; Duration +60AP.",
+    "craft_source": "Spellbook (drop from Bosses, Chests, Pedestals, or purchasable from the Metal Exchange Merchant) or Magical Sphere (found in dungeons)",
+    "mechanics": "Will apply Poison Amplification to self; will apply Poisoned",
+    "notes": "Equivalent of an unlimited supply of Poison Potions. Effect applies to the active weapon, not a specific weapon like the Poison Potion."
+  },
+  {
+    "id": "poison_cloud",
+    "name_en": "Poison Cloud",
+    "name_th": null,
+    "description": "Summons a poison cloud at a selected location, inflicting Poison damage to enemies inside the cloud.",
+    "version": "1.2.94",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Spells"
+    ],
+    "updated_at": "2026-07-20",
+    "element": "nature",
+    "mana_cost": null,
+    "cooldown": null,
+    "effect": "Summons a poison cloud at a selected location, inflicting Poison damage to enemies inside the cloud.",
+    "scaling": "Potential Enhancements (unlocked at spell Lv.1/3/5/7, one of four applied at random each time): Range +1; Duration +20AP; Damage +10%; Poison resistance +60 for 50AP.",
+    "craft_source": "Spellbook (drop from Bosses, Chests, Pedestals, or purchasable from the Metal Exchange Merchant) or Magical Sphere (found in dungeons)",
+    "mechanics": "AOE (creatures and self); may apply Poisoned; targets tile",
+    "notes": "Wiki notes this is of limited use unless heavily invested in poison resistance."
+  },
+  {
+    "id": "dark_missile",
+    "name_en": "Dark Missile",
+    "name_th": null,
+    "description": "Hits the target enemy with dark energy, inflicting dark damage.",
+    "version": "1.2.94",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Spells"
+    ],
+    "updated_at": "2026-07-20",
+    "element": "dark",
+    "mana_cost": null,
+    "cooldown": null,
+    "effect": "Hits the target enemy with dark energy, inflicting dark damage.",
+    "scaling": "Potential Enhancements (unlocked at spell Lv.1/3/5/7, one of four applied at random each time): Damage +10%; 3% Fear chance per debuff; Dark Curse target damage +10%, 1% Instant Death; Dark curse chance +30%.",
+    "craft_source": "Spellbook (drop from Bosses, Chests, Pedestals, or purchasable from the Metal Exchange Merchant) or Magical Sphere (found in dungeons)",
+    "mechanics": "Single target; may apply Cursed; targets creature",
+    "notes": null
+  },
+  {
+    "id": "dark_veil",
+    "name_en": "Dark Veil",
+    "name_th": null,
+    "description": "Hides inside a Dark Veil for a long time, decreases chance to be detected by enemies, and increases surprise attack damage.",
+    "version": "1.2.94",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Spells"
+    ],
+    "updated_at": "2026-07-20",
+    "element": "dark",
+    "mana_cost": null,
+    "cooldown": null,
+    "effect": "Hides inside a Dark Veil for a long time, decreases chance to be detected by enemies, and increases surprise attack damage.",
+    "scaling": "Potential Enhancements (unlocked at spell Lv.1/3/5/7, one of four applied at random each time): 12% chance to add 30% extra dark attack; 40% Fear around casting area; Magic resistance +14; Dark damage +10%.",
+    "craft_source": "Spellbook (drop from Bosses, Chests, Pedestals, or purchasable from the Metal Exchange Merchant) or Magical Sphere (found in dungeons)",
+    "mechanics": "Targets self; removes aggro for adjacent creatures (bosses or otherwise)",
+    "notes": null
+  },
+  {
+    "id": "summon_shadow_servant",
+    "name_en": "Summon Shadow Servant",
+    "name_th": null,
+    "description": "Summons a shadow to assist in battle at the selected location.",
+    "version": "1.2.94",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Spells"
+    ],
+    "updated_at": "2026-07-20",
+    "element": "dark",
+    "mana_cost": null,
+    "cooldown": null,
+    "effect": "Summons a shadow to assist in battle at the selected location.",
+    "scaling": "Potential Enhancements (unlocked at spell Lv.1/3/5/7, one of four applied at random each time): Servant debuff target CRIT damage +24%; Summoner's Dark Curse target CRIT +8; Servant chain attacks +4; Energy consumption -10%.",
+    "craft_source": "Spellbook (drop from Bosses, Chests, Pedestals, or purchasable from the Metal Exchange Merchant) or Magical Sphere (found in dungeons)",
+    "mechanics": "Taunt; may apply Cursed; targets tile",
+    "notes": null
+  },
+  {
+    "id": "light_barrier",
+    "name_en": "Light Barrier",
+    "name_th": null,
+    "description": "Protects oneself with a barrier for some time.",
+    "version": "1.2.94",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Spells"
+    ],
+    "updated_at": "2026-07-20",
+    "element": "light",
+    "mana_cost": null,
+    "cooldown": null,
+    "effect": "Protects oneself with a barrier for some time.",
+    "scaling": "Potential Enhancements (unlocked at spell Lv.1/3/5/7, one of four applied at random each time): Duration +30AP; Divine Magic effect produced by Shield +10%; Recover 65% of remaining Shield stat in HP; Shield increases by 15%.",
+    "craft_source": "Spellbook (drop from Bosses, Chests, Pedestals, or purchasable from the Metal Exchange Merchant) or Magical Sphere (found in dungeons)",
+    "mechanics": "Shield",
+    "notes": "Can usually tank at least three boss hits; considered an MVP spell for survival."
+  },
+  {
+    "id": "light_purification",
+    "name_en": "Light Purification",
+    "name_th": null,
+    "description": "Recovers HP, and removes all debuffs. Removes buffs from the enemy and makes them forget.",
+    "version": "1.2.94",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Spells"
+    ],
+    "updated_at": "2026-07-20",
+    "element": "light",
+    "mana_cost": null,
+    "cooldown": null,
+    "effect": "Recovers HP, and removes all debuffs. Removes buffs from the enemy and makes them forget.",
+    "scaling": "Potential Enhancements (unlocked at spell Lv.1/3/5/7, one of four applied at random each time): Magic Instability decreased; Attack Undead enemies with Recovery * 90% damage; Recover 4% extra HP; Forgetfulness chance +40%, +20AP.",
+    "craft_source": "Spellbook (drop from Bosses, Chests, Pedestals, or purchasable from the Metal Exchange Merchant) or Magical Sphere (found in dungeons)",
+    "mechanics": "Targets self; heals; purifies Cursed, Poisoned, On Fire and other statuses",
+    "notes": "Considered one of the most valuable spells to have."
+  },
+  {
+    "id": "flash_strike",
+    "name_en": "Flash Strike",
+    "name_th": null,
+    "description": "Inflicts light damage and blinds nearby enemies.",
+    "version": "1.2.94",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Spells"
+    ],
+    "updated_at": "2026-07-20",
+    "element": "light",
+    "mana_cost": null,
+    "cooldown": null,
+    "effect": "Inflicts light damage and blinds nearby enemies.",
+    "scaling": "Potential Enhancements (unlocked at spell Lv.1/3/5/7, one of four applied at random each time): Recover 2% HP when killing with Flash Strike; Energy consumption -7%; Chance to Allure 12%; -15 enemy magic resistance for 14AP.",
+    "craft_source": "Spellbook (drop from Bosses, Chests, Pedestals, or purchasable from the Metal Exchange Merchant) or Magical Sphere (found in dungeons)",
+    "mechanics": "Multi-target to creatures within eyesight; may apply Blind for three turns",
+    "notes": "Blind is weaker than in earlier versions but still causes easier bosses to consistently miss. Pairs well with the Spirit Protection Totem."
+  },
+  {
+    "id": "space_distortion",
+    "name_en": "Space Distortion",
+    "name_th": null,
+    "description": "Inflicts damage to enemies nearby the selected location, with a certain chance to push out or teleport the enemies.",
+    "version": "1.2.94",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Spells"
+    ],
+    "updated_at": "2026-07-20",
+    "element": "substance",
+    "mana_cost": null,
+    "cooldown": null,
+    "effect": "Inflicts damage to enemies nearby the selected location, with a certain chance to push out or teleport the enemies.",
+    "scaling": "Potential Enhancements (unlocked at spell Lv.1/3/5/7, one of four applied at random each time): Range +1; Teleport 1-2 tiles within attacking range; 40 enemy Teleportation; 25% CRIT damage.",
+    "craft_source": "Spellbook (drop from Bosses, Chests, Pedestals, or purchasable from the Metal Exchange Merchant) or Magical Sphere (found in dungeons)",
+    "mechanics": "AOE (3x3); may teleport creatures to a random location; targets tile",
+    "notes": "Works best in a fully explored area; may just push back enemies or have no effect."
+  },
+  {
+    "id": "teleport",
+    "name_en": "Teleport",
+    "name_th": null,
+    "description": "Teleports to the selected location.",
+    "version": "1.2.94",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Spells"
+    ],
+    "updated_at": "2026-07-20",
+    "element": "substance",
+    "mana_cost": null,
+    "cooldown": null,
+    "effect": "Teleports to the selected location.",
+    "scaling": "Potential Enhancements (unlocked at spell Lv.1/3/5/7, one of four applied at random each time): Time to Cast 5AP, 2 secondary movement range; EVA chance +20 for 30AP; 20% chance, Aggro -20%; Dimensional Magic energy consumption -20% for 20AP.",
+    "craft_source": "Spellbook (drop from Bosses, Chests, Pedestals, or purchasable from the Metal Exchange Merchant) or Magical Sphere (found in dungeons)",
+    "mechanics": "Teleport to any part of the map visible to you (not dimmed with Fog of War); targets tile",
+    "notes": "A must-have when fighting any version of the Dark Lord; also very useful for the Light Gatekeeper and Confused Wizard fights."
+  },
+  {
+    "id": "space_time_explosion",
+    "name_en": "Space-Time Explosion",
+    "name_th": null,
+    "description": "Summons a space-time sphere ahead, causing an explosion. Time stops within the area nearby the explosion.",
+    "version": "1.2.94",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Spells"
+    ],
+    "updated_at": "2026-07-20",
+    "element": "substance",
+    "mana_cost": null,
+    "cooldown": null,
+    "effect": "Summons a space-time sphere ahead, causing an explosion. Time stops within the area nearby the explosion.",
+    "scaling": "Potential Enhancements (unlocked at spell Lv.1/3/5/7, one of four applied at random each time): Damage +12%; Range +1; 15% chance to stop time for +20 more AP; Dimensional Magic damage +15% for 20AP.",
+    "craft_source": "Spellbook (drop from Bosses, Chests, Pedestals, or purchasable from the Metal Exchange Merchant) or Magical Sphere (found in dungeons)",
+    "mechanics": "AOE (creature and structure); immobilize; targets tile",
+    "notes": "Useful for bosses that spawn helper structures like Dwarf Robot, Qilin, Confused Wizard, etc."
+  }
+]
