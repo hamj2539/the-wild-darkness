@@ -143,5 +143,13 @@
       "A first draft of the monster-image mapping was caught and discarded before being written to disk: roughly 50 entries had been filled in with plausible-looking but unverified URLs (pattern-guessed from other creatures' filenames) instead of URLs actually observed from a wiki page fetch; rebuilt using only the handful of pairs with a verbatim source in this session's browser output",
       "materials.json has no images added: the Crafting Materials wiki page is a plain table with no icons, so covering it would require one page visit per material (80 pages) — deferred rather than attempted at this scope"
     ]
+  },
+  {
+    "version": "v1.0.5",
+    "date": "2026-07-20",
+    "changes": [
+      "Added image_url to all 44 foods.json entries: the Food wiki page's 'Prepared Foods' section embeds an icon per finished dish (same gallery pattern as the other index pages), so all 44 came from one page visit",
+      "3 pairs of Contaminated/non-Contaminated variants (Jerky, Small Jerky, Smoked Sausage) share a single combined icon on the wiki page (e.g. 'Small Jerky / Contaminated Small Jerky'), so both entries were mapped to that same image rather than left unmatched"
+    ]
   }
 ]

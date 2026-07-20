@@ -3564,6 +3564,7 @@ window.WD_DATA = {
       "id": "salad",
       "name_en": "Salad",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/7e/Salad.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -3587,6 +3588,7 @@ window.WD_DATA = {
       "id": "fruit_salad",
       "name_en": "Fruit Salad",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/fc/Fruit_salad.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -3610,6 +3612,7 @@ window.WD_DATA = {
       "id": "mushroom_salad",
       "name_en": "Mushroom Salad",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/07/Mushroom_salad.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -3633,6 +3636,7 @@ window.WD_DATA = {
       "id": "tofu_salad",
       "name_en": "Tofu Salad",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/1c/Tofu_Salad.jpg",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -3656,6 +3660,7 @@ window.WD_DATA = {
       "id": "porridge",
       "name_en": "Porridge",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/5d/Porridge.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -3679,6 +3684,7 @@ window.WD_DATA = {
       "id": "meat_stew",
       "name_en": "Meat Stew",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/ec/Meat_Stew.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -3704,6 +3710,7 @@ window.WD_DATA = {
       "id": "vegetable_stew",
       "name_en": "Vegetable Stew",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b6/Vegetable_Stew.jpg",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -3729,6 +3736,7 @@ window.WD_DATA = {
       "id": "fish_stew",
       "name_en": "Fish Stew",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/cc/Fish_Stew.jpg",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -3753,6 +3761,7 @@ window.WD_DATA = {
       "id": "apple_pie",
       "name_en": "Apple Pie",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/26/Apple_pie.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -3776,6 +3785,7 @@ window.WD_DATA = {
       "id": "berry_pie",
       "name_en": "Berry Pie",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/f5/Berry_Pie_%282%29.jpg",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -3799,6 +3809,7 @@ window.WD_DATA = {
       "id": "pumpkin_pie",
       "name_en": "Pumpkin Pie",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/14/Pumpkin_Pie.jpg",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -3822,6 +3833,7 @@ window.WD_DATA = {
       "id": "pizza",
       "name_en": "Pizza",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/f4/Pizza.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -3848,6 +3860,7 @@ window.WD_DATA = {
       "id": "sandwich",
       "name_en": "Sandwich",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/ff/Sandwich.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -3872,6 +3885,7 @@ window.WD_DATA = {
       "id": "hamburger",
       "name_en": "Hamburger",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/08/Hamburger_%28121x121%29.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -3897,6 +3911,7 @@ window.WD_DATA = {
       "id": "sashimi",
       "name_en": "Sashimi",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/21/Sashimi.jpg",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -3920,6 +3935,7 @@ window.WD_DATA = {
       "id": "meat_sashimi",
       "name_en": "Meat Sashimi",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/f8/Meat_Sashimi.jpg",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -3943,6 +3959,7 @@ window.WD_DATA = {
       "id": "ice_cream",
       "name_en": "Ice Cream",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/22/Ice_cream.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -3967,6 +3984,7 @@ window.WD_DATA = {
       "id": "fried_potato",
       "name_en": "Fried Potato",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e6/Fried_Potato.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -3990,6 +4008,7 @@ window.WD_DATA = {
       "id": "fried_meat",
       "name_en": "Fried Meat",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/1/12/Fried_Meat.jpg",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -4013,6 +4032,7 @@ window.WD_DATA = {
       "id": "fried_fish",
       "name_en": "Fried Fish",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/2b/Fried_Fish.jpg",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -4036,6 +4056,7 @@ window.WD_DATA = {
       "id": "fried_pumpkin",
       "name_en": "Fried Pumpkin",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/8e/Fried_Pumpkin.jpg",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -4059,6 +4080,7 @@ window.WD_DATA = {
       "id": "bulgogi",
       "name_en": "Bulgogi",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/4f/Bulgogi.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -4083,6 +4105,7 @@ window.WD_DATA = {
       "id": "caterpillar_skewer",
       "name_en": "Caterpillar Skewer",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/fe/Caterpillar_Skewer.jpg",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -4106,6 +4129,7 @@ window.WD_DATA = {
       "id": "steak",
       "name_en": "Steak",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/54/Steak.jpg",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -4130,6 +4154,7 @@ window.WD_DATA = {
       "id": "egg_roll",
       "name_en": "Egg Roll",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a1/Egg_Roll.jpg",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -4154,6 +4179,7 @@ window.WD_DATA = {
       "id": "small_jerky",
       "name_en": "Small Jerky",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/20/Small_Jerky.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -4176,6 +4202,7 @@ window.WD_DATA = {
       "id": "contaminated_small_jerky",
       "name_en": "Contaminated Small Jerky",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/20/Small_Jerky.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -4198,6 +4225,7 @@ window.WD_DATA = {
       "id": "jerky",
       "name_en": "Jerky",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/68/Jerky.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -4220,6 +4248,7 @@ window.WD_DATA = {
       "id": "contaminated_jerky",
       "name_en": "Contaminated Jerky",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/68/Jerky.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -4242,6 +4271,7 @@ window.WD_DATA = {
       "id": "small_dried_fish",
       "name_en": "Small Dried Fish",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e3/Small_Dried_Fish.jpg",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -4264,6 +4294,7 @@ window.WD_DATA = {
       "id": "dried_fish",
       "name_en": "Dried Fish",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/53/Dried_Fish.jpg",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -4286,6 +4317,7 @@ window.WD_DATA = {
       "id": "smoked_sausage",
       "name_en": "Smoked Sausage",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b6/Smoked_Sausage.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -4310,6 +4342,7 @@ window.WD_DATA = {
       "id": "contaminated_smoked_sausage",
       "name_en": "Contaminated Smoked Sausage",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/b/b6/Smoked_Sausage.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -4334,6 +4367,7 @@ window.WD_DATA = {
       "id": "ripe_kimchi",
       "name_en": "Ripe Kimchi",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/d/d9/Ripe_kimchi.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -4356,6 +4390,7 @@ window.WD_DATA = {
       "id": "apple_juice",
       "name_en": "Apple Juice",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/26/Apple_Juice.jpg",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -4379,6 +4414,7 @@ window.WD_DATA = {
       "id": "berry_juice",
       "name_en": "Berry Juice",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/0a/Berry_Juice.jpg",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -4402,6 +4438,7 @@ window.WD_DATA = {
       "id": "carrot_juice",
       "name_en": "Carrot Juice",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/80/Carrot_Juice.jpg",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -4425,6 +4462,7 @@ window.WD_DATA = {
       "id": "kings_berry_juice",
       "name_en": "King's Berry Juice",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/68/King%27s_Berry_Juice.jpg",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -4448,6 +4486,7 @@ window.WD_DATA = {
       "id": "tomato_juice",
       "name_en": "Tomato Juice",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/e/e2/Tomato_Juice.jpg",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -4471,6 +4510,7 @@ window.WD_DATA = {
       "id": "ginseng_tea",
       "name_en": "Ginseng Tea",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c9/Ginseng_Tea.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -4496,6 +4536,7 @@ window.WD_DATA = {
       "id": "honey_tea",
       "name_en": "Honey Tea",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/0e/Honey_tea.png",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -4519,6 +4560,7 @@ window.WD_DATA = {
       "id": "lavender_tea",
       "name_en": "Lavender Tea",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/41/Lavender_Tea.jpg",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -4542,6 +4584,7 @@ window.WD_DATA = {
       "id": "licorice_tea",
       "name_en": "Licorice Tea",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/f2/Licorice_Tea_.jpg",
       "description": null,
       "version": "1.2.74",
       "source": [
@@ -4565,6 +4608,7 @@ window.WD_DATA = {
       "id": "lingzhi_tea",
       "name_en": "Lingzhi Tea",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/6/6e/Lingzhi_Tea_.jpg",
       "description": null,
       "version": "1.2.74",
       "source": [
