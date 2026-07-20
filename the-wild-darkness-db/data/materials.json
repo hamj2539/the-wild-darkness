@@ -1,1 +1,1202 @@
-[]
+[
+  {
+    "id": "alcohol",
+    "name_en": "Alcohol",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "obtained_from": null,
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "apple_branch",
+    "name_en": "Apple Branch",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "obtained_from": "Chopping Apple Tree or Exploring",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "basilisk_leather",
+    "name_en": "Basilisk Leather",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Special Crafting Material",
+    "obtained_from": "Hunting or Exploring",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "bear_bone",
+    "name_en": "Bear Bone",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Special Crafting Material",
+    "obtained_from": "Hunting or Exploring",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "bear_leather",
+    "name_en": "Bear Leather",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Special Crafting Material",
+    "obtained_from": "Hunting or Exploring",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "beasts_claws",
+    "name_en": "Beast's Claws",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Special Crafting Material",
+    "obtained_from": "Hunting or Exploring",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "beasts_grass",
+    "name_en": "Beast's Grass",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "obtained_from": "Harvesting or farming",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "black_cast_iron_bar",
+    "name_en": "Black Cast Iron Bar",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Processed Materials",
+    "obtained_from": "Craft at Wind Foundry",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "boar_bone",
+    "name_en": "Boar Bone",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Special Crafting Material",
+    "obtained_from": "Hunting or Exploring",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "bone_shard",
+    "name_en": "Bone Shard",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Special Crafting Materials",
+    "obtained_from": "Hunting Skeletons or Exploring",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "branch",
+    "name_en": "Branch",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "obtained_from": "Chopping Trees or using Tree Stump",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "brick",
+    "name_en": "Brick",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Processed Materials",
+    "obtained_from": "Craft at Kiln",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "broken_robot",
+    "name_en": "Broken Robot",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Special Crafting Material",
+    "obtained_from": "Hunting Living Machine or exploring",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "bush",
+    "name_en": "Bush",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "obtained_from": "Cutting bushes",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "champions_broken_sword",
+    "name_en": "Champion's Broken Sword",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Special Crafting Material",
+    "obtained_from": "Hunting or Exploring",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "charcoal",
+    "name_en": "Charcoal",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Material",
+    "obtained_from": "Craft at Kiln, Chopping burned trees",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "clay",
+    "name_en": "Clay",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "obtained_from": "Digging Clay Pile",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "cobweb_thread",
+    "name_en": "Cobweb Thread",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Processed Materials",
+    "obtained_from": "Craft at Weaver",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "contaminated_blood",
+    "name_en": "Contaminated Blood",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Special Crafting Material",
+    "obtained_from": "Hunting or Exploring",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "cow_horn",
+    "name_en": "Cow Horn",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Special Crafting Material",
+    "obtained_from": "Hunting Cow Head Monsters or exploring",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "dark_element",
+    "name_en": "Dark Element",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "obtained_from": "Mining the Black Boulder",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "dark_knight_crest",
+    "name_en": "Dark Knight Crest",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Special Crafting Material",
+    "obtained_from": "Hunting Dark Army and variants or exploring",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "dark_soul_shard",
+    "name_en": "Dark Soul Shard",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Special Crafting Material",
+    "obtained_from": "Hunting or Exploring",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "demon_horn",
+    "name_en": "Demon Horn",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Special Crafting Material",
+    "obtained_from": "Hunting Demons or exploring",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "earth_element",
+    "name_en": "Earth Element",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "obtained_from": "Mining Silver Boulder or hunting Mineral Predator",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "earth_steel_bar",
+    "name_en": "Earth Steel Bar",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Processed Materials",
+    "obtained_from": "Craft at Wind Foundry",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "executioners_blade",
+    "name_en": "Executioner's Blade",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Special Crafting Material",
+    "obtained_from": "Hunting Bladed Executioner or The Invincible or exploring",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "feather",
+    "name_en": "Feather",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Special Crafting Material",
+    "obtained_from": "Hunting or exploring",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "fish_fin_fragment",
+    "name_en": "Fish Fin Fragment",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Special Crafting Material",
+    "obtained_from": "Hunting Water Lizard and Water Rascal or exploring",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "fire_herb",
+    "name_en": "Fire Herb",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Special Crafting Material",
+    "obtained_from": "Harvesting or farming",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "flint",
+    "name_en": "Flint",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "obtained_from": "Gathering, mining or looting Mineral Predator",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "fur",
+    "name_en": "Fur",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "obtained_from": "Hunting beasts or Exploring",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "ghost_mushroom",
+    "name_en": "Ghost Mushroom",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "obtained_from": "Harvesting or farming",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "gold_bar",
+    "name_en": "Gold Bar",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Processed Materials",
+    "obtained_from": "Craft at Foundry",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "gold_ore",
+    "name_en": "Gold Ore",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "obtained_from": "Mining Gold Mine or looting Mineral Predator",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "golem_heart",
+    "name_en": "Golem Heart",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Special Crafting Material",
+    "obtained_from": "Hunting Golems or Exploring",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "hemp",
+    "name_en": "Hemp",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "obtained_from": "Cutting bushes",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "hide",
+    "name_en": "Hide",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "obtained_from": "Hunting beasts or exploring",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "icecap",
+    "name_en": "Icecap",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "obtained_from": "Harvesting or farming",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "iron_bar",
+    "name_en": "Iron Bar",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Processed Materials",
+    "obtained_from": "Craft at Foundry",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "leather",
+    "name_en": "Leather",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Processed Materials",
+    "obtained_from": "Craft at Tanning Bench",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "leather_strap",
+    "name_en": "Leather Strap",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Processed Materials",
+    "obtained_from": "Craft at Work Bench",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "linen",
+    "name_en": "Linen",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Processed Materials",
+    "obtained_from": "Craft at Weaver",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "log",
+    "name_en": "Log",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "obtained_from": "Chopping Trees",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "mandrake",
+    "name_en": "Mandrake",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "obtained_from": "Harvesting or farming",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "machinery",
+    "name_en": "Machinery",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "obtained_from": "Collecting from Broken Machine",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "mana_crystal",
+    "name_en": "Mana Crystal",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "obtained_from": "Mining Mana Lump or Crafting at Alchemy EQPT",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "mana_mote",
+    "name_en": "Mana Mote",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "obtained_from": "Gathering or Mining Mana Lump or Crafting at Alchemy EQPT",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "mercury",
+    "name_en": "Mercury",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Processed Materials",
+    "obtained_from": "Craft at Foundry",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "mercury_ore",
+    "name_en": "Mercury Ore",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "obtained_from": "Mining",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "monster_bird_beak",
+    "name_en": "Monster Bird Beak",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Special Crafting Material",
+    "obtained_from": "Hunting Monster Bird",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "moonlight_dew",
+    "name_en": "Moonlight Dew",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Special Crafting Material",
+    "obtained_from": "Cutting Bushes",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "mountain_goat_horn",
+    "name_en": "Mountain Goat Horn",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "obtained_from": "Hunting Mountain Goat",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "mythril_bar",
+    "name_en": "Mythril Bar",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Processed Materials",
+    "obtained_from": "Craft at Wind Foundry",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "mythril_ore",
+    "name_en": "Mythril Ore",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "obtained_from": "Mining Mythril Mine",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "oak_branch",
+    "name_en": "Oak Branch",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "obtained_from": "Cutting Oak Tree",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "old_branch",
+    "name_en": "Old Branch",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "obtained_from": "Cutting Mysterious Old Tree",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "pixie_dust",
+    "name_en": "Pixie Dust",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Special Crafting Material",
+    "obtained_from": "Logging or hunting or exploring",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "platinum_bar",
+    "name_en": "Platinum Bar",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Processed Materials",
+    "obtained_from": "Craft at Wind Foundry",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "platinum_ore",
+    "name_en": "Platinum Ore",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "obtained_from": "Mining Silver Boulder and Silver Mine",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "reapers_blade",
+    "name_en": "Reaper's Blade",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Special Crafting Material",
+    "obtained_from": "Hunting Reaper variants or exploring",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "rock",
+    "name_en": "Rock",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "obtained_from": "Mining Boulders",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "rock_monster_debris",
+    "name_en": "Rock Monster Debris",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Special Crafting Material",
+    "obtained_from": "Hunting Rock Monsters or Exploring",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "rope",
+    "name_en": "Rope",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Processed Materials",
+    "obtained_from": "Craft at Work Bench",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "silver_bar",
+    "name_en": "Silver Bar",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Processed Materials",
+    "obtained_from": "Craft at Foundry",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "silver_ore",
+    "name_en": "Silver Ore",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "obtained_from": "Mining Silver Mine",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "soldiers_broken_sword",
+    "name_en": "Soldier's Broken Sword",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Special Crafting Material",
+    "obtained_from": "Hunting or Exploring",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "snake_fang",
+    "name_en": "Snake Fang",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Special Crafting Material",
+    "obtained_from": "Hunting Snake or exploring",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "snake_leather",
+    "name_en": "Snake Leather",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Special Crafting Material",
+    "obtained_from": "Hunting Snake or exploring",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "spider_cocoon",
+    "name_en": "Spider Cocoon",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "obtained_from": "Gathering Spider Nest or Cutting Bushes (rare)",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "steel_bar",
+    "name_en": "Steel Bar",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Processed Materials",
+    "obtained_from": "Craft at Wind Foundry",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "steel_ore",
+    "name_en": "Steel Ore",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "obtained_from": "Mining the Iron Mine",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "stone",
+    "name_en": "Stone",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Processed Materials",
+    "obtained_from": "Craft at any Work Bench",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "strange_symbol_map_fragment",
+    "name_en": "Strange Symbol Map Fragment",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "obtained_from": "Hunting or trading with Ogres or trading at Dungeon Owner",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "sulfur",
+    "name_en": "Sulfur",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "obtained_from": "Mining",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "tough_hide",
+    "name_en": "Tough Hide",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "obtained_from": "Hunting beasts or exploring",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "tough_leather",
+    "name_en": "Tough Leather",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Processed Materials",
+    "obtained_from": "Craft at Tanning Bench",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "treant_sap",
+    "name_en": "Treant Sap",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Special Crafting Material",
+    "obtained_from": "Logging or exploring",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "wolf_tooth",
+    "name_en": "Wolf Tooth",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "Special Crafting Material",
+    "obtained_from": "Hunting Wolf or exploring",
+    "used_in": null,
+    "notes": null
+  },
+  {
+    "id": "wool",
+    "name_en": "Wool",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Crafting_Materials"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "obtained_from": "Hunting beasts or exploring",
+    "used_in": null,
+    "notes": null
+  }
+]

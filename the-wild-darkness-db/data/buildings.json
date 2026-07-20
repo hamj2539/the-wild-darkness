@@ -1,1 +1,3492 @@
-[]
+[
+  {
+    "id": "abundant_treasure_chest",
+    "name_en": "Abundant Treasure Chest",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "single_use",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "abyss_of_dreams_machine",
+    "name_en": "Abyss of Dreams' machine",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "alarm_trap",
+    "name_en": "Alarm Trap",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "single_use",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "alchemists_pot",
+    "name_en": "Alchemist's Pot",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "alchemy_eqpt",
+    "name_en": "Alchemy EQPT",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "altar_of_god",
+    "name_en": "Altar of God",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "ancient_gate",
+    "name_en": "Ancient Gate",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "navigation",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "ancient_mythril_forge",
+    "name_en": "Ancient Mythril Forge",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "repairable",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "apple_tree",
+    "name_en": "Apple Tree",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "respawning",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "apprentices_desk",
+    "name_en": "Apprentice's Desk",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "archwizards_desk",
+    "name_en": "Archwizard's Desk",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "armor_bench_lv1",
+    "name_en": "Armor Bench LV1",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "armor_bench_lv2",
+    "name_en": "Armor Bench LV2",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "armor_bench_lv3",
+    "name_en": "Armor Bench LV3",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "armor_bench_lv4",
+    "name_en": "Armor Bench LV4",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "armor_bench_lv5",
+    "name_en": "Armor Bench LV5",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "artisans_forge",
+    "name_en": "Artisan's Forge",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "artisans_workshop",
+    "name_en": "Artisan's Workshop",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "auto_repair_exhibit",
+    "name_en": "Auto Repair Exhibit",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "barrel",
+    "name_en": "Barrel",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "barricade",
+    "name_en": "Barricade",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "basket",
+    "name_en": "Basket",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "bathroom",
+    "name_en": "Bathroom",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "battle_scarecrow",
+    "name_en": "Battle Scarecrow",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "bear_trap",
+    "name_en": "Bear Trap",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "single_use",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "beehive",
+    "name_en": "Beehive",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "reloading",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "beehive_structure",
+    "name_en": "Beehive (Structure)",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "reloading",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "big_grave",
+    "name_en": "Big Grave",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "black_boulder",
+    "name_en": "Black Boulder",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "single_use",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "black_magical_anvil",
+    "name_en": "Black Magical Anvil",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "boulder",
+    "name_en": "Boulder",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "single_use",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "boulder_blocking_a_passage",
+    "name_en": "Boulder blocking a passage",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "single_use",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "broken_ancient_mythril_forge",
+    "name_en": "Broken Ancient Mythril Forge",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "repairable",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "broken_machine",
+    "name_en": "Broken Machine",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "single_use",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "burnt_tree",
+    "name_en": "Burnt Tree",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "respawning",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "bush_plant",
+    "name_en": "Bush (plant)",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "respawning",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "campfire",
+    "name_en": "Campfire",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "canopy",
+    "name_en": "Canopy",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "champions_spirit_statue",
+    "name_en": "Champion's Spirit Statue",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "reloading",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "cheese_ripener",
+    "name_en": "Cheese Ripener",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "chest",
+    "name_en": "Chest",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "single_use",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "clay_pile",
+    "name_en": "Clay Pile",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "single_use",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "cleansing_fountain",
+    "name_en": "Cleansing Fountain",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "single_use",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "cliff",
+    "name_en": "Cliff",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "coffin",
+    "name_en": "Coffin",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "single_use",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "cooking_oven",
+    "name_en": "Cooking Oven",
+    "name_th": null,
+    "description": "You can cook various food using vegetables, meat and others. Once lit (1 Log), cook 9 food items at a time and create cuisine recipes.",
+    "version": "1.2.94",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures",
+      "https://the-wild-darkness.fandom.com/wiki/Cooking_Oven"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": [
+      "4 Stone",
+      "2 Log",
+      "2 Branch",
+      "1 Iron Bar"
+    ],
+    "tools_required": [
+      "1 Log"
+    ],
+    "required_technology": [
+      "Storage Pot",
+      "Fire Pit",
+      "Ruins of Light II"
+    ],
+    "unlocked_technology": [
+      "Smoker",
+      "Indoor Oven",
+      "Fishing Trap",
+      "Fermented Jar",
+      "Cooking Pot"
+    ],
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "cooking_pot_instl",
+    "name_en": "Cooking Pot (Instl)",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "cot",
+    "name_en": "Cot",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "crafting",
+    "name_en": "Crafting",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "critter_hole",
+    "name_en": "Critter Hole",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "reloading",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "crumbled_stones",
+    "name_en": "Crumbled Stones",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "cursed_tree_roots",
+    "name_en": "Cursed Tree Roots",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "respawning",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "deep_well",
+    "name_en": "Deep Well",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "single_use",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "demon_statue",
+    "name_en": "Demon Statue",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "single_use",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "distorted_space",
+    "name_en": "Distorted Space",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "navigation",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "dream_chest",
+    "name_en": "Dream Chest",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "single_use",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "dream_magic",
+    "name_en": "Dream Magic",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "dream_magic_specialist",
+    "name_en": "Dream Magic Specialist",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "dream_treasure_chest",
+    "name_en": "Dream Treasure Chest",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "single_use",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "dreaming_statue",
+    "name_en": "Dreaming Statue",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "dried_dirt_pile",
+    "name_en": "Dried Dirt Pile",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "respawning",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "egg_incubator",
+    "name_en": "Egg Incubator",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "explosive_trap",
+    "name_en": "Explosive Trap",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "single_use",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "fantastic_equipment",
+    "name_en": "Fantastic Equipment",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "fence",
+    "name_en": "Fence",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "fence_door",
+    "name_en": "Fence Door",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "fermented_jar",
+    "name_en": "Fermented Jar",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "fire_pit",
+    "name_en": "Fire Pit",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "fish_trap",
+    "name_en": "Fish Trap",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "single_use",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "fishing_trap",
+    "name_en": "Fishing Trap",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "single_use",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "flame_trap",
+    "name_en": "Flame Trap",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "single_use",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "foundry",
+    "name_en": "Foundry",
+    "name_th": null,
+    "description": "Melt minerals to craft various ingots: 1 Iron Bar (3 Steel Ore + 1 Log, 120 AP), 1 Silver Bar (3 Silver Ore + 1 Log, 120 AP), 1 Gold Bar (3 Gold Ore + 1 Log, 120 AP), 1 Mercury (2 Mercury Ore, 120 AP). Can be upgraded to Wind Foundry.",
+    "version": "1.2.94",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures",
+      "https://the-wild-darkness.fandom.com/wiki/Foundry"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": [
+      "5 Rock",
+      "3 Log",
+      "3 Branch"
+    ],
+    "tools_required": null,
+    "required_technology": [
+      "Fire Pit",
+      "Ruins of Light I"
+    ],
+    "unlocked_technology": [
+      "Wind Foundry",
+      "Chain Mail",
+      "Brass Knuckles",
+      "Short Sword",
+      "Kiln",
+      "Greatsword",
+      "Lumberjack Axe",
+      "Work Dagger"
+    ],
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "fountain",
+    "name_en": "Fountain",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "single_use",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "fountain_of_health",
+    "name_en": "Fountain of Health",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "single_use",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "garden",
+    "name_en": "Garden",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "gold_mine",
+    "name_en": "Gold Mine",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "single_use",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "groundwater_pump",
+    "name_en": "Groundwater Pump",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "grudging_grip",
+    "name_en": "Grudging Grip",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "hall_of_battles",
+    "name_en": "Hall of Battles",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "hammock",
+    "name_en": "Hammock",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "heavy_door",
+    "name_en": "Heavy Door",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "human_cannon",
+    "name_en": "Human Cannon",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "ice_chunk",
+    "name_en": "Ice Chunk",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "respawning",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "indoor_oil_lamp",
+    "name_en": "Indoor Oil Lamp",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "indoor_oven",
+    "name_en": "Indoor Oven",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "iron_mine",
+    "name_en": "Iron Mine",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "single_use",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "jerky_dryer",
+    "name_en": "Jerky Dryer",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "juicer",
+    "name_en": "Juicer",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "kiln",
+    "name_en": "Kiln",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "leather_hut",
+    "name_en": "Leather Hut",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "light_gatekeeper_statue",
+    "name_en": "Light Gatekeeper Statue",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "lighthouse_in_the_firmament",
+    "name_en": "Lighthouse in the Firmament",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "navigation",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "lightning_rod",
+    "name_en": "Lightning Rod",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "living_magma",
+    "name_en": "Living Magma",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "locked_door",
+    "name_en": "Locked Door",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "reusable",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "magic_anvil",
+    "name_en": "Magic Anvil",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "magic_eqpt_bench",
+    "name_en": "Magic EQPT Bench",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "magic_torch",
+    "name_en": "Magic Torch",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "magical_sphere",
+    "name_en": "Magical Sphere",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "mana_lump",
+    "name_en": "Mana Lump",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "respawning",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "mannequin",
+    "name_en": "Mannequin",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "meditation_chair",
+    "name_en": "Meditation Chair",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "meditation_study",
+    "name_en": "Meditation Study",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "mine_elevator",
+    "name_en": "Mine Elevator",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "repairable",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "mirror_of_knowledge",
+    "name_en": "Mirror of Knowledge",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "mound_of_fertilizer",
+    "name_en": "Mound of Fertilizer",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "mountain_goat_pen",
+    "name_en": "Mountain Goat Pen",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "mysterious_megalith",
+    "name_en": "Mysterious Megalith",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "navigation",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "mysterious_old_tree",
+    "name_en": "Mysterious Old Tree",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "respawning",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "mythril_mine",
+    "name_en": "Mythril Mine",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "single_use",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "netherworlds_bush",
+    "name_en": "Netherworld's Bush",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "respawning",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "oak_tree",
+    "name_en": "Oak Tree",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "respawning",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "overload_device",
+    "name_en": "Overload Device",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "pedestal",
+    "name_en": "Pedestal",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "single_use",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "pet_crate",
+    "name_en": "Pet Crate",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "phantom_chest",
+    "name_en": "Phantom Chest",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "single_use",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "pile_of_soil",
+    "name_en": "Pile of Soil",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "single_use",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "place_where_dim_lighthouse_light_shines",
+    "name_en": "Place Where Dim Lighthouse Light Shines",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "poison_trap",
+    "name_en": "Poison Trap",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "single_use",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "portal_exit",
+    "name_en": "Portal Exit",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "portal_of_adversity",
+    "name_en": "Portal of Adversity",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "portal_of_destiny",
+    "name_en": "Portal of Destiny",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "power_controller",
+    "name_en": "Power Controller",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "pumpkin_scarecrow",
+    "name_en": "Pumpkin Scarecrow",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "raft",
+    "name_en": "Raft",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "refrigerated_pot",
+    "name_en": "Refrigerated Pot",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "rock_with_crevice",
+    "name_en": "Rock with Crevice",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "room_of_battle_knowledge",
+    "name_en": "Room of Battle Knowledge",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "ruins_of_light",
+    "name_en": "Ruins of Light",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "repairable",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "safe",
+    "name_en": "Safe",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "safe_of_magic",
+    "name_en": "Safe of Magic",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "salt_chunk",
+    "name_en": "Salt Chunk",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "seal_trap",
+    "name_en": "Seal Trap",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "single_use",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "shack",
+    "name_en": "Shack",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "shattered_statue",
+    "name_en": "Shattered Statue",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "silver_boulder",
+    "name_en": "Silver Boulder",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "single_use",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "silver_mine",
+    "name_en": "Silver Mine",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "single_use",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "simple_tent_instl",
+    "name_en": "Simple Tent (Instl)",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "skeleton_structure",
+    "name_en": "Skeleton (structure)",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "small_fountain_of_health",
+    "name_en": "Small Fountain of Health",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "single_use",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "small_grave",
+    "name_en": "Small Grave",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "smoker",
+    "name_en": "Smoker",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "soldiers_spirit_statue",
+    "name_en": "Soldier's Spirit Statue",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "reloading",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "space_time_sphere",
+    "name_en": "Space-Time Sphere",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "spacetime_rift",
+    "name_en": "Spacetime Rift",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "spider_nest",
+    "name_en": "Spider Nest",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "reloading",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "spike_trap",
+    "name_en": "Spike Trap",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "single_use",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "steel_door",
+    "name_en": "Steel Door",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "reusable",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "stone_road",
+    "name_en": "Stone Road",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "stone_with_writing",
+    "name_en": "Stone with Writing",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "reusable",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "storage",
+    "name_en": "Storage",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "storage_pot",
+    "name_en": "Storage Pot",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "strange_dirt",
+    "name_en": "Strange Dirt",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "strange_hole",
+    "name_en": "Strange Hole",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "navigation",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "strange_skull",
+    "name_en": "Strange Skull",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "straw_hut",
+    "name_en": "Straw Hut",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "straw_pile_bed",
+    "name_en": "Straw Pile Bed",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "strong_fence",
+    "name_en": "Strong Fence",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "strong_fence_door",
+    "name_en": "Strong Fence Door",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "sturdy_box",
+    "name_en": "Sturdy Box",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "sturdy_rock",
+    "name_en": "Sturdy Rock",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "switch",
+    "name_en": "Switch",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "table",
+    "name_en": "Table",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "tanning_bench",
+    "name_en": "Tanning Bench",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "taunting_scarecrow",
+    "name_en": "Taunting Scarecrow",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "teleport_trap",
+    "name_en": "Teleport Trap",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "single_use",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "tombstone",
+    "name_en": "Tombstone",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "single_use",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "traces_of_oblivion",
+    "name_en": "Traces of Oblivion",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "repairable",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "traces_of_scattered_oblivion",
+    "name_en": "Traces of Scattered Oblivion",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "repairable",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "trap_door",
+    "name_en": "Trap Door",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "single_use",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "treasure_chest",
+    "name_en": "Treasure Chest",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "single_use",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "tree",
+    "name_en": "Tree",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "respawning",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "tree_stump",
+    "name_en": "Tree Stump",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "respawning",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "vase",
+    "name_en": "Vase",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "single_use",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "very_sturdy_rock",
+    "name_en": "Very Sturdy Rock",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "water_purifier",
+    "name_en": "Water Purifier",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "water_source",
+    "name_en": "Water Source",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "reusable",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "weapon_bench_lv1",
+    "name_en": "Weapon Bench LV1",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "weapon_bench_lv2",
+    "name_en": "Weapon Bench LV2",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "weapon_bench_lv3",
+    "name_en": "Weapon Bench LV3",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "weapon_bench_lv4",
+    "name_en": "Weapon Bench LV4",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "weapon_bench_lv5",
+    "name_en": "Weapon Bench LV5",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "weaver_lv1",
+    "name_en": "Weaver LV1",
+    "name_th": null,
+    "description": "Craft Linen (3 Hemp, 60 AP) and Cobweb Thread (2 Spider Cocoon, 60 AP). Stand adjacent to craft woven armor such as hats, clothes and cloaks. Can be upgraded to Weaver LV2.",
+    "version": "1.2.94",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures",
+      "https://the-wild-darkness.fandom.com/wiki/Weaver_LV1"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": [
+      "2 Log",
+      "2 Rope",
+      "3 Branch"
+    ],
+    "tools_required": null,
+    "required_technology": [
+      "Work Bench LV2",
+      "Ruins of Light I"
+    ],
+    "unlocked_technology": [
+      "Simple Tent",
+      "Short Bow",
+      "Cloth Armor",
+      "Weaver LV2",
+      "Snake Leather Clothes",
+      "Cobweb Thread",
+      "Repair Kit for Cloth, Leather",
+      "Linen"
+    ],
+    "unlock": null,
+    "notes": null
+  },
+  {
+    "id": "weaver_lv2",
+    "name_en": "Weaver LV2",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "wild_spring_water",
+    "name_en": "Wild Spring Water",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": "reloading",
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "wind_foundry",
+    "name_en": "Wind Foundry",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "wooden_box",
+    "name_en": "Wooden Box",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "work_bench_lv1",
+    "name_en": "Work Bench LV1",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "work_bench_lv2",
+    "name_en": "Work Bench LV2",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "work_bench_lv3",
+    "name_en": "Work Bench LV3",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  },
+  {
+    "id": "work_bench_lv4",
+    "name_en": "Work Bench LV4",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Structures"
+    ],
+    "updated_at": "2026-07-20",
+    "category": null,
+    "craft_recipe": null,
+    "tools_required": null,
+    "required_technology": null,
+    "unlocked_technology": null,
+    "unlock": null,
+    "notes": "Only confirmed as an existing structure via the Structures category index; construction cost/requirements not yet individually verified from this structure's own wiki page."
+  }
+]

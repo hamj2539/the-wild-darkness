@@ -57,5 +57,16 @@
       "Flagged a data discrepancy on Bone Necklace: the Armor index page labels it 'uncraftable' but its own wiki page shows an actual craft recipe and Epic Blueprint variation — left as-is with a notes flag rather than silently resolved",
       "The remaining items in both files have only index-page catalog data (name/tier/craft category) confirmed; per-item stats require visiting each item's own wiki page and are flagged in notes pending that follow-up"
     ]
+  },
+  {
+    "version": "v0.7",
+    "date": "2026-07-20",
+    "changes": [
+      "Populated data/materials.json with all 80 crafting materials (category + how each is obtained), sourced from the official Fandom wiki's Crafting Materials page table",
+      "Populated data/buildings.json with the full 191-structure index from the wiki's Structures category page (matches the wiki's own stated count of 191)",
+      "Assigned a lifecycle category (respawning/reloading/reusable/single_use/repairable/navigation) to structures explicitly named in the wiki's own category sub-lists; left null for the rest rather than guessing which are 'Crafted' by elimination",
+      "Attached fully verified construction details (blueprint cost, required/unlocked technology, craft outputs) for 3 sample crafting buildings (Cooking Oven, Foundry, Weaver LV1), cross-checked against each structure's own wiki page",
+      "The Building schema is not defined in the v1.0 spec; buildings.json extends the common schema with category/craft_recipe/tools_required/required_technology/unlocked_technology fields pending a dedicated schema"
+    ]
   }
 ]
