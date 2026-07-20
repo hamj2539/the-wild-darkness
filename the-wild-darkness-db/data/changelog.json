@@ -1,0 +1,11 @@
+[
+  {
+    "version": "v0.1",
+    "date": "2026-07-20",
+    "changes": [
+      "Project structure created (data/, images/, exports/, docs/, scripts/, website/)",
+      "Empty data files created for all entity types",
+      "Schema documentation added in docs/SCHEMA.md"
+    ]
+  }
+]

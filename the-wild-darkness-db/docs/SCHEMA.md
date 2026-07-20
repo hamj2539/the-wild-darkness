@@ -1,0 +1,175 @@
+# The Wild Darkness Database — Schema Reference
+
+All data files live under `data/` as JSON arrays of objects, UTF-8 encoded,
+2-space indentation, snake_case keys, English IDs, Thai + English display
+names.
+
+## Common fields (every entity)
+
+```json
+{
+  "id": "",
+  "name_en": "",
+  "name_th": "",
+  "description": "",
+  "version": "",
+  "source": [],
+  "updated_at": ""
+}
+```
+
+## Character (`characters.json`)
+
+```json
+{
+  "id": "",
+  "name_en": "",
+  "name_th": "",
+  "unlock_condition": "",
+  "role": "",
+  "stats": { "str": 0, "agi": 0, "int": 0, "sta": 0, "luck": 0 },
+  "totem_slots": [],
+  "passive_skills": [],
+  "starting_items": [],
+  "recommended_builds": [],
+  "tips": []
+}
+```
+
+## Totem (`totems.json`)
+
+```json
+{
+  "id": "",
+  "name_en": "",
+  "name_th": "",
+  "category": "",
+  "rarity": "",
+  "max_level": 0,
+  "effect": "",
+  "scaling": [],
+  "recommended_classes": [],
+  "notes": ""
+}
+```
+
+## Magic (`magic.json`)
+
+```json
+{
+  "id": "",
+  "name_en": "",
+  "name_th": "",
+  "element": "",
+  "mana_cost": 0,
+  "cooldown": 0,
+  "effect": "",
+  "scaling": "",
+  "craft_source": ""
+}
+```
+
+## Weapon (`weapons.json`)
+
+```json
+{
+  "id": "",
+  "name_en": "",
+  "name_th": "",
+  "weapon_type": "",
+  "tier": "",
+  "attack": 0,
+  "attack_speed": "",
+  "durability": 0,
+  "craft_recipe": [],
+  "possible_options": [],
+  "recommended_classes": []
+}
+```
+
+## Food (`foods.json`)
+
+```json
+{
+  "id": "",
+  "name_en": "",
+  "name_th": "",
+  "ingredients": [],
+  "satiety": 0,
+  "hp": 0,
+  "energy": 0,
+  "buffs": [],
+  "duration": ""
+}
+```
+
+## Monster (`monsters.json`)
+
+```json
+{
+  "id": "",
+  "name_en": "",
+  "name_th": "",
+  "map": [],
+  "biome": "",
+  "drops": [],
+  "weakness": [],
+  "resistance": [],
+  "notes": ""
+}
+```
+
+## Boss (`bosses.json`)
+
+```json
+{
+  "id": "",
+  "name_en": "",
+  "name_th": "",
+  "location": "",
+  "skills": [],
+  "drops": [],
+  "recommended_level": "",
+  "strategy": ""
+}
+```
+
+## Recipe (`recipes.json`)
+
+```json
+{
+  "id": "",
+  "result": "",
+  "ingredients": [],
+  "station": "",
+  "unlock": ""
+}
+```
+
+`armor.json`, `accessories.json`, `materials.json`, `maps.json`,
+`buildings.json`, `quests.json`, and `items.json` do not have a schema
+defined yet in the v1.0 spec — extend the common schema for these until
+a dedicated schema is confirmed.
+
+## Data rules
+
+- Never guess data. Use verified sources only.
+- Unconfirmed fields must be `null`, not omitted.
+- Every entity must carry a `source` array citing where the data came from.
+
+## Versioning plan
+
+| Version | Scope |
+|---|---|
+| v0.1 | Project structure |
+| v0.2 | Characters + Totems |
+| v0.3 | Magic |
+| v0.4 | Food + Recipes |
+| v0.5 | Weapons |
+| v0.6 | Armor + Accessories |
+| v0.7 | Materials + Buildings |
+| v0.8 | Monsters + Bosses |
+| v0.9 | Maps + Quests |
+| v1.0 | Complete database |
+
+Progress is tracked in [`data/changelog.json`](../data/changelog.json).
