@@ -18,8 +18,8 @@
       badges: e => [e.station].filter(Boolean),
       sub: e => (e.ingredients || []).join(", ") },
     { id: "weapons", file: "weapons.json", label: "Weapons", titleField: "name_en",
-      badges: e => [e.weapon_type, e.craft_category, e.tier ? `T${e.tier}` : null].filter(Boolean),
-      sub: e => e.attack ? `ATK ${e.attack.min} ~ ${e.attack.max}` : "Stats not yet verified" },
+      badges: e => [e.weapon_type, e.craft_category, formatTier(e.tier)].filter(Boolean),
+      sub: e => (e.attack && e.attack.min != null) ? `ATK ${e.attack.min} ~ ${e.attack.max}` : "Stats not yet verified" },
     { id: "armor", file: "armor.json", label: "Armor", titleField: "name_en",
       badges: e => [e.armor_type, e.craft_category].filter(Boolean),
       sub: e => e.defense != null ? `DEF ${e.defense} · HP +${e.hp_bonus_pct}%` : "Stats not yet verified" },
@@ -68,6 +68,13 @@
   const navToggle = document.getElementById("navToggle");
   const sidebar = document.getElementById("sidebar");
 
+  function formatTier(tier) {
+    if (!tier) return null;
+    // tier is either a number-like string ("1", "1.5", "1.5/2.5/3.5") or a
+    // non-numeric label ("artifact") — only prefix "T" for the numeric form.
+    return /^[\d./]+$/.test(tier) ? `T${tier}` : tier;
+  }
+
   function labelize(key) {
     return key.replace(/_/g, " ").replace(/\b\w/g, c => c.toUpperCase());
   }
@@ -87,15 +94,15 @@
   }
 
   async function loadAll() {
-    await Promise.all(CATEGORIES.map(async cat => {
-      try {
-        const res = await fetch(`../data/${cat.file}`);
-        DATA[cat.id] = await res.json();
-      } catch (err) {
-        DATA[cat.id] = [];
-        console.error(`Failed to load ${cat.file}`, err);
-      }
-    }));
+    // Data ships pre-bundled in data.js (window.WD_DATA) so the site works
+    // fully offline via file:// (e.g. opened directly on a phone) without
+    // needing fetch()/a server. Regenerate data.js with
+    // `node scripts/build-data-js.js` after editing any data/*.json file.
+    const bundled = window.WD_DATA || {};
+    CATEGORIES.forEach(cat => {
+      DATA[cat.id] = bundled[cat.id] || [];
+      if (!bundled[cat.id]) console.error(`Missing bundled data for ${cat.id}`);
+    });
   }
 
   function renderHome() {

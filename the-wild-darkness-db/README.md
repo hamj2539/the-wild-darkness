@@ -48,9 +48,21 @@ and [`data/changelog.json`](data/changelog.json) for version history.
 ## Website
 
 A static, searchable browser for the database lives in [`website/`](website).
-It's plain HTML/CSS/JS with no build step or dependencies — it fetches the
-JSON files in `data/` directly at runtime, so it must be served over HTTP
-(not opened as a `file://` URL). To run it locally:
+It's plain HTML/CSS/JS with no build step or dependencies. All of
+`data/*.json` is pre-bundled into [`website/data.js`](website/data.js) (a
+plain `window.WD_DATA` object loaded via `<script>`), so the site needs
+**no server and no internet connection** — copy the `website/` folder
+to a phone (email, cable, cloud drive, whatever) and open `index.html`
+directly in a mobile browser.
+
+Whenever any `data/*.json` file changes, regenerate the bundle:
+
+```
+node scripts/build-data-js.js
+```
+
+For local development a tiny server is also available (not required for
+normal use, just convenient if you want live-reload-style iteration):
 
 ```
 node scripts/dev-server.js
