@@ -1,1 +1,978 @@
-[]
+[
+  {
+    "id": "kill_20_ground_snake",
+    "name_en": "Kill 20 Ground Snake",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "starting_mission",
+    "objective": "Kill 20 Ground Snake",
+    "reward": "1 Steel Ore",
+    "trigger": null,
+    "notes": "Player gets 4 random Starting Missions per run (free reset once per day, or paid with Star Gems). This is the community-sourced pool of known possible missions, not a guaranteed fixed set of 4."
+  },
+  {
+    "id": "craft_3_mushroom_stew",
+    "name_en": "Craft 3 Mushroom Stew",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "starting_mission",
+    "objective": "Craft 3 Mushroom Stew",
+    "reward": "1 Honey",
+    "trigger": null,
+    "notes": "Player gets 4 random Starting Missions per run (free reset once per day, or paid with Star Gems). This is the community-sourced pool of known possible missions, not a guaranteed fixed set of 4."
+  },
+  {
+    "id": "eat_2_dark_potion",
+    "name_en": "Eat 2 Dark Potion",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "starting_mission",
+    "objective": "Eat 2 Dark Potion",
+    "reward": "1 Honey",
+    "trigger": null,
+    "notes": "Player gets 4 random Starting Missions per run (free reset once per day, or paid with Star Gems). This is the community-sourced pool of known possible missions, not a guaranteed fixed set of 4."
+  },
+  {
+    "id": "survive_20_days_without_eating_any_roasted_food",
+    "name_en": "Survive 20 days without eating any roasted food",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "starting_mission",
+    "objective": "Survive 20 days without eating any roasted food",
+    "reward": "1 Steel Ore",
+    "trigger": null,
+    "notes": "Player gets 4 random Starting Missions per run (free reset once per day, or paid with Star Gems). This is the community-sourced pool of known possible missions, not a guaranteed fixed set of 4."
+  },
+  {
+    "id": "collect_4_ranged",
+    "name_en": "Collect 4 Ranged",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "starting_mission",
+    "objective": "Collect 4 Ranged",
+    "reward": "2 Roasted Small Meat",
+    "trigger": null,
+    "notes": "Player gets 4 random Starting Missions per run (free reset once per day, or paid with Star Gems). This is the community-sourced pool of known possible missions, not a guaranteed fixed set of 4."
+  },
+  {
+    "id": "kill_3_mineral_predator",
+    "name_en": "Kill 3 Mineral Predator",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "starting_mission",
+    "objective": "Kill 3 Mineral Predator",
+    "reward": "1 Lingzhi Mushroom",
+    "trigger": null,
+    "notes": "Player gets 4 random Starting Missions per run (free reset once per day, or paid with Star Gems). This is the community-sourced pool of known possible missions, not a guaranteed fixed set of 4."
+  },
+  {
+    "id": "craft_3_pumpkin_pie",
+    "name_en": "Craft 3 Pumpkin Pie",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "starting_mission",
+    "objective": "Craft 3 Pumpkin Pie",
+    "reward": "1 Lingzhi Mushroom",
+    "trigger": null,
+    "notes": "Player gets 4 random Starting Missions per run (free reset once per day, or paid with Star Gems). This is the community-sourced pool of known possible missions, not a guaranteed fixed set of 4."
+  },
+  {
+    "id": "craft_3_fried_potato",
+    "name_en": "Craft 3 Fried Potato",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "starting_mission",
+    "objective": "Craft 3 Fried Potato",
+    "reward": "1 Jerky",
+    "trigger": null,
+    "notes": "Player gets 4 random Starting Missions per run (free reset once per day, or paid with Star Gems). This is the community-sourced pool of known possible missions, not a guaranteed fixed set of 4."
+  },
+  {
+    "id": "collect_2_elven_coin",
+    "name_en": "Collect 2 Elven Coin",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "starting_mission",
+    "objective": "Collect 2 Elven Coin",
+    "reward": "1 Roasted Meat",
+    "trigger": null,
+    "notes": "Player gets 4 random Starting Missions per run (free reset once per day, or paid with Star Gems). This is the community-sourced pool of known possible missions, not a guaranteed fixed set of 4."
+  },
+  {
+    "id": "kill_10_goblin_rogue",
+    "name_en": "Kill 10 Goblin Rogue",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "starting_mission",
+    "objective": "Kill 10 Goblin Rogue",
+    "reward": "1 Jerky",
+    "trigger": null,
+    "notes": "Player gets 4 random Starting Missions per run (free reset once per day, or paid with Star Gems). This is the community-sourced pool of known possible missions, not a guaranteed fixed set of 4."
+  },
+  {
+    "id": "kill_3_mimic",
+    "name_en": "Kill 3 Mimic",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "starting_mission",
+    "objective": "Kill 3 Mimic",
+    "reward": "1 Mana Crystal",
+    "trigger": null,
+    "notes": "Player gets 4 random Starting Missions per run (free reset once per day, or paid with Star Gems). This is the community-sourced pool of known possible missions, not a guaranteed fixed set of 4."
+  },
+  {
+    "id": "kill_50_monsters_with_an_arrow_before_reaching_lv_12",
+    "name_en": "Kill 50 monsters with an arrow before reaching Lv.12",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "starting_mission",
+    "objective": "Kill 50 monsters with an arrow before reaching Lv.12",
+    "reward": "8 Star Gems",
+    "trigger": null,
+    "notes": "Player gets 4 random Starting Missions per run (free reset once per day, or paid with Star Gems). This is the community-sourced pool of known possible missions, not a guaranteed fixed set of 4."
+  },
+  {
+    "id": "kill_8_mineral_predator",
+    "name_en": "Kill 8 Mineral Predator",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "starting_mission",
+    "objective": "Kill 8 Mineral Predator",
+    "reward": "8 Star Gems",
+    "trigger": null,
+    "notes": "Player gets 4 random Starting Missions per run (free reset once per day, or paid with Star Gems). This is the community-sourced pool of known possible missions, not a guaranteed fixed set of 4."
+  },
+  {
+    "id": "kill_6_mimic",
+    "name_en": "Kill 6 Mimic",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "starting_mission",
+    "objective": "Kill 6 Mimic",
+    "reward": "8 Star Gems",
+    "trigger": null,
+    "notes": "Player gets 4 random Starting Missions per run (free reset once per day, or paid with Star Gems). This is the community-sourced pool of known possible missions, not a guaranteed fixed set of 4."
+  },
+  {
+    "id": "collect_5_elven_coins",
+    "name_en": "Collect 5 Elven Coins",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "starting_mission",
+    "objective": "Collect 5 Elven Coins",
+    "reward": "8 Star Gems",
+    "trigger": null,
+    "notes": "Player gets 4 random Starting Missions per run (free reset once per day, or paid with Star Gems). This is the community-sourced pool of known possible missions, not a guaranteed fixed set of 4."
+  },
+  {
+    "id": "craft_12_vegetable_stew",
+    "name_en": "Craft 12 Vegetable Stew",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "starting_mission",
+    "objective": "Craft 12 Vegetable Stew",
+    "reward": "8 Star Gems",
+    "trigger": null,
+    "notes": "Player gets 4 random Starting Missions per run (free reset once per day, or paid with Star Gems). This is the community-sourced pool of known possible missions, not a guaranteed fixed set of 4."
+  },
+  {
+    "id": "craft_12_porridge",
+    "name_en": "Craft 12 Porridge",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "starting_mission",
+    "objective": "Craft 12 Porridge",
+    "reward": "8 Star Gems",
+    "trigger": null,
+    "notes": "Player gets 4 random Starting Missions per run (free reset once per day, or paid with Star Gems). This is the community-sourced pool of known possible missions, not a guaranteed fixed set of 4."
+  },
+  {
+    "id": "craft_12_fruit_salad",
+    "name_en": "Craft 12 Fruit Salad",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "starting_mission",
+    "objective": "Craft 12 Fruit Salad",
+    "reward": "8 Star Gems",
+    "trigger": null,
+    "notes": "Player gets 4 random Starting Missions per run (free reset once per day, or paid with Star Gems). This is the community-sourced pool of known possible missions, not a guaranteed fixed set of 4."
+  },
+  {
+    "id": "collect_6_heavy_armor",
+    "name_en": "Collect 6 Heavy Armor",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "starting_mission",
+    "objective": "Collect 6 Heavy Armor",
+    "reward": "8 Star Gems",
+    "trigger": null,
+    "notes": "Player gets 4 random Starting Missions per run (free reset once per day, or paid with Star Gems). This is the community-sourced pool of known possible missions, not a guaranteed fixed set of 4."
+  },
+  {
+    "id": "kill_the_dark_lord_using_only_the_weapons_without_armor_or_s",
+    "name_en": "Kill the Dark Lord using only the weapons (without armor or shields)",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "starting_mission",
+    "objective": "Kill the Dark Lord using only the weapons (without armor or shields)",
+    "reward": "8 Star Gems",
+    "trigger": null,
+    "notes": "Player gets 4 random Starting Missions per run (free reset once per day, or paid with Star Gems). This is the community-sourced pool of known possible missions, not a guaranteed fixed set of 4."
+  },
+  {
+    "id": "kill_25_goblin_rogue",
+    "name_en": "Kill 25 Goblin Rogue",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "starting_mission",
+    "objective": "Kill 25 Goblin Rogue",
+    "reward": "8 Star Gems",
+    "trigger": null,
+    "notes": "Player gets 4 random Starting Missions per run (free reset once per day, or paid with Star Gems). This is the community-sourced pool of known possible missions, not a guaranteed fixed set of 4."
+  },
+  {
+    "id": "craft_7_mushroom_stew",
+    "name_en": "Craft 7 Mushroom Stew",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "starting_mission",
+    "objective": "Craft 7 Mushroom Stew",
+    "reward": "8 Star Gems",
+    "trigger": null,
+    "notes": "Player gets 4 random Starting Missions per run (free reset once per day, or paid with Star Gems). This is the community-sourced pool of known possible missions, not a guaranteed fixed set of 4."
+  },
+  {
+    "id": "kill_6_grave_ghost",
+    "name_en": "Kill 6 Grave Ghost",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "starting_mission",
+    "objective": "Kill 6 Grave Ghost",
+    "reward": "20 Star Gems",
+    "trigger": null,
+    "notes": "Player gets 4 random Starting Missions per run (free reset once per day, or paid with Star Gems). This is the community-sourced pool of known possible missions, not a guaranteed fixed set of 4."
+  },
+  {
+    "id": "kill_9_mimic",
+    "name_en": "Kill 9 Mimic",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "starting_mission",
+    "objective": "Kill 9 Mimic",
+    "reward": "20 Star Gems",
+    "trigger": null,
+    "notes": "Player gets 4 random Starting Missions per run (free reset once per day, or paid with Star Gems). This is the community-sourced pool of known possible missions, not a guaranteed fixed set of 4."
+  },
+  {
+    "id": "kill_the_dark_lord_with_your_bare_hands",
+    "name_en": "Kill the Dark Lord with your bare hands",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "starting_mission",
+    "objective": "Kill the Dark Lord with your bare hands",
+    "reward": "20 Star Gems",
+    "trigger": null,
+    "notes": "Player gets 4 random Starting Missions per run (free reset once per day, or paid with Star Gems). This is the community-sourced pool of known possible missions, not a guaranteed fixed set of 4."
+  },
+  {
+    "id": "kill_the_dark_lord_without_fire_or_light_torch_etc",
+    "name_en": "Kill the Dark Lord without fire or light (torch, etc.)",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "starting_mission",
+    "objective": "Kill the Dark Lord without fire or light (torch, etc.)",
+    "reward": "20 Star Gems",
+    "trigger": null,
+    "notes": "Player gets 4 random Starting Missions per run (free reset once per day, or paid with Star Gems). This is the community-sourced pool of known possible missions, not a guaranteed fixed set of 4."
+  },
+  {
+    "id": "kill_30_monsters_with_your_bare_hands_before_reaching_lv_6",
+    "name_en": "Kill 30 monsters with your bare hands before reaching Lv.6",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "starting_mission",
+    "objective": "Kill 30 monsters with your bare hands before reaching Lv.6",
+    "reward": "20 Star Gems",
+    "trigger": null,
+    "notes": "Player gets 4 random Starting Missions per run (free reset once per day, or paid with Star Gems). This is the community-sourced pool of known possible missions, not a guaranteed fixed set of 4."
+  },
+  {
+    "id": "collect_100_caterpillar",
+    "name_en": "Collect 100 Caterpillar",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "starting_mission",
+    "objective": "Collect 100 Caterpillar",
+    "reward": "20 Star Gems",
+    "trigger": null,
+    "notes": "Player gets 4 random Starting Missions per run (free reset once per day, or paid with Star Gems). This is the community-sourced pool of known possible missions, not a guaranteed fixed set of 4."
+  },
+  {
+    "id": "craft_18_mushroom_salad",
+    "name_en": "Craft 18 Mushroom Salad",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "starting_mission",
+    "objective": "Craft 18 Mushroom Salad",
+    "reward": "20 Star Gems",
+    "trigger": null,
+    "notes": "Player gets 4 random Starting Missions per run (free reset once per day, or paid with Star Gems). This is the community-sourced pool of known possible missions, not a guaranteed fixed set of 4."
+  },
+  {
+    "id": "survive_for_400_days",
+    "name_en": "Survive for 400 Days",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "starting_mission",
+    "objective": "Survive for 400 Days",
+    "reward": "20 Star Gems",
+    "trigger": null,
+    "notes": "Player gets 4 random Starting Missions per run (free reset once per day, or paid with Star Gems). This is the community-sourced pool of known possible missions, not a guaranteed fixed set of 4."
+  },
+  {
+    "id": "collect_10_staff",
+    "name_en": "Collect 10 Staff",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "starting_mission",
+    "objective": "Collect 10 Staff",
+    "reward": "20 Star Gems",
+    "trigger": null,
+    "notes": "Player gets 4 random Starting Missions per run (free reset once per day, or paid with Star Gems). This is the community-sourced pool of known possible missions, not a guaranteed fixed set of 4."
+  },
+  {
+    "id": "collect_10_outfit_clothes_light_armor_or_heavy_armor",
+    "name_en": "Collect 10 Outfit (clothes, light armor, or heavy armor)",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "starting_mission",
+    "objective": "Collect 10 Outfit (clothes, light armor, or heavy armor)",
+    "reward": "20 Star Gems",
+    "trigger": null,
+    "notes": "Player gets 4 random Starting Missions per run (free reset once per day, or paid with Star Gems). This is the community-sourced pool of known possible missions, not a guaranteed fixed set of 4."
+  },
+  {
+    "id": "random_class_kill_1_earth_spirit_king",
+    "name_en": "(random class) Kill 1 Earth Spirit King",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "starting_mission",
+    "objective": "(random class) Kill 1 Earth Spirit King",
+    "reward": "20 Star Gems",
+    "trigger": null,
+    "notes": "Player gets 4 random Starting Missions per run (free reset once per day, or paid with Star Gems). This is the community-sourced pool of known possible missions, not a guaranteed fixed set of 4."
+  },
+  {
+    "id": "make_it_to_the_end_without_drinking_any_healing_potions",
+    "name_en": "Make it to the end without drinking any Healing Potions",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "starting_mission",
+    "objective": "Make it to the end without drinking any Healing Potions",
+    "reward": "20 Star Gems",
+    "trigger": null,
+    "notes": "Player gets 4 random Starting Missions per run (free reset once per day, or paid with Star Gems). This is the community-sourced pool of known possible missions, not a guaranteed fixed set of 4."
+  },
+  {
+    "id": "collect_1_light_tablet",
+    "name_en": "Collect 1 Light Tablet",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "normal_mission",
+    "objective": "Collect 1 Light Tablet",
+    "reward": "1 Jerky / 1 Bandage",
+    "trigger": null,
+    "notes": "Normal Missions unlock progressively through a run (max 5 every 20 days); fewer rewards are offered on Difficult mode. This is the community-sourced pool of known possible missions."
+  },
+  {
+    "id": "collect_1_branch_collect_1_flint",
+    "name_en": "Collect 1 Branch & Collect 1 Flint",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "normal_mission",
+    "objective": "Collect 1 Branch & Collect 1 Flint",
+    "reward": "1 Flint",
+    "trigger": null,
+    "notes": "Normal Missions unlock progressively through a run (max 5 every 20 days); fewer rewards are offered on Difficult mode. This is the community-sourced pool of known possible missions."
+  },
+  {
+    "id": "chop_down_the_tree_2",
+    "name_en": "Chop down the tree (2)",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "normal_mission",
+    "objective": "Chop down the tree (2)",
+    "reward": "2 Branch",
+    "trigger": null,
+    "notes": "Normal Missions unlock progressively through a run (max 5 every 20 days); fewer rewards are offered on Difficult mode. This is the community-sourced pool of known possible missions."
+  },
+  {
+    "id": "craft_1_stone_knife_gather_2_bush",
+    "name_en": "Craft 1 Stone Knife & Gather 2 Bush",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "normal_mission",
+    "objective": "Craft 1 Stone Knife & Gather 2 Bush",
+    "reward": "2 Bush",
+    "trigger": null,
+    "notes": "Normal Missions unlock progressively through a run (max 5 every 20 days); fewer rewards are offered on Difficult mode. This is the community-sourced pool of known possible missions."
+  },
+  {
+    "id": "craft_1_stone_axe",
+    "name_en": "Craft 1 Stone Axe",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "normal_mission",
+    "objective": "Craft 1 Stone Axe",
+    "reward": "1 Roasted Apple",
+    "trigger": null,
+    "notes": "Normal Missions unlock progressively through a run (max 5 every 20 days); fewer rewards are offered on Difficult mode. This is the community-sourced pool of known possible missions."
+  },
+  {
+    "id": "find_ruins_of_light_i",
+    "name_en": "Find Ruins of Light I",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "normal_mission",
+    "objective": "Find Ruins of Light I",
+    "reward": "1 Roasted Small Meat",
+    "trigger": null,
+    "notes": "Normal Missions unlock progressively through a run (max 5 every 20 days); fewer rewards are offered on Difficult mode. This is the community-sourced pool of known possible missions."
+  },
+  {
+    "id": "craft_1_torch_use_1_torch",
+    "name_en": "Craft 1 Torch & Use 1 Torch",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "normal_mission",
+    "objective": "Craft 1 Torch & Use 1 Torch",
+    "reward": "2 Bandage",
+    "trigger": null,
+    "notes": "Normal Missions unlock progressively through a run (max 5 every 20 days); fewer rewards are offered on Difficult mode. This is the community-sourced pool of known possible missions."
+  },
+  {
+    "id": "kill_1_forgotten_guardian",
+    "name_en": "Kill 1 Forgotten Guardian",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "normal_mission",
+    "objective": "Kill 1 Forgotten Guardian",
+    "reward": "1 Jerky",
+    "trigger": null,
+    "notes": "Normal Missions unlock progressively through a run (max 5 every 20 days); fewer rewards are offered on Difficult mode. This is the community-sourced pool of known possible missions."
+  },
+  {
+    "id": "repair_ruins_of_light_i",
+    "name_en": "Repair Ruins of Light I",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "normal_mission",
+    "objective": "Repair Ruins of Light I",
+    "reward": "1 Light Shoes / 1 Work Gloves / 1 Silver Ring",
+    "trigger": null,
+    "notes": "Normal Missions unlock progressively through a run (max 5 every 20 days); fewer rewards are offered on Difficult mode. This is the community-sourced pool of known possible missions."
+  },
+  {
+    "id": "build_1_work_bench_lv1",
+    "name_en": "Build 1 Work Bench LV1",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "normal_mission",
+    "objective": "Build 1 Work Bench LV1",
+    "reward": "1 Rock",
+    "trigger": null,
+    "notes": "Normal Missions unlock progressively through a run (max 5 every 20 days); fewer rewards are offered on Difficult mode. This is the community-sourced pool of known possible missions."
+  },
+  {
+    "id": "craft_carrier_at_the_craft_menu_at_the_bottom",
+    "name_en": "Craft 'carrier' at the Craft menu at the bottom",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "normal_mission",
+    "objective": "Craft 'carrier' at the Craft menu at the bottom",
+    "reward": "2 Branches",
+    "trigger": null,
+    "notes": "Normal Missions unlock progressively through a run (max 5 every 20 days); fewer rewards are offered on Difficult mode. This is the community-sourced pool of known possible missions."
+  },
+  {
+    "id": "build_1_fire_pit_build_1_foundry",
+    "name_en": "Build 1 Fire Pit & Build 1 Foundry",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "normal_mission",
+    "objective": "Build 1 Fire Pit & Build 1 Foundry",
+    "reward": "1 Charcoal",
+    "trigger": null,
+    "notes": "Normal Missions unlock progressively through a run (max 5 every 20 days); fewer rewards are offered on Difficult mode. This is the community-sourced pool of known possible missions."
+  },
+  {
+    "id": "move_to_strange_forest",
+    "name_en": "Move to Strange Forest",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "normal_mission",
+    "objective": "Move to Strange Forest",
+    "reward": "2 Licorice",
+    "trigger": null,
+    "notes": "Normal Missions unlock progressively through a run (max 5 every 20 days); fewer rewards are offered on Difficult mode. This is the community-sourced pool of known possible missions."
+  },
+  {
+    "id": "survive_for_10_days",
+    "name_en": "Survive for 10 Days",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "normal_mission",
+    "objective": "Survive for 10 Days",
+    "reward": "1 Jerky / 1 Smoked Sausage",
+    "trigger": null,
+    "notes": "Normal Missions unlock progressively through a run (max 5 every 20 days); fewer rewards are offered on Difficult mode. This is the community-sourced pool of known possible missions."
+  },
+  {
+    "id": "craft_equipment_tier_1_or_higher",
+    "name_en": "Craft equipment Tier-1 or higher",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "normal_mission",
+    "objective": "Craft equipment Tier-1 or higher",
+    "reward": "1 Steel Ore",
+    "trigger": null,
+    "notes": "Normal Missions unlock progressively through a run (max 5 every 20 days); fewer rewards are offered on Difficult mode. This is the community-sourced pool of known possible missions."
+  },
+  {
+    "id": "collect_2_fish",
+    "name_en": "Collect 2 Fish",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "normal_mission",
+    "objective": "Collect 2 Fish",
+    "reward": "1 Pizza / 1 Energy Potion / 2 Logs",
+    "trigger": null,
+    "notes": "Normal Missions unlock progressively through a run (max 5 every 20 days); fewer rewards are offered on Difficult mode. This is the community-sourced pool of known possible missions."
+  },
+  {
+    "id": "collect_1_old_branch",
+    "name_en": "Collect 1 Old Branch",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "normal_mission",
+    "objective": "Collect 1 Old Branch",
+    "reward": "1 Cheese / 1 Ginseng / 1 Jerky",
+    "trigger": null,
+    "notes": "Normal Missions unlock progressively through a run (max 5 every 20 days); fewer rewards are offered on Difficult mode. This is the community-sourced pool of known possible missions."
+  },
+  {
+    "id": "move_to_dense_jungle",
+    "name_en": "Move to Dense Jungle",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "normal_mission",
+    "objective": "Move to Dense Jungle",
+    "reward": "1 Jerky",
+    "trigger": null,
+    "notes": "Normal Missions unlock progressively through a run (max 5 every 20 days); fewer rewards are offered on Difficult mode. This is the community-sourced pool of known possible missions."
+  },
+  {
+    "id": "collect_80_branch",
+    "name_en": "Collect 80 Branch",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "normal_mission",
+    "objective": "Collect 80 Branch",
+    "reward": "1 Lingzhi Mushroom / 1 Cheese / 1 Healing Potion",
+    "trigger": null,
+    "notes": "Normal Missions unlock progressively through a run (max 5 every 20 days); fewer rewards are offered on Difficult mode. This is the community-sourced pool of known possible missions."
+  },
+  {
+    "id": "smash_the_rock_blocking_the_road",
+    "name_en": "Smash the rock blocking the road",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "normal_mission",
+    "objective": "Smash the rock blocking the road",
+    "reward": "1 Apple Juice",
+    "trigger": null,
+    "notes": "Normal Missions unlock progressively through a run (max 5 every 20 days); fewer rewards are offered on Difficult mode. This is the community-sourced pool of known possible missions."
+  },
+  {
+    "id": "survive_for_20_days",
+    "name_en": "Survive for 20 Days",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "normal_mission",
+    "objective": "Survive for 20 Days",
+    "reward": "3 Star Gems",
+    "trigger": null,
+    "notes": "Normal Missions unlock progressively through a run (max 5 every 20 days); fewer rewards are offered on Difficult mode. This is the community-sourced pool of known possible missions."
+  },
+  {
+    "id": "survive_for_50_days",
+    "name_en": "Survive for 50 Days",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "normal_mission",
+    "objective": "Survive for 50 Days",
+    "reward": "4 Star Gems",
+    "trigger": null,
+    "notes": "Normal Missions unlock progressively through a run (max 5 every 20 days); fewer rewards are offered on Difficult mode. This is the community-sourced pool of known possible missions."
+  },
+  {
+    "id": "survive_for_100_days",
+    "name_en": "Survive for 100 Days",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "normal_mission",
+    "objective": "Survive for 100 Days",
+    "reward": "5 Star Gems",
+    "trigger": null,
+    "notes": "Normal Missions unlock progressively through a run (max 5 every 20 days); fewer rewards are offered on Difficult mode. This is the community-sourced pool of known possible missions."
+  },
+  {
+    "id": "repair_ruins_of_light_ii",
+    "name_en": "Repair Ruins of Light II",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "normal_mission",
+    "objective": "Repair Ruins of Light II",
+    "reward": "1 Work Gloves",
+    "trigger": null,
+    "notes": "Normal Missions unlock progressively through a run (max 5 every 20 days); fewer rewards are offered on Difficult mode. This is the community-sourced pool of known possible missions."
+  },
+  {
+    "id": "collect_2_oak_branch",
+    "name_en": "Collect 2 Oak Branch",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "normal_mission",
+    "objective": "Collect 2 Oak Branch",
+    "reward": "2 Mana Motes / 1 Steel Ore / 1 Silver Ore / 1 Gold Ore",
+    "trigger": null,
+    "notes": "Normal Missions unlock progressively through a run (max 5 every 20 days); fewer rewards are offered on Difficult mode. This is the community-sourced pool of known possible missions."
+  },
+  {
+    "id": "collect_2_small_fish",
+    "name_en": "Collect 2 Small Fish",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "normal_mission",
+    "objective": "Collect 2 Small Fish",
+    "reward": "1 Star Gem / 1 Pizza",
+    "trigger": null,
+    "notes": "Normal Missions unlock progressively through a run (max 5 every 20 days); fewer rewards are offered on Difficult mode. This is the community-sourced pool of known possible missions."
+  },
+  {
+    "id": "collect_4_apple_branch",
+    "name_en": "Collect 4 Apple Branch",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Missions"
+    ],
+    "updated_at": "2026-07-20",
+    "quest_type": "normal_mission",
+    "objective": "Collect 4 Apple Branch",
+    "reward": "2 Mana Motes / 1 Star Gem / 4 Branch",
+    "trigger": null,
+    "notes": "Normal Missions unlock progressively through a run (max 5 every 20 days); fewer rewards are offered on Difficult mode. This is the community-sourced pool of known possible missions."
+  }
+]

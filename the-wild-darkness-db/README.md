@@ -5,15 +5,16 @@ built for reuse across a website, app, Excel, PDF, and wiki.
 
 ## Status
 
-Currently at **v0.8** — `characters.json` (16 classes), `totems.json`
+Currently at **v0.9** — `characters.json` (16 classes), `totems.json`
 (61 totems), `magic.json` (21 spells), `recipes.json` (56 recipes),
 `foods.json` (44 items), `weapons.json` (134 weapons), `armor.json`
 (105 items), `accessories.json` (30 items), `materials.json`
 (80 materials), `buildings.json` (191 structures), `monsters.json`
-(91 creatures), and `bosses.json` (48 boss entries) are populated from
-the official Fandom wiki, catalog-level for all items with fully
-verified stats for a sample per category. All other `data/*.json`
-files are still empty arrays (see [Data Rules](#data-rules)).
+(91 creatures), `bosses.json` (48 boss entries), `maps.json`
+(51 regions), and `quests.json` (61 missions) are populated from the
+official Fandom wiki, catalog-level for all items with fully verified
+stats for a sample per category. Only `items.json` remains empty ahead
+of v1.0 (see [Data Rules](#data-rules)).
 
 ## Structure
 

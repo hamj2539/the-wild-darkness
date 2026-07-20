@@ -80,5 +80,16 @@
       "recommended_level and full generic drop tables are left null: the wiki does not publish a numeric level recommendation per boss, and the Bosses page only lists drop categories (Equipment, Artifact Blueprint, Crest of Transcendence, Mana Crystal, Potions, Food) shared across all bosses generically, not a per-boss table",
       "Duplicate boss names across different encounters (e.g. 'Protector of Relics' appears at 3 separate locations, 'Ruins Golem' at 2) were disambiguated with numeric suffixes rather than merged, since each is a distinct fight"
     ]
+  },
+  {
+    "version": "v0.9",
+    "date": "2026-07-20",
+    "changes": [
+      "Populated data/maps.json with all 51 regions (Overworld, Underworld, and Endgame), including each region's shorthand notation for spawn-location note-taking, sourced from the official Fandom wiki's Regions category page",
+      "Attached fully verified climate/borders/entrances/facilities/creatures for 2 sample regions (Forest Entrance, Frozen Hill), cross-checked against each region's own wiki page",
+      "Populated data/quests.json with 61 community-documented missions (34 Starting Missions, 27 Normal Missions) with their rewards, sourced from the Missions wiki page",
+      "Quest data is explicitly a community-sourced pool, not a guaranteed fixed list: players get 4 random Starting Missions per run, and Normal Missions unlock progressively (max 5 every 20 days) with fewer rewards on Difficult mode — flagged in each quest's notes",
+      "Neither the Map nor Quest schema is defined in the v1.0 spec; both files extend the common schema (Map adds region_type/shorthand/climate/borders/entrances/facilities/creatures; Quest adds quest_type/objective/reward/trigger)"
+    ]
   }
 ]

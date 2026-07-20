@@ -1,1 +1,1075 @@
-[]
+[
+  {
+    "id": "abandoned_castle",
+    "name_en": "Abandoned Castle",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": "endgame",
+    "shorthand": "-#",
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "abandoned_mine",
+    "name_en": "Abandoned Mine",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": "underworld",
+    "shorthand": "-#",
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "ancient_mine",
+    "name_en": "Ancient Mine",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": "underworld",
+    "shorthand": "-#",
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "barren_valley",
+    "name_en": "Barren Valley",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": "overworld",
+    "shorthand": "v#",
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "burning_canyon",
+    "name_en": "Burning Canyon",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": "overworld",
+    "shorthand": "c#",
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "cold_terrain",
+    "name_en": "Cold Terrain",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": "overworld",
+    "shorthand": "t#",
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "corrupted_spirit_kings_world",
+    "name_en": "Corrupted Spirit King's World",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": null,
+    "shorthand": null,
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "damp_wetland",
+    "name_en": "Damp Wetland",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": "overworld",
+    "shorthand": "w# (Difficult only)",
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "dark_cave",
+    "name_en": "Dark Cave",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": "underworld",
+    "shorthand": "-#",
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "dark_lords_castle",
+    "name_en": "Dark Lord's Castle",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": "endgame",
+    "shorthand": "-dl#",
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "dark_ruins",
+    "name_en": "Dark Ruins",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": "endgame",
+    "shorthand": "-dr#",
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "deep_forest_valley",
+    "name_en": "Deep Forest Valley",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": "overworld",
+    "shorthand": "fv (Difficult only)",
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "dense_jungle",
+    "name_en": "Dense Jungle",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": "overworld",
+    "shorthand": "j#",
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "desolate_meadow",
+    "name_en": "Desolate Meadow",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": "overworld",
+    "shorthand": "m#",
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "destiny_dungeon",
+    "name_en": "Destiny Dungeon",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": null,
+    "shorthand": "none (rarely need to record)",
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "dimensional_ruins",
+    "name_en": "Dimensional Ruins",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": "underworld",
+    "shorthand": "-d#",
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "dungeon_filled_with_devils",
+    "name_en": "Dungeon Filled With Devils",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": null,
+    "shorthand": null,
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "dungeon_of_adversity",
+    "name_en": "Dungeon of Adversity",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": null,
+    "shorthand": "none (rarely need to record)",
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "dungeon_owner_map",
+    "name_en": "Dungeon Owner Map",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": null,
+    "shorthand": "none (rarely need to record)",
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "dungeon_owners_dungeon",
+    "name_en": "Dungeon Owner's Dungeon",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": null,
+    "shorthand": null,
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "dwarf_ruins",
+    "name_en": "Dwarf Ruins",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": "underworld",
+    "shorthand": "-#",
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "earth_spirits_cave",
+    "name_en": "Earth Spirit's Cave",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": "underworld",
+    "shorthand": "-esc#",
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "elven_sanctuary",
+    "name_en": "Elven Sanctuary",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": null,
+    "shorthand": null,
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "endless_wasteland",
+    "name_en": "Endless Wasteland",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": "overworld",
+    "shorthand": "ew",
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "everblue_lake",
+    "name_en": "Everblue Lake",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": "overworld",
+    "shorthand": "el (Difficult only)",
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "forest_entrance",
+    "name_en": "Forest Entrance",
+    "name_th": null,
+    "description": "The first region in the game.",
+    "version": "1.3.07",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions",
+      "https://the-wild-darkness.fandom.com/wiki/Forest_Entrance"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": "overworld",
+    "shorthand": "fe",
+    "climate": [
+      "Mild (19-25°)",
+      "Forested",
+      "Wet in Easy/Standard, Dry in Difficult"
+    ],
+    "borders_standard": [
+      "Strange Forest",
+      "Desolate Meadow"
+    ],
+    "borders_difficult": [
+      "Strange Forest",
+      "Deep Forest Valley"
+    ],
+    "entrances": [
+      "Suspicious Dungeon (Easy/Standard only)"
+    ],
+    "facilities": [
+      "Ruins of Light I"
+    ],
+    "creatures": [
+      "Forest Leopard Cat",
+      "Forest Wolf",
+      "Water Lizard (Standard only)",
+      "Water Rascal (Standard only)",
+      "Dark Spirit",
+      "Rabbit",
+      "Forest Boar",
+      "Black Bear",
+      "Brown Bear",
+      "Treasure Hunter",
+      "Ominous Shadow (night only)",
+      "Small Rat"
+    ],
+    "notes": null
+  },
+  {
+    "id": "forsaken_basin",
+    "name_en": "Forsaken Basin",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": "overworld",
+    "shorthand": "b#",
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "frozen_hill",
+    "name_en": "Frozen Hill",
+    "name_th": null,
+    "description": "Home of the deepest dungeon in the game other than Ruins where the Devil Sleeps: Ancient Mine. Contains the Mine Elevator to lower Ancient Mine floors, and the boss chain Rotten Mine Supervisor (-F3) -> Dark Knight (-F11) -> Minotaur Leader / Light Gatekeeper (-F15).",
+    "version": "1.3.07",
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions",
+      "https://the-wild-darkness.fandom.com/wiki/Frozen_Hill"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": "overworld",
+    "shorthand": "fh/h",
+    "climate": [
+      "Cold",
+      "Forested",
+      "Grassy"
+    ],
+    "borders_standard": [
+      "Cold Terrain"
+    ],
+    "borders_difficult": [
+      "Snowy Ridge"
+    ],
+    "entrances": [
+      "Unknown Ruins",
+      "Ancient Mine",
+      "Strange Hole (possible)"
+    ],
+    "facilities": [
+      "Ruins of Light IV (standard)"
+    ],
+    "creatures": [
+      "Corrupted Dark Spirit",
+      "Mountain Goat",
+      "Snow Fox",
+      "Lynx",
+      "White Wolf",
+      "White Bear",
+      "Treasure Hunter",
+      "Ominous Shadow (night only)",
+      "Small Rat"
+    ],
+    "notes": null
+  },
+  {
+    "id": "golden_oasis",
+    "name_en": "Golden Oasis",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": "overworld",
+    "shorthand": "go/o (Difficult only)",
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "hidden_room",
+    "name_en": "Hidden Room",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": null,
+    "shorthand": null,
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "ice_valley",
+    "name_en": "Ice Valley",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": "overworld",
+    "shorthand": "iv (Difficult only)",
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "infinite_abyss_of_dreams",
+    "name_en": "Infinite Abyss of Dreams",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": null,
+    "shorthand": null,
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "land_frozen_in_time",
+    "name_en": "Land Frozen in Time",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": "endgame",
+    "shorthand": "-t#",
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "land_of_oblivion",
+    "name_en": "Land of Oblivion",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": null,
+    "shorthand": "none (rarely need to record)",
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "land_of_silence",
+    "name_en": "Land of Silence",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": "endgame",
+    "shorthand": "-ls#",
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "lighthouse_in_the_firmament",
+    "name_en": "Lighthouse in the Firmament",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": null,
+    "shorthand": null,
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "mystical_beast_dungeon",
+    "name_en": "Mystical Beast Dungeon",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": null,
+    "shorthand": null,
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "ogres_den",
+    "name_en": "Ogre's Den",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": null,
+    "shorthand": null,
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "overworld",
+    "name_en": "Overworld",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": "parent_category",
+    "shorthand": null,
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "ruins_where_the_devil_sleeps",
+    "name_en": "Ruins where the Devil Sleeps",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": null,
+    "shorthand": "none (rarely need to record)",
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "sandy_wind_cliff",
+    "name_en": "Sandy Wind Cliff",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": "overworld",
+    "shorthand": "sc/l3 (Difficult only)",
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "sealed_land",
+    "name_en": "Sealed Land",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": "overworld",
+    "shorthand": "l#",
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "snowy_ridge",
+    "name_en": "Snowy Ridge",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": "overworld",
+    "shorthand": "sr/r",
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "somewhere_in_a_strange_land",
+    "name_en": "Somewhere in a Strange Land",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": null,
+    "shorthand": "none (rarely need to record)",
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "spirit_kings_world",
+    "name_en": "Spirit King's World",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": "endgame",
+    "shorthand": "-sk#",
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "spirit_land",
+    "name_en": "Spirit Land",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": null,
+    "shorthand": "none (rarely need to record)",
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "spirit_lands_end",
+    "name_en": "Spirit Land's End",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": null,
+    "shorthand": "none (rarely need to record)",
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "strange_forest",
+    "name_en": "Strange Forest",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": "overworld",
+    "shorthand": "f#",
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "strange_lands_underground_site",
+    "name_en": "Strange Land's Underground Site",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": null,
+    "shorthand": "none (rarely need to record)",
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "underworld",
+    "name_en": "Underworld",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": "parent_category",
+    "shorthand": null,
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  },
+  {
+    "id": "unknown_ruins",
+    "name_en": "Unknown Ruins",
+    "name_th": null,
+    "description": null,
+    "version": null,
+    "source": [
+      "https://the-wild-darkness.fandom.com/wiki/Category:Regions"
+    ],
+    "updated_at": "2026-07-20",
+    "region_type": "underworld",
+    "shorthand": "-u#",
+    "climate": null,
+    "borders_standard": null,
+    "borders_difficult": null,
+    "entrances": null,
+    "facilities": null,
+    "creatures": null,
+    "notes": "Only confirmed as an existing region via the Regions category index; climate/borders/entrances/facilities/creatures not yet individually verified from this region's own wiki page."
+  }
+]
