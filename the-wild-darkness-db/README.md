@@ -5,11 +5,12 @@ built for reuse across a website, app, Excel, PDF, and wiki.
 
 ## Status
 
-Currently at **v0.4** — `characters.json` (16 classes), `totems.json`
-(61 totems), `magic.json` (21 spells), `recipes.json` (56 recipes), and
-`foods.json` (44 items) are populated from the official Fandom wiki. All
-other `data/*.json` files are still empty arrays (see
-[Data Rules](#data-rules)).
+Currently at **v0.5** — `characters.json` (16 classes), `totems.json`
+(61 totems), `magic.json` (21 spells), `recipes.json` (56 recipes),
+`foods.json` (44 items), and `weapons.json` (134 weapons, catalog-level
+for all, fully verified stats for 9 sample items) are populated from the
+official Fandom wiki. All other `data/*.json` files are still empty
+arrays (see [Data Rules](#data-rules)).
 
 ## Structure
 

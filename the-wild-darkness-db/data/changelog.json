@@ -36,5 +36,15 @@
       "Populated data/foods.json with 44 finished cuisine/beverage items, cross-referencing their ingredients and station from the matching recipe",
       "satiety/hp/energy/buffs/duration in foods.json left null: individual food item wiki pages are stubs with only vague qualitative effect text (e.g. Meat Stew: 'restores a lot of hunger and energy, some thirst, health and fatigue') and no exact numbers, so values were not guessed"
     ]
+  },
+  {
+    "version": "v0.5",
+    "date": "2026-07-20",
+    "changes": [
+      "Populated data/weapons.json with the full catalog of 134 weapons across 9 weapon types (Dagger, Sword, Blunt Weapon, 2-Hand Sword, 2-Hand Blunt, Combat, Staff, Bow, Arrow), sourced from the official Fandom wiki (Weapons index page): name, tier, and craft category (tool/rare/epic/uncraftable/artifact/evolved) for every item",
+      "Attached fully verified stats (ATK range, HIT, ATK SPD, required strength, craft recipe, required structure) for 9 sample items, one per weapon type, cross-checked against each item's own wiki page (e.g. Hand Axe, Short Sword, Hunting Bow)",
+      "The remaining ~125 items have only the index-page catalog data confirmed; their individual ATK/HIT/ATK SPD/recipe values require visiting each item's own wiki page and are left null pending that follow-up work (flagged per-item in notes)",
+      "durability is null for all weapons: the wiki's item pages do not expose a durability stat in the data model observed so far"
+    ]
   }
 ]
