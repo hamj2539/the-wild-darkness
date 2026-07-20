@@ -6,6 +6,7 @@ window.WD_DATA = {
       "id": "adventurer",
       "name_en": "Adventurer",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/7/71/Adventurer.jpg/revision/latest",
       "description": null,
       "version": null,
       "source": [
@@ -57,6 +58,7 @@ window.WD_DATA = {
       "id": "warrior",
       "name_en": "Warrior",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/95/Warrior.jpg/revision/latest",
       "description": null,
       "version": null,
       "source": [
@@ -108,6 +110,7 @@ window.WD_DATA = {
       "id": "barbarian",
       "name_en": "Barbarian",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/99/Barbarian.jpg/revision/latest",
       "description": null,
       "version": null,
       "source": [
@@ -159,6 +162,7 @@ window.WD_DATA = {
       "id": "wizard",
       "name_en": "Wizard",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/fe/Wizard.jpg/revision/latest",
       "description": null,
       "version": null,
       "source": [
@@ -210,6 +214,7 @@ window.WD_DATA = {
       "id": "hunter",
       "name_en": "Hunter",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/2/2a/Hunter.jpg/revision/latest",
       "description": null,
       "version": null,
       "source": [
@@ -261,6 +266,7 @@ window.WD_DATA = {
       "id": "assassin",
       "name_en": "Assassin",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/5/55/Assassin_Locked.jpg/revision/latest",
       "description": null,
       "version": null,
       "source": [
@@ -312,6 +318,7 @@ window.WD_DATA = {
       "id": "blacksmith",
       "name_en": "Blacksmith",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/86/Blacksmith_LV1.png/revision/latest",
       "description": null,
       "version": null,
       "source": [
@@ -363,6 +370,7 @@ window.WD_DATA = {
       "id": "divine_warrior",
       "name_en": "Divine Warrior",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/a/a5/Divine_Warrior.png/revision/latest",
       "description": null,
       "version": null,
       "source": [
@@ -414,6 +422,7 @@ window.WD_DATA = {
       "id": "monk",
       "name_en": "Monk",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/9e/Monk_LV3.png/revision/latest",
       "description": null,
       "version": null,
       "source": [
@@ -465,6 +474,7 @@ window.WD_DATA = {
       "id": "archer",
       "name_en": "Archer",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/c/c9/Archer_LV2.png/revision/latest",
       "description": null,
       "version": null,
       "source": [
@@ -516,6 +526,7 @@ window.WD_DATA = {
       "id": "beast_tamer",
       "name_en": "Beast Tamer",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/92/Beast_Tamer_%28LV2%29.png/revision/latest",
       "description": null,
       "version": null,
       "source": [
@@ -567,6 +578,7 @@ window.WD_DATA = {
       "id": "necromancer",
       "name_en": "Necromancer",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/0/06/Necromancer_LV1.png/revision/latest",
       "description": null,
       "version": null,
       "source": [
@@ -618,6 +630,7 @@ window.WD_DATA = {
       "id": "dark_traitor",
       "name_en": "Dark Traitor",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/9/97/Dark_Traitor_%28LV3%29.png/revision/latest",
       "description": null,
       "version": null,
       "source": [
@@ -669,6 +682,7 @@ window.WD_DATA = {
       "id": "berserker",
       "name_en": "Berserker",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/4/48/Berserker_%28LV1%29.png/revision/latest",
       "description": null,
       "version": null,
       "source": [
@@ -720,6 +734,7 @@ window.WD_DATA = {
       "id": "bard",
       "name_en": "Bard",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/8/82/Bard.png/revision/latest",
       "description": null,
       "version": null,
       "source": [
@@ -771,6 +786,7 @@ window.WD_DATA = {
       "id": "guardian",
       "name_en": "Guardian",
       "name_th": null,
+      "image_url": "https://static.wikia.nocookie.net/the-wild-darkness/images/f/fa/Guardian_LV1.png/revision/latest",
       "description": null,
       "version": null,
       "source": [

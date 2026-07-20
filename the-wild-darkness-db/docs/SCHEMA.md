@@ -147,9 +147,9 @@ names.
 ```
 
 `armor.json`, `accessories.json`, `materials.json`, `maps.json`,
-`buildings.json`, `maps.json`, `quests.json`, and `items.json` are not
-covered by a schema in the v1.0 spec. Each extends the common schema
-with the fields actually confirmed from the wiki:
+`buildings.json`, `quests.json`, and `items.json` are not covered by a
+schema in the v1.0 spec. Each extends the common schema with the
+fields actually confirmed from the wiki:
 
 - **Building**: `category`, `craft_recipe`, `tools_required`,
   `required_technology`, `unlocked_technology`
@@ -163,6 +163,19 @@ with the fields actually confirmed from the wiki:
 schema (e.g. `hit`/`required_strength` on weapons, `armor_type`/`slot`
 on armor, `also_known_as`/`behavior` on bosses) — these mirror data
 points the wiki actually exposes per item.
+
+## Images
+
+An `image_url` field (hotlinked to the official wiki's CDN, not a
+locally-hosted file) has been added to `characters.json` for all 16
+classes. It is **not yet populated for any other entity type** — with
+1000+ items across the database, per-item image URLs require visiting
+each item's own wiki page individually (there is no predictable
+filename pattern to construct URLs from an item's name), so this is
+being done incrementally rather than guessed or bulk-generated.
+`images/*` folders in the project structure remain empty by design:
+this project references the wiki's hosted images rather than
+downloading and redistributing copyrighted game art.
 
 ## Data rules
 

@@ -103,5 +103,15 @@
       "This is a v1.0 in the sense of 'every file in the spec now has real, sourced content' — it is not a claim of exhaustive coverage: many individual item pages across weapons/armor/monsters/bosses/buildings remain catalog-level only and are flagged as such in their own notes fields throughout the dataset",
       "Remaining follow-up work for a stricter v1.0 would be: verifying per-item stats for the ~125 unverified weapons and ~95 unverified armor/accessory items, classifying the ~180 catalog-only buildings and ~80 catalog-only monsters, and expanding items.json further if a fuller inventory list is needed"
     ]
+  },
+  {
+    "version": "v1.0.1",
+    "date": "2026-07-20",
+    "changes": [
+      "Added image_url to all 16 characters.json entries, hotlinked to each class's real portrait image on the official wiki's CDN (static.wikia.nocookie.net), verified by visiting each class's own wiki page individually",
+      "Deliberately did not bulk-generate image URLs for other categories: Fandom image filenames don't follow a predictable pattern from an item's name (e.g. Hand Axe's real file is Wblunt-handaxe-attributes.png), so each would need its own page visit — with 1000+ items total this is being done incrementally rather than guessed",
+      "Deliberately chose hotlinking over downloading: game art belongs to the developer (PoPeyed Inc.), not covered by the wiki text's CC-BY-SA license, so images/* folders remain empty by design rather than bulk-downloading and redistributing copyrighted assets",
+      "Website (website/app.js, website/styles.css) updated to render image_url as a card thumbnail and modal hero image with graceful fallback (onerror removes the broken-image element) for entries without one"
+    ]
   }
 ]

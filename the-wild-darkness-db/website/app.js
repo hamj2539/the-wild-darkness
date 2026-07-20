@@ -174,6 +174,7 @@
       const badges = (cat.badges(entry) || []).filter(Boolean);
       const sub = cat.sub ? cat.sub(entry) : null;
       card.innerHTML = `
+        ${entry.image_url ? `<img class="card-thumb" src="${escapeAttr(entry.image_url)}" alt="" loading="lazy" onerror="this.remove()">` : ""}
         <div class="card-title">${escapeHtml(String(title))}</div>
         ${sub ? `<div class="card-sub">${escapeHtml(truncate(String(sub), 90))}</div>` : ""}
         ${badges.length ? `<div class="badge-row">${badges.map(b => `<span class="badge">${escapeHtml(String(b))}</span>`).join("")}</div>` : ""}
@@ -193,11 +194,18 @@
     return div.innerHTML;
   }
 
+  function escapeAttr(str) {
+    return escapeHtml(str).replace(/"/g, "&quot;");
+  }
+
   function openModal(cat, entry) {
     const title = entry[cat.titleField] || entry.id || "Untitled";
     const nameTh = entry.name_th ? `<span class="name-th">${escapeHtml(entry.name_th)}</span>` : "";
+    const heroImg = entry.image_url
+      ? `<img class="modal-hero" src="${escapeAttr(entry.image_url)}" alt="" onerror="this.remove()">`
+      : "";
     const rows = Object.entries(entry)
-      .filter(([k]) => !["id", "name_en", "name_th", "source"].includes(k))
+      .filter(([k]) => !["id", "name_en", "name_th", "source", "image_url"].includes(k))
       .map(([k, v]) => `
         <div class="field-row">
           <div class="field-key">${labelize(k)}</div>
@@ -209,6 +217,7 @@
     const sourceLinks = sources.map(u => `<a href="${u}" target="_blank" rel="noopener">${new URL(u).pathname.replace(/^\/wiki\//, "").replace(/_/g, " ") || u}</a>`).join("");
 
     modalBody.innerHTML = `
+      ${heroImg}
       <h3>${escapeHtml(String(title))} ${nameTh}</h3>
       <div class="field-list">${rows}</div>
       ${sourceLinks ? `<div class="source-links">Source: ${sourceLinks}</div>` : ""}
